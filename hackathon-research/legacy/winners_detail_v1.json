@@ -1,0 +1,2156 @@
+[
+ {
+  "event": "bunq-hackathon-7-0",
+  "title": "$nap",
+  "tagline": "$nap - making spending fun. When you pay, 5 minutes to snap a photo of what you bought. Friends react, and guess what you spent. Claude summarizes week. Bunq powers the money. You provide the chaos.",
+  "url": "https://devpost.com/software/nap-ery6hi",
+  "winner": true,
+  "prizes": [
+   "First Prize"
+  ],
+  "built": [
+   "anthropic-claude-api",
+   "bunq-api",
+   "claude-vision",
+   "fastapi",
+   "framer-motion",
+   "javascript",
+   "node.js",
+   "postgresql",
+   "python",
+   "react",
+   "react-leaflet",
+   "supabase",
+   "supabase-realtime",
+   "supabase-storage",
+   "tailwind-css",
+   "uvicorn",
+   "vite"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "bunq-hackathon-7-0",
+  "title": "Flashdrop",
+  "tagline": "FlashDrop turns any real-world item into a live store in seconds: snap it, describe it, AI builds the listing, and bunq powers instant QR payments with live inventory updates.",
+  "url": "https://devpost.com/software/flashdrop-4z6s0c",
+  "winner": true,
+  "prizes": [
+   "Second Prize"
+  ],
+  "built": [
+   "bunq-api",
+   "fastapi",
+   "ngrok",
+   "react",
+   "sqlite"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "bunq-hackathon-7-0",
+  "title": "bunqAhead",
+  "tagline": "Keep your calendar and money in sync. bunqAhead analyses upcoming events and creates bunq saving goals.",
+  "url": "https://devpost.com/software/top-secret-project-i38kas",
+  "winner": true,
+  "prizes": [
+   "Third Prize"
+  ],
+  "built": [
+   "agent-development-kit",
+   "bunq",
+   "claude",
+   "claude-vision-api",
+   "copilot",
+   "gemini",
+   "neon",
+   "nextjs",
+   "typescript",
+   "vercel",
+   "vision",
+   "vscode"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "fetch-ai-hackathon",
+  "title": "TravelGenie AI-Agent",
+  "tagline": "TravelGenie is more than a travel planner\u2014it's an intelligent agent ecosystem designed to make your journey planning seamless, enjoyable, and informative.",
+  "url": "https://devpost.com/software/travelgenie-ai-agent",
+  "winner": true,
+  "prizes": [
+   "Fetch.ai Nexus Award"
+  ],
+  "built": [
+   "agentverse",
+   "fetch.ai",
+   "gemini",
+   "google-cloud",
+   "google-geocoding",
+   "google-maps",
+   "langchain",
+   "llm",
+   "openweathermap",
+   "python",
+   "react-native"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "fetch-ai-hackathon",
+  "title": "Story.AI agents and others",
+  "tagline": "Story.ai is your AI therapy companion\u2014helping you heal, grow, and rewrite your life story through smart journaling, daily routines, and personalized mental wellness insights.",
+  "url": "https://devpost.com/software/story-ai-agents-and-others",
+  "winner": true,
+  "prizes": [
+   "Agentverse Champion"
+  ],
+  "built": [
+   "agentverse",
+   "fastapi",
+   "fetch.ai",
+   "firebase",
+   "nextjs",
+   "uagents"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "fetch-ai-hackathon",
+  "title": "TL Digital Waste Monitoring Network",
+  "tagline": "AI agents and community reporting to transform Timor-Leste's waste management through intelligent analysis, hotspot detection, and data-driven cleanup prioritization.",
+  "url": "https://devpost.com/software/tl-digital-waste-monitoring-network",
+  "winner": true,
+  "prizes": [
+   "Fetch.ai AI Agent Trailblazer Prize"
+  ],
+  "built": [
+   "agentverse.ai",
+   "amazon-web-services",
+   "asi1.ai",
+   "fetch.ai-sdk",
+   "flask",
+   "flutter/dart",
+   "mysql",
+   "next.js",
+   "python",
+   "s3"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "finance-cybersecurity2026",
+  "title": "DataFirst",
+  "tagline": "DataFirst protects people from AI voice scams and phishing in real time. It analyzes suspicious calls, language and screenshots on device, delivering private warnings before users share money or data.",
+  "url": "https://devpost.com/software/datafirst-q8dyb6",
+  "winner": true,
+  "prizes": [
+   "First Place"
+  ],
+  "built": [
+   "codex",
+   "coreml",
+   "swift",
+   "swiftui",
+   "xcode"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "finance-cybersecurity2026",
+  "title": "VERIFYLENS/TRUTHSCAN",
+  "tagline": "The Forensic Lens for Digital Truth.",
+  "url": "https://devpost.com/software/verifylens-truthscan",
+  "winner": true,
+  "prizes": [
+   "All Participants",
+   "Second Place"
+  ],
+  "built": [
+   "ai",
+   "cyber",
+   "deepfake",
+   "forensic",
+   "python"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "finance-cybersecurity2026",
+  "title": "ScamShield",
+  "tagline": "Paste any suspicious SMS, email or link. ScamShield explains the red flags, catches fake-bank look-alike links, and hides your card and OTP numbers before you report it. 100% on-device.",
+  "url": "https://devpost.com/software/scamshield-bum97j",
+  "winner": true,
+  "prizes": [
+   "Third"
+  ],
+  "built": [
+   "ai-assisted-development",
+   "anthropic",
+   "claude",
+   "client-side",
+   "clipboard-api",
+   "conic-gradient",
+   "css3",
+   "cybersecurity",
+   "dark-mode",
+   "explainable-ai",
+   "fintech",
+   "fraud-detection",
+   "github",
+   "google-fonts",
+   "html5",
+   "javascript",
+   "levenshtein-distance",
+   "luhn-algorithm",
+   "phishing-detection",
+   "privacy-by-design",
+   "regex",
+   "render",
+   "responsive-design",
+   "upi"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "gqhacks",
+  "title": "Quant Crucible",
+  "tagline": "Fear makes people sell at any price. We show the patient buyer on the other side gets paid most when fear peaks, and we report every test we ran, including the ones that failed.",
+  "url": "https://devpost.com/software/velaris-w8cz1r",
+  "winner": true,
+  "prizes": [
+   "MLH: Best Use of ElevenLabs - [Wireless Earbuds]"
+  ],
+  "built": [
+   "ai",
+   "algorithmic",
+   "analytics",
+   "artificial",
+   "backtesting",
+   "data",
+   "elevenlabs",
+   "fastapi",
+   "finance",
+   "financial",
+   "fintech",
+   "gemini",
+   "generative",
+   "google",
+   "intelligence",
+   "learning",
+   "machine",
+   "python",
+   "quantitative",
+   "react",
+   "real-time",
+   "trading",
+   "voice",
+   "websockets"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "gqhacks",
+  "title": "Spin vs. Substance",
+  "tagline": "We use Gemini to read biotech trial press releases against the endpoint each company registered beforehand, and trade the gap between spin and substance.",
+  "url": "https://devpost.com/software/spin-vs-substance",
+  "winner": true,
+  "prizes": [
+   "MLH: Best Use of Gemini API - [MLH Swag Kits]"
+  ],
+  "built": [
+   "aact",
+   "databento",
+   "gemini-api",
+   "git",
+   "github",
+   "google-gemini",
+   "massive",
+   "matplotlibs",
+   "numpy",
+   "pandas",
+   "postgresql",
+   "pydantic",
+   "python",
+   "sec-edgar",
+   "webull-openapi"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "gqhacks",
+  "title": "BackFill",
+  "tagline": "Backfill turns FDA drug shortages into trading signals by identifying publicly listed competitors positioned to fill the supply gaps left by disrupted manufacturers.",
+  "url": "https://devpost.com/software/backfill-1kpq2o",
+  "winner": true,
+  "prizes": [
+   "MLH: Best Use of Solana - [Ledger Nano S Plus]"
+  ],
+  "built": [
+   "caddy",
+   "gemini",
+   "internet-archive",
+   "javascript",
+   "pandas",
+   "postgresql",
+   "python",
+   "snowflake",
+   "solana",
+   "tiger-data",
+   "timescaledb",
+   "vultr",
+   "webull"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "gqhacks",
+  "title": "CloseWatch",
+  "tagline": "The closing push is real, but it's a cost, not a profit; so, we built a tool to warn funds before they pay it.",
+  "url": "https://devpost.com/software/closewatch",
+  "winner": true,
+  "prizes": [
+   "MLH: Best Use of Tiger Data - [Stream Deck Mini]"
+  ],
+  "built": [
+   "backtesting",
+   "data-visualisation",
+   "databento",
+   "fastapi",
+   "github",
+   "numpy",
+   "pandas",
+   "plotly",
+   "python",
+   "risk-management",
+   "scikit-learn",
+   "streamlit",
+   "time-series-analysis",
+   "timescaledb",
+   "xgboost"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "gqhacks",
+  "title": "Pricing the Buildout",
+  "tagline": "Pricing the Buildout tests whether infrastructure-company disclosures contain equity signals\u2014and whether they survive point-in-time controls, transaction costs, and risk analysis.",
+  "url": "https://devpost.com/software/quantum-goon",
+  "winner": true,
+  "prizes": [
+   "MLH: Best Use of Vultr - [Portable Screens]"
+  ],
+  "built": [
+   "backtesting",
+   "c++",
+   "kdb+",
+   "massive",
+   "ocaml",
+   "options",
+   "orderbook",
+   "postgresql",
+   "python",
+   "q",
+   "qiskit",
+   "snowflake",
+   "tigerdata",
+   "time-series",
+   "vultr"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "gqhacks",
+  "title": "PRISM",
+  "tagline": "PRISM (Price Reaction & Impulse Signal Model) is a cryptocurrency trading strategy designed to capture price continuation after unusual market movements with four-hour time resolution.",
+  "url": "https://devpost.com/software/prism-wqmpxn",
+  "winner": true,
+  "prizes": [
+   "MLH: Best Use of Snowflake API - [Raspberry Pi 4]"
+  ],
+  "built": [
+   "databento",
+   "openai",
+   "python",
+   "snowflake",
+   "tigerdata",
+   "webull"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "gqhacks",
+  "title": "Reading the fine print",
+  "tagline": "An LLM reads every pharma 8-K the minute it's filed and trades the stock against XPH. Out of sample it returned +61% with Sharpe 2.1 and almost no market beta.",
+  "url": "https://devpost.com/software/reading-the-fine-print",
+  "winner": true,
+  "prizes": [
+   "Systematic Trading"
+  ],
+  "built": [
+   "chatgpt",
+   "claude",
+   "edgar",
+   "gemini",
+   "json",
+   "llm",
+   "massive",
+   "matplotlib",
+   "python",
+   "vscode",
+   "webull"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "gqhacks",
+  "title": "PolyBridge",
+  "tagline": "Option prices forecast Polymarket stock contracts 11% more accurately than Polymarket. PolyBridge measures the gap and trades only signals that pass tests written in advance.",
+  "url": "https://devpost.com/software/polybridge",
+  "winner": true,
+  "prizes": [
+   "Systematic Trading"
+  ],
+  "built": [
+   "c++",
+   "elevenlabs",
+   "fastapi",
+   "gemini",
+   "kalshi",
+   "latex",
+   "matplot",
+   "next.js",
+   "numpy",
+   "openai",
+   "polymarket",
+   "pybind11",
+   "python",
+   "react",
+   "simdjson"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "gqhacks",
+  "title": "A MultiPlanetary Exchange System",
+  "tagline": "An exchange that works across light-minute delay. Every asset sits on one home ledger, deals lock then commit, and price contracts settle on a signed print, so no balance is ever lost or double-spent.",
+  "url": "https://devpost.com/software/a-multiplanetary-exchange-system",
+  "winner": true,
+  "prizes": [
+   "Quantitative Puzzles"
+  ],
+  "built": [
+   "git",
+   "github",
+   "latex",
+   "markdown",
+   "matplotlib",
+   "numpy",
+   "python",
+   "scipy",
+   "slidev",
+   "vue"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "gqhacks",
+  "title": "A Safe and Reliable MultiPlanetary Exchange System",
+  "tagline": "We present a prefunded design for trading equities and a capped futures contract across the nine settlements of the MultiPlanetary Exchange System.",
+  "url": "https://devpost.com/software/a-safe-and-reliable-multiplanetary-exchange-system",
+  "winner": true,
+  "prizes": [
+   "Quantitative Puzzles"
+  ],
+  "built": [
+   "html5",
+   "javascript",
+   "latex",
+   "matplotlib",
+   "numpy",
+   "overleaf",
+   "pillow",
+   "pyodide",
+   "python",
+   "webassembly"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "gqhacks",
+  "title": "Low Taper Fade",
+  "tagline": "We tested if investors overpay for puts after surprise leadership 8-Ks. Pre-registered, net of costs, on 2024\u201326 data: selling puts after fresh filings did worse than ordinary days.",
+  "url": "https://devpost.com/software/low-taper-fade",
+  "winner": true,
+  "prizes": [
+   "Massive Track"
+  ],
+  "built": [
+   "html5",
+   "jupyter",
+   "massive",
+   "python"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "gqhacks",
+  "title": "DTC_hardware",
+  "tagline": "Optimized FPGA Calculations to BRAM",
+  "url": "https://devpost.com/software/dtc-6thzuw",
+  "winner": true,
+  "prizes": [
+   "Hardware Track"
+  ],
+  "built": [
+   "python",
+   "vhdl"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "gqhacks",
+  "title": "whale_watching",
+  "tagline": "we r whale watchers & we luuuv mispricing & we luuuuv small-cap biotechs",
+  "url": "https://devpost.com/software/qrhack",
+  "winner": true,
+  "prizes": [
+   "Best Use of Databento"
+  ],
+  "built": [
+   "backtesting",
+   "databento",
+   "jev",
+   "jupyter",
+   "llm",
+   "massive-api",
+   "matplotlib",
+   "nasa-firms",
+   "numpy",
+   "openstreetmap",
+   "options-trading",
+   "pandas",
+   "python",
+   "quantitative-finance",
+   "satellite-data",
+   "sec-edgar"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "lmaedgehackathon",
+  "title": "Syndicate Ledger",
+  "tagline": "AI-powered payment reconciliation for syndicated loans. Single source of truth replacing Excel chaos with real-time transparency, LMA compliance, and automated dispute resolution.",
+  "url": "https://devpost.com/software/syndicate-ledger",
+  "winner": true,
+  "prizes": [
+   "First Place"
+  ],
+  "built": [
+   "next.js",
+   "postgresql",
+   "prisma",
+   "tailwind"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "lmaedgehackathon",
+  "title": "Sentinel",
+  "tagline": "Protecting lender capital from collateral stripping and priming risks using bank-grade Agentic AI.",
+  "url": "https://devpost.com/software/sentinel-2kwp1n",
+  "winner": true,
+  "prizes": [
+   "Second Place"
+  ],
+  "built": [
+   "docker",
+   "fastapi",
+   "framer-motion",
+   "generative-ai",
+   "google-gemini",
+   "next.js",
+   "pdfplumber",
+   "postgresql",
+   "python",
+   "react",
+   "render",
+   "sqlalchemy",
+   "tailwind",
+   "typescript",
+   "vercel"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "lmaedgehackathon",
+  "title": "Nixora",
+  "tagline": "Nixora brings loan markets into the digital age by transforming loan agreements into AI-powered, interoperable data with automated tracking, collaboration, and workflow integrations.",
+  "url": "https://devpost.com/software/nixora",
+  "winner": true,
+  "prizes": [
+   "Third Place"
+  ],
+  "built": [
+   "aiven-database",
+   "chrome",
+   "cloudinary",
+   "docker",
+   "firebase-cloud-messaging",
+   "gemini-3.0-flash",
+   "gemini-3.0-pro",
+   "google-calendar",
+   "google-cloud-console",
+   "google-document-ai",
+   "google-vertex-ai",
+   "goole-cloud-storage",
+   "java",
+   "nextjs",
+   "react-js",
+   "redis",
+   "redis-cache",
+   "resend-mail",
+   "spring-boot",
+   "trello"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "lmaedgehackathon",
+  "title": "Coven",
+  "tagline": "Coven helps teams understand loans by turning documents into visual timelines with real-time covenant status, risk signals, and clear explanations.",
+  "url": "https://devpost.com/software/coven-x0sbof",
+  "winner": true,
+  "prizes": [
+   "Honourable Mentions"
+  ],
+  "built": [
+   "django",
+   "framer",
+   "groq",
+   "jwt",
+   "postgresql",
+   "react",
+   "recharts",
+   "render",
+   "tailwind",
+   "typescript",
+   "vercel"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "lmaedgehackathon",
+  "title": "Credenza",
+  "tagline": "Intelligent Loan Document Assembly that helps BUILD and ANALYSE loan documents correctly from\nthe start with live dependency tracking.",
+  "url": "https://devpost.com/software/credenza",
+  "winner": true,
+  "prizes": [
+   "Honourable Mentions"
+  ],
+  "built": [
+   "framer",
+   "lucide",
+   "react",
+   "typescript"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "merrimack-fidhacks-2026",
+  "title": "JourneyDex",
+  "tagline": "Have you felt imposter syndrome? Or wished you could see your progress without needing to perform for anyone. Introducing JourneyDex; a personal productivity app designed to track your microwins.",
+  "url": "https://devpost.com/software/journeydex",
+  "winner": true,
+  "prizes": [
+   "1st place Merrimack FidHacks Winners"
+  ],
+  "built": [
+   "anthropic",
+   "apis",
+   "javascript",
+   "promptengineering",
+   "react",
+   "supabase"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "merrimack-fidhacks-2026",
+  "title": "Busy Bee",
+  "tagline": "Grow yourself one micro-win at a time",
+  "url": "https://devpost.com/software/busy-bee-gfqopm",
+  "winner": true,
+  "prizes": [
+   "2nd place Merrimack FidHacks Winners"
+  ],
+  "built": [
+   "claude",
+   "gemini",
+   "html",
+   "javascript",
+   "react",
+   "supabase"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "merrimack-fidhacks-2026",
+  "title": "Stellar",
+  "tagline": "A constellation-based dashboard for visualizing experiences and skill growth",
+  "url": "https://devpost.com/software/constellation-su23q6",
+  "winner": true,
+  "prizes": [
+   "3rd place Merrimack FidHacks Winners"
+  ],
+  "built": [
+   "claude",
+   "javascript",
+   "react",
+   "vite"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "mnee-eth",
+  "title": "Flowpay",
+  "tagline": "We extend the x402 protocol with payment streaming for AI agents. Agents can automatically negotiate payments when they hit a paywall; money flows like a utility meter while services are consumed.",
+  "url": "https://devpost.com/software/flowpay-5mefh4",
+  "winner": true,
+  "prizes": [
+   "Best AI / Agent Payments Project"
+  ],
+  "built": [
+   "express.js",
+   "hardhat",
+   "react",
+   "solidity",
+   "vite"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "mnee-eth",
+  "title": "Coal - Programmable Commerce",
+  "tagline": "Coal is the programmable commerce layer for the MNEE ecosystem. Accept stablecoin payments, automate revenue splits, and integrate via a single API, no smart contracts required.",
+  "url": "https://devpost.com/software/coal-programmable-commerce",
+  "winner": true,
+  "prizes": [
+   "Best Commerce & Creator Infrastructure"
+  ],
+  "built": [
+   "alchemyapi",
+   "better-auth",
+   "framer-motion",
+   "iconsax",
+   "mnee-sdk",
+   "next.js",
+   "postgresql",
+   "prisma",
+   "tailwind-css",
+   "typescript",
+   "uploadthing",
+   "vercel",
+   "viem",
+   "wagmi"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "mnee-eth",
+  "title": "CraftPay",
+  "tagline": "CraftPay converts X/Twitter engagement into instant MNEE stablecoin payouts on Ethereum.",
+  "url": "https://devpost.com/software/craftpay",
+  "winner": true,
+  "prizes": [
+   "Runner-Up Awards"
+  ],
+  "built": [
+   "ethereum-mainnet",
+   "ethers.js",
+   "express.js",
+   "mnee-stablecoin",
+   "next.js",
+   "node.js",
+   "postgresql",
+   "prisma",
+   "react",
+   "shadcn/ui",
+   "solidity",
+   "tailwindcss",
+   "typescript",
+   "x-api-v2"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "mnee-eth",
+  "title": "AutoTrust AI Escrow",
+  "tagline": "A web app based on the MNEE blockchain that acts as a bridge between developers and employers by integrating the MNEE typescript SDK and ETH smart contracts.",
+  "url": "https://devpost.com/software/provera",
+  "winner": true,
+  "prizes": [
+   "Runner-Up Awards"
+  ],
+  "built": [
+   "express.js",
+   "firebase",
+   "gemini",
+   "next.js",
+   "node.js",
+   "solidity",
+   "tailwind",
+   "typescript"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "north-carolina-fidhacks-2026",
+  "title": "Sprout",
+  "tagline": "Plant seeds of financial freedom",
+  "url": "https://devpost.com/software/sprout-y0vz9t",
+  "winner": true,
+  "prizes": [
+   "1st place North Carolina FidHacks Winners"
+  ],
+  "built": [
+   "figma",
+   "nextjs",
+   "postgresql",
+   "react",
+   "supabase",
+   "tailwind",
+   "typescript"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "north-carolina-fidhacks-2026",
+  "title": "Miss Manual",
+  "tagline": "Learn financial literacy without the lecture or the lingo, just the way Gen Z likes it!",
+  "url": "https://devpost.com/software/miss-manual",
+  "winner": true,
+  "prizes": [
+   "2nd place North Carolina FidHacks Winners"
+  ],
+  "built": [
+   "html",
+   "java"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "north-carolina-fidhacks-2026",
+  "title": "Budget Bloom",
+  "tagline": "Make Your Wallet Boom With Budget Bloom!",
+  "url": "https://devpost.com/software/budget-bloom-t3gseh",
+  "winner": true,
+  "prizes": [
+   "3rd place North Carolina FidHacks Winners"
+  ],
+  "built": [
+   "claude",
+   "react-native",
+   "typescript"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "paris-fintech-hackathon-2026",
+  "title": "Fundr",
+  "tagline": "N/A",
+  "url": "https://devpost.com/software/fundr-hk3i2m",
+  "winner": true,
+  "prizes": [
+   "Station F Workspace",
+   "Lovable Credits",
+   "Portage Ventures",
+   "3rd place"
+  ],
+  "built": [
+   "python"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "paris-fintech-hackathon-2026",
+  "title": "Silkpay",
+  "tagline": "We allow african merchants to trade without borders.",
+  "url": "https://devpost.com/software/silkpay",
+  "winner": true,
+  "prizes": [
+   "Station F Workspace",
+   "Lovable Credits",
+   "Portage Ventures",
+   "2nd place"
+  ],
+  "built": [
+   "fastapi",
+   "nextjs",
+   "solidity",
+   "supabase",
+   "vercel"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "paris-fintech-hackathon-2026",
+  "title": "MRO Pilot",
+  "tagline": "MroPilot is an AI procurement copilot for industrial SMEs that detects MRO replenishment needs, selects suppliers, prepares orders, and complete the payment workflow end to end.",
+  "url": "https://devpost.com/software/temporaryteamname",
+  "winner": true,
+  "prizes": [
+   "Station F Workspace",
+   "Lovable Credits",
+   "Portage Ventures",
+   "1st place"
+  ],
+  "built": [
+   "css",
+   "google-cloud",
+   "html5",
+   "python",
+   "react",
+   "ts"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "scoop-ai-hackathon-beta",
+  "title": "Slack-A-Vibe Agent",
+  "tagline": "Slack-A-Vibe is a coding agent that lives inside Slack, right where all your stakeholders already are. It integrates with GitHub, SpoonOS, Jira, and supports concurrent runs.",
+  "url": "https://devpost.com/software/slack-a-vibe-agent",
+  "winner": true,
+  "prizes": [
+   "Track Champion"
+  ],
+  "built": [
+   "github-api",
+   "open-ai-api",
+   "python",
+   "slack-bot-api",
+   "spoon-ai"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "sdxucsd-agent-hackathon",
+  "title": "Nialink",
+  "tagline": "Index and query the entirety of your Discord server with the power of Nia AI.",
+  "url": "https://devpost.com/software/nialink",
+  "winner": true,
+  "prizes": [
+   "Track 1: Nozomio Labs (1st place)"
+  ],
+  "built": [
+   "discord",
+   "javascript",
+   "nia"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "sdxucsd-agent-hackathon",
+  "title": "Secondbrain",
+  "tagline": "Secondbrain turns everyday conversations into an actionable relationship memory system, automatically capturing who you met, what you promised, and providing this to your agents via Nia.",
+  "url": "https://devpost.com/software/secondbrain-i47nzr",
+  "winner": true,
+  "prizes": [
+   "Track 1: Nozomio Labs (2nd place)"
+  ],
+  "built": [
+   "next.js"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "sdxucsd-agent-hackathon",
+  "title": "Audt",
+  "tagline": "We built Nia for Patents R&D and Filing.",
+  "url": "https://devpost.com/software/audt",
+  "winner": true,
+  "prizes": [
+   "Track 1: Nozomio Labs (3rd place)"
+  ],
+  "built": [
+   "react"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "sdxucsd-agent-hackathon",
+  "title": "rewind",
+  "tagline": "Rewind lets you visually rewind coding agents to the moment they went wrong and fork a new approach \u2014 preserving all context, from your phone, in minutes, on the fly.",
+  "url": "https://devpost.com/software/rewind-2e0ckn",
+  "winner": true,
+  "prizes": [
+   "Track 2: Omnara (1st place)"
+  ],
+  "built": [
+   "claude",
+   "import-claude-session",
+   "message-history",
+   "next.js-15",
+   "omnara-api-(session-management",
+   "tailwind-css-4",
+   "typescript",
+   "workspace-launching)"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "sdxucsd-agent-hackathon",
+  "title": "Omnara Gmail Triage",
+  "tagline": "A CLI that fetches new Gmail messages as JSON and triages them via Omnara, sorting your inbox into priority, junk, and follow-up automatically. The whole thing runs from the terminal.",
+  "url": "https://devpost.com/software/omnara-gmail-triage",
+  "winner": true,
+  "prizes": [
+   "Track 2: Omnara (2nd place)"
+  ],
+  "built": [
+   "typescript"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "sdxucsd-agent-hackathon",
+  "title": "Audiate",
+  "tagline": "Music seen. Music felt",
+  "url": "https://devpost.com/software/audiate",
+  "winner": true,
+  "prizes": [
+   "Track 2: Omnara (3rd place)"
+  ],
+  "built": [
+   "ai/ml",
+   "crepe",
+   "librosa",
+   "omnara",
+   "python",
+   "swift"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "sdxucsd-agent-hackathon",
+  "title": "AgentMarketSim",
+  "tagline": "Bloomberg terminal for prediction markets (Kalshi, Polymarket, Forum)",
+  "url": "https://devpost.com/software/agentmarketsim",
+  "winner": true,
+  "prizes": [
+   "Track 3: Forum (1st place)"
+  ],
+  "built": [
+   "gpt-4o",
+   "python",
+   "streamlit"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "sdxucsd-agent-hackathon",
+  "title": "DeBet",
+  "tagline": "Prediction markets reward being right. DeBet rewards being smart. The first argument-quality exchange where your payout is determined by the strength of your reasoning, not the flip of an outcome.",
+  "url": "https://devpost.com/software/debet-8mgxwa",
+  "winner": true,
+  "prizes": [
+   "Track 3: Forum (2nd place)"
+  ],
+  "built": [
+   "anthropic-api",
+   "auth",
+   "eslint",
+   "next.js",
+   "node.js",
+   "openai-api",
+   "pg",
+   "postsgresql",
+   "python",
+   "react",
+   "solana",
+   "supabase",
+   "typescript"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "sdxucsd-agent-hackathon",
+  "title": "Echelon AI",
+  "tagline": "We explain why stocks move \u2014 combining cultural signals and financial metrics into one score. First platform of its kind. Not a prediction. A narrative.\"",
+  "url": "https://devpost.com/software/echelon-ai",
+  "winner": true,
+  "prizes": [
+   "Track 3: Forum (3rd place)"
+  ],
+  "built": [
+   "groq-api-(llama-3.3-70b)",
+   "python-3.14",
+   "react-18",
+   "tailwindcss",
+   "tavily-api",
+   "typescript",
+   "vite",
+   "yahoo-finance2",
+   "yfinance"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Skeptic",
+  "tagline": "Every agent is handed tool documentation and told to trust it. This one doesn't. It experiments on its tools, learns what they really do, drops beliefs that stop being true, and publishes the spec.",
+  "url": "https://devpost.com/software/skeptic-vczylb",
+  "winner": true,
+  "prizes": [
+   "Track 1 - 1st Place - Cash Prize by Maximor",
+   "Track 1 - AI Grants India Credits",
+   "Track 1 - 1st Place - Dodo Payments Credits"
+  ],
+  "built": [
+   "agent-orchestrator",
+   "claude-code",
+   "codex",
+   "fastapi",
+   "glm-4.7-flash",
+   "httpx",
+   "javascript",
+   "model-context-protocol",
+   "notion-api",
+   "pytest",
+   "python",
+   "tensormux",
+   "uvicorn"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Loop",
+  "tagline": "An agent that closes the loop on its own mistakes, remembering what worked and skipping what didn't, run after run.",
+  "url": "https://devpost.com/software/loop-9ndtuh",
+  "winner": true,
+  "prizes": [
+   "Track 1 - 2nd Place - Cash Prize by Maximor",
+   "Track 1 - AI Grants India Credits",
+   "Track 1 - 2nd Place - Dodo Payments Credits"
+  ],
+  "built": [
+   "agentorchestrator",
+   "docker",
+   "n8n",
+   "neatlogs",
+   "neo4j",
+   "node.js",
+   "ollama",
+   "opentelemetry",
+   "sqlite",
+   "tensormux",
+   "typescript",
+   "vercel"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Reckon",
+  "tagline": "Improper payments cost governments and companies hundreds of billions a year. Reckon reads every alert, dismisses the explainable ones, and sends the rest to a named approver with evidence.",
+  "url": "https://devpost.com/software/reckon",
+  "winner": true,
+  "prizes": [
+   "Track 2 - 1st Place - Cash Prize by Maximor",
+   "Track 2 - AI Grants India Credits",
+   "Track 2 - 1st Place - Dodo Payments Credits"
+  ],
+  "built": [
+   "agent-orchestrator",
+   "asyncio",
+   "fastapi",
+   "git",
+   "github",
+   "httpx",
+   "llm",
+   "mypy",
+   "pandas",
+   "pydantic",
+   "pytest",
+   "python",
+   "react",
+   "rest-api",
+   "ruff",
+   "tailwindcss",
+   "tmux",
+   "typescript",
+   "uv",
+   "uvicorn",
+   "vite"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "PPV Memory for Invoice Processing | Track 2",
+  "tagline": "An AP agent that flags a price variance once, learns how it was resolved, and never asks about the same case again.",
+  "url": "https://devpost.com/software/invoice-processing-8bl14n",
+  "winner": true,
+  "prizes": [
+   "Track 2 - 2nd Place - Cash Prize by Maximor",
+   "Track 2 - AI Grants India Credits",
+   "Track 2 - 2nd Place - Dodo Payments Credits"
+  ],
+  "built": [
+   "agent-orchestrator",
+   "ai-agents",
+   "claude",
+   "fastapi",
+   "finance-automation",
+   "human-in-the-loop",
+   "invoice-processing",
+   "langgraph",
+   "nextjs",
+   "ocr",
+   "python",
+   "sqlite",
+   "tensormux"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Unwritten",
+  "tagline": "Unwritten learns the rules nobody wrote down\u2014turning past team decisions into an evidence-backed Rulebook that helps agents act with organizational context.",
+  "url": "https://devpost.com/software/unwritten-5v6qiu",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "agentorchestrator",
+   "aiagent",
+   "claude",
+   "claudecode",
+   "git",
+   "github",
+   "llm",
+   "machine-learning",
+   "node.js",
+   "rag",
+   "remotion",
+   "typescript",
+   "vitest"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Verity",
+  "tagline": "\"Don't trust the agent's confidence. Trust what passed.\"",
+  "url": "https://devpost.com/software/verity-an5cp8",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "ao",
+   "dodopayments",
+   "maximor",
+   "typescript"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Wireup BY TANISH",
+  "tagline": "AI workspace to designing, running, evaluating, and improving specialized agents.",
+  "url": "https://devpost.com/software/foundry-oqpx9m",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "neatlogs",
+   "python",
+   "react",
+   "typescript"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "The Agent That Learns From Its Own Mistakes",
+  "tagline": "An agent that tries a real GitHub API task, fails honestly, diagnoses its own mistakes, writes itself lessons, and gets measurably better across rounds  built entirely inside AO.",
+  "url": "https://devpost.com/software/dds",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "agentorchestrate",
+   "css3",
+   "gpt-5-nano",
+   "html5",
+   "python"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "OCCAM",
+  "tagline": "The Architect of Efficient Automatic Multi Agent Systems (A-MAS). Built for Track 1. The demo video task shows OCCAM creating an architecture for a well known headache in the FX invoice workflows.",
+  "url": "https://devpost.com/software/occam",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "agent-orchestrator",
+   "neatlogs",
+   "python",
+   "textual"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Journeyman",
+  "tagline": "Journeyman is a learning agent that improves at third-party tools without prompt rewrites. It learns from failures, versions its playbook, re-runs safely,and promotes only after hold-out validation.",
+  "url": "https://devpost.com/software/journeyman-g6c3kd",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "aimlapi",
+   "embeddings",
+   "github",
+   "model-context-protocol",
+   "neatlogs",
+   "observability",
+   "openai",
+   "pytest",
+   "python",
+   "rag",
+   "react",
+   "tensormux",
+   "typescript",
+   "vite",
+   "vitest"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Company Zero",
+  "tagline": "Give Company Zero an outcome and a budget. It builds the organization needed to deliver it, then restructures itself when execution proves the organization is wrong.",
+  "url": "https://devpost.com/software/company-zero",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "agents",
+   "ai",
+   "ao",
+   "api",
+   "mcp",
+   "neatlogs",
+   "next.js",
+   "node.js",
+   "postgresql",
+   "react",
+   "rest",
+   "supabase",
+   "tensormux",
+   "typescript",
+   "vercel"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Cascade-Router",
+  "tagline": "Cascade-Router is a speculative execution router for AI agents that slashes costs by sandboxing cheap student models and seamlessly falling back to powerful teacher models upon schema or logic failure",
+  "url": "https://devpost.com/software/cascade-router",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "agent-orchestrator",
+   "ai-agents",
+   "api",
+   "backend",
+   "bun",
+   "deepseek",
+   "docker",
+   "express.js",
+   "git",
+   "json-schema",
+   "llms",
+   "neatlogs",
+   "neon",
+   "node-vm",
+   "node.js",
+   "ollama",
+   "pgvector",
+   "postgresql",
+   "prisma",
+   "speculative-execution",
+   "tensormux",
+   "typescript",
+   "vector-database"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "AutoCadent-track 1",
+  "tagline": "Engineering, in the loop-track 1",
+  "url": "https://devpost.com/software/autocadent",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "html",
+   "javascript",
+   "python"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Tacit",
+  "tagline": "Tacit learns unwritten operational rules from human corrections,applies them only where evidence supports them, and unlearns them when reality changes turning repeated exceptions into safe automation.",
+  "url": "https://devpost.com/software/tacit-ijaow5",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "ao",
+   "css",
+   "html",
+   "javascript",
+   "node.js",
+   "tensormux",
+   "vercel"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Self-Improving Agent Loop",
+  "tagline": "AI agents are random, so a score going up might be luck. This system improves agents automatically, but first measures how much the score moves on its own, then rejects any gain smaller than that",
+  "url": "https://devpost.com/software/self-improving-agent-loop",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "agent-evaluation",
+   "ai-agents",
+   "cli",
+   "git",
+   "github",
+   "glm",
+   "gpt-5-nano",
+   "json",
+   "llm",
+   "llm-evaluation",
+   "mcp",
+   "model-context-protocol",
+   "observability",
+   "openai",
+   "prompt-optimization",
+   "pydantic",
+   "pytest",
+   "python",
+   "requests",
+   "sandboxing",
+   "sqlite",
+   "statistical-analysis",
+   "subprocess",
+   "tensormux",
+   "zhipu-ai"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "SkillFoundry",
+  "tagline": "Agents that learn the tools, not just the task.",
+  "url": "https://devpost.com/software/skillfoundry",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "ao",
+   "github",
+   "glm-4.7-flash",
+   "opencode",
+   "pytest",
+   "python",
+   "tensormux"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Understudy",
+  "tagline": "learns how you make decisions from your own apps,  no labelling, no training setup. Then it proves what it learned on data it has never seen before.",
+  "url": "https://devpost.com/software/understudy-th4xvo",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "agent-orchestrator",
+   "github-actions",
+   "github-cli",
+   "gmail-api",
+   "neatlogs",
+   "node.js",
+   "openai",
+   "typescript",
+   "vitest"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "MAYDAY - RECON",
+  "tagline": "We break your finance agent on purpose - then teach it not to break the same way twice. MAYDAY RECON: because production is a terrible place to discover edge cases.",
+  "url": "https://devpost.com/software/mayday-recon",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "agentic-ai",
+   "ai-agents",
+   "benchmarking",
+   "data",
+   "docker",
+   "fastapi",
+   "fault-injection",
+   "fintech",
+   "llms",
+   "next.js",
+   "pydantic",
+   "python",
+   "react",
+   "recharts",
+   "sqlite",
+   "typescript"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Astra",
+  "tagline": "A self-improving AI agent that learns how to use unfamiliar tools.",
+  "url": "https://devpost.com/software/astra-va3e5y",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "agent",
+   "css",
+   "gemini",
+   "git",
+   "github",
+   "html",
+   "javascript",
+   "json",
+   "mcp",
+   "python"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Reco: Autonomous Agent Engineering System",
+  "tagline": "An autonomous agent engineering system that automatically designs, executes, benchmarks, diagnoses, and improves specialized AI agents through closed-loop hill climbing.",
+  "url": "https://devpost.com/software/reco-autonomous-agent-engineering-system",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "agent-orchestrator",
+   "agy",
+   "dodo-payments",
+   "fastapi",
+   "glm-4-7-flash",
+   "neatlogs",
+   "postgresql",
+   "pydantic",
+   "python",
+   "react",
+   "supabase",
+   "tailwindcss",
+   "tensormux",
+   "typescript",
+   "vite"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "MORPHOS - Autonomous Agent Evolution Platform (Track 1)",
+  "tagline": "MORPHOS is an autonomous agent-engineering platform that evolves AI agents through real execution, failure diagnosis, targeted mutation, memory, and multi-objective evaluation.",
+  "url": "https://devpost.com/software/morphos-autonomous-agent-evolution-platform",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "agents",
+   "ai",
+   "api",
+   "artificial",
+   "css",
+   "events",
+   "evolutionary",
+   "fastapi",
+   "github",
+   "intelligence",
+   "learning",
+   "machine",
+   "next.js",
+   "python",
+   "react",
+   "server-sent",
+   "tailwind",
+   "tensormux",
+   "three.js",
+   "typescript"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Forge",
+  "tagline": "An agent that learns a codebase's unwritten conventions by writing down what it learns, plus an outer loop that rewrites the agent's own code when memory isn't enough.",
+  "url": "https://devpost.com/software/forge-jhaxec",
+  "winner": true,
+  "prizes": [
+   "Track 1 - AI Grants India Credits"
+  ],
+  "built": [
+   "agent-orchestrator",
+   "anthropic-claude",
+   "git",
+   "github",
+   "github-api",
+   "html",
+   "javascript",
+   "json",
+   "neatlogs",
+   "pytest",
+   "python",
+   "pyyaml"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Autonomous shortpay resolution agent",
+  "tagline": "a narrow autonomous AR agent that learns a short-pay policy, runs it against incoming cash, escalates exceptions with accountant-legible reasoning, and improves after repeated human feedback.",
+  "url": "https://devpost.com/software/shortpay-resolution-agent",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "python"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Ledger Forge",
+  "tagline": "AI-Powered Finance Workflows, Built for the Office of the CFO",
+  "url": "https://devpost.com/software/ledger-forge",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "agent",
+   "agents",
+   "ao",
+   "deterministic",
+   "evaluation",
+   "fastapi",
+   "human-in-the-loop",
+   "javascript",
+   "litellm",
+   "matching",
+   "memory",
+   "openai",
+   "optimization",
+   "postgresql",
+   "pydantic",
+   "pytest",
+   "python",
+   "react",
+   "reconciliation",
+   "rule-based",
+   "sql",
+   "sqlite",
+   "structured",
+   "supabase"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Tickmark",
+  "tagline": "The month end close that gets cheaper every month. Tickmark codes the ledger, reconciles the bank, and compiles every correction a controller makes into a rule that then runs for zero model calls.",
+  "url": "https://devpost.com/software/tickmark",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "ai-sdk",
+   "ao",
+   "claude",
+   "clerk",
+   "codex",
+   "dodo",
+   "neatlogs",
+   "next.js",
+   "postgresql",
+   "react",
+   "supabase",
+   "tailwind",
+   "tensormux",
+   "typescript",
+   "vercel"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "APilot",
+  "tagline": "80 of 120 controlled invoices auto-posted (66.7% touchless) \u2014 and every exception is routed to a human with the exact evidence, on a deterministic, fully auditable engine.",
+  "url": "https://devpost.com/software/apilot-omxl0v",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "agent-orchestrator",
+   "fastapi",
+   "next.js",
+   "python",
+   "react",
+   "tailwind-css",
+   "tensormux",
+   "typescript"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "VeriBook",
+  "tagline": "An AI accounts-payable checker where the AI can hold an invoice but never approve one. Winner, CFO track, Syndicate by Maximor 2026.",
+  "url": "https://devpost.com/software/veribook",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "docling",
+   "github-actions",
+   "groq",
+   "llm",
+   "next.js",
+   "ocr",
+   "opencv",
+   "postgresql",
+   "python",
+   "react",
+   "supabase",
+   "typescript"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Sluice",
+  "tagline": "Sluice decides where a multi-entity company's cash should move each morning : optimal transfers under real covenants, and an honest escalation when there is no legal answer.",
+  "url": "https://devpost.com/software/sluice",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "linear-programming",
+   "pulp",
+   "python",
+   "sqlite",
+   "streamlit",
+   "tensormux"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Stratra",
+  "tagline": "Your accounting policy was never written down. Stratra reads it out of your journal entries, memos and Slack, then codes invoices by it \u2014 and asks a person when it can't justify the answer.",
+  "url": "https://devpost.com/software/stratra",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "agent-orchestrator",
+   "ai-agents",
+   "claude-code",
+   "fintech",
+   "groq",
+   "javascript",
+   "json",
+   "llm",
+   "pytest",
+   "python",
+   "react",
+   "vite"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Gray Office",
+  "tagline": "ERPNext Lite with AI Agent with Pinecone Memory",
+  "url": "https://devpost.com/software/gray-office",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "better-auth",
+   "d1",
+   "pinecone",
+   "r2",
+   "react-router",
+   "sqlite"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "ShortPay",
+  "tagline": "CFO teams pay extra freight fees before they check the bill. Shortpay lets you approve the right amount, and dispute the rest before cash leaves and keep the cash.",
+  "url": "https://devpost.com/software/to-be-decided-g0ucje",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "fastapi",
+   "neatlogs",
+   "pydantic",
+   "pydanticai",
+   "pypdf",
+   "python",
+   "react",
+   "tensormux"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Autonomous CFO: AI 3-Way Match",
+  "tagline": "An AI-powered Autonomous CFO that automates 3-way invoice matching across POs, GRNs, and invoices with human-in-the-loop exception handling and full audit compliance.",
+  "url": "https://devpost.com/software/autonomous-cfo-ai-3-way-match",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "json",
+   "neatlogs",
+   "openai",
+   "plotly",
+   "python",
+   "streamlit",
+   "tensormux"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "AutoCFO: The Autonomous Treasury & Reconciliation Agent",
+  "tagline": "A zero-click AI agent that autonomously ingests, reconciles, and resolves invoices using LLM reasoning.",
+  "url": "https://devpost.com/software/autocfo-the-autonomous-treasury-reconciliation-agent",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "fastapi",
+   "langchain",
+   "langgraph",
+   "postgresql",
+   "python",
+   "react",
+   "typescript"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "War Room",
+  "tagline": "Your AI treasury war room: detect the liquidity crisis, investigate it, stress-test the fix.",
+  "url": "https://devpost.com/software/war-room-cshk8o",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "alembic",
+   "dodo-payments",
+   "fastapi",
+   "gemini",
+   "httpx",
+   "hypothesis",
+   "mypy",
+   "next.js",
+   "node.js",
+   "postgresql",
+   "pydantic",
+   "pytest",
+   "python",
+   "react",
+   "ruff",
+   "sqlalchemy",
+   "sqlite",
+   "sqlmodel",
+   "tailwindcss",
+   "typescript",
+   "uvicorn"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "FinLearn",
+  "tagline": "self-learning financial context agent",
+  "url": "https://devpost.com/software/finlearn-c42fqa",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "ao",
+   "css3",
+   "express.js",
+   "react",
+   "tensormux-api"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Close Controller",
+  "tagline": "An autonomous month-end close: it books what it is certain about, queues the rest with evidence attached, and refuses to post a duplicate payment even when a human approves it.",
+  "url": "https://devpost.com/software/close-controller",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "agent-orchestrator",
+   "better-sqlite3",
+   "csv",
+   "fintech",
+   "google-gemini",
+   "neatlogs",
+   "next.js",
+   "node-test-runner",
+   "node.js",
+   "react",
+   "sqlite",
+   "tailwindcss",
+   "typescript",
+   "zod"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Meridian \u2014 Autonomous Month-End Close",
+  "tagline": "Meridian investigates month-end close evidence, verifies accounting deterministically, blocks unsupported postings, and keeps controllers in control.",
+  "url": "https://devpost.com/software/meridian-autonomous-month-end-close",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "agent",
+   "ai",
+   "api",
+   "automated",
+   "css",
+   "html",
+   "javascript",
+   "neatlogs",
+   "node.js",
+   "orchestrator",
+   "rest",
+   "sdk",
+   "sqlite",
+   "tensormux"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "Tieout",
+  "tagline": "An agent that only works the invoices that broke. It investigates each one across the ERP, email and a vendor portal with no API, then learns the policy from one approval so the next clears itself.",
+  "url": "https://devpost.com/software/tieout",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "fastapi",
+   "playwright",
+   "python",
+   "react",
+   "typescript",
+   "uvicorn"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "BotToWork",
+  "tagline": "Building an Autonomous Account Reconciliation Agent",
+  "url": "https://devpost.com/software/bottowork",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "agentorchestrator",
+   "cicd",
+   "github",
+   "neatlogs",
+   "neon",
+   "nextjs",
+   "python",
+   "render",
+   "tensormux",
+   "vercel"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "syndicate-by-maximor",
+  "title": "LedgerProof",
+  "tagline": "An autonomous finance control plane that reconciles financial data, investigates exceptions, independently verifies AI decisions, and escalates only when human judgment is required.",
+  "url": "https://devpost.com/software/ledgerproof",
+  "winner": true,
+  "prizes": [
+   "Track 2 - AI Grants India Credits"
+  ],
+  "built": [
+   "accounting",
+   "ai-agents",
+   "autonomous-agents",
+   "cryptography",
+   "csv",
+   "double-entry",
+   "enterprise-software",
+   "fastapi",
+   "financial-technology",
+   "fintech",
+   "multi-agent",
+   "n8n",
+   "nextjs",
+   "offline-first",
+   "pydantic",
+   "pytest",
+   "python",
+   "react",
+   "reconciliation",
+   "sha256",
+   "sox-compliance",
+   "tailwind-css",
+   "typescript",
+   "xlsx"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "westlake-fidhacks-2026",
+  "title": "Fluuurish",
+  "tagline": "Where Financial Confidence Bluuums.",
+  "url": "https://devpost.com/software/fluuurish",
+  "winner": true,
+  "prizes": [
+   "1st place Westlake FidHacks Winners"
+  ],
+  "built": [
+   "budgeting",
+   "community",
+   "docker",
+   "flower",
+   "gemini-api",
+   "learning",
+   "postgresql",
+   "railway",
+   "react-native",
+   "relative-growth",
+   "saving",
+   "stocks",
+   "vercel"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "westlake-fidhacks-2026",
+  "title": "Decoded",
+  "tagline": "Decoded is the first women-owned personal financial advisor app that has it all. From decoding your first offer letter to building long-term wealth, we cover everything nobody bothered to explain.",
+  "url": "https://devpost.com/software/decoded-qyxusk",
+  "winner": true,
+  "prizes": [
+   "2nd place Westlake FidHacks Winners"
+  ],
+  "built": [
+   "css",
+   "html",
+   "react",
+   "typescript",
+   "vite"
+  ],
+  "desc": ""
+ },
+ {
+  "event": "westlake-fidhacks-2026",
+  "title": "HERcapital",
+  "tagline": "Own your wallet. Own your future.",
+  "url": "https://devpost.com/software/hercapital",
+  "winner": true,
+  "prizes": [
+   "3rd place Westlake FidHacks Winners"
+  ],
+  "built": [
+   "expo-go",
+   "ios",
+   "react-native",
+   "sql",
+   "supabase",
+   "xcode",
+   "xcode-ios"
+  ],
+  "desc": ""
+ }
+]

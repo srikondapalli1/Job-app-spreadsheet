@@ -1,0 +1,2238 @@
+{
+ "K": {
+  "finance": 24,
+  "agent": 30
+ },
+ "stability_ari": {
+  "finance": [
+   0.46233006642165114,
+   0.4299044422194506,
+   0.44506475898700404,
+   0.49549043798567033,
+   0.437121784751416
+  ],
+  "agent": [
+   0.6060461749170513,
+   0.5892277796011237,
+   0.5698292234137207,
+   0.569751822810786,
+   0.5707600714748556
+  ]
+ },
+ "clusters": [
+  {
+   "cluster": "F00",
+   "group": "finance",
+   "n": 343,
+   "n_events": 20,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 0.8134110787172012,
+   "terms": [
+    "pay",
+    "money",
+    "paypal",
+    "paid",
+    "pays",
+    "payment",
+    "payments",
+    "family"
+   ],
+   "exemplars": [
+    {
+     "title": "Voice Checkout",
+     "url": "https://devpost.com/software/voice-checkout"
+    },
+    {
+     "title": "Chai Pot",
+     "url": "https://devpost.com/software/chai-pot"
+    },
+    {
+     "title": "PaySarthi",
+     "url": "https://devpost.com/software/paysarthi"
+    },
+    {
+     "title": "PayPatrol",
+     "url": "https://devpost.com/software/paypatrol"
+    },
+    {
+     "title": "PAYAGENT",
+     "url": "https://devpost.com/software/payagent-931waq"
+    }
+   ]
+  },
+  {
+   "cluster": "F01",
+   "group": "finance",
+   "n": 397,
+   "n_events": 4,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 0.9924433249370277,
+   "terms": [
+    "paypal",
+    "payment",
+    "payments",
+    "sandbox",
+    "paypal sandbox",
+    "financial",
+    "paypal payments",
+    "assistant"
+   ],
+   "exemplars": [
+    {
+     "title": "AI-Powered Smart Payment Assistant",
+     "url": "https://devpost.com/software/ai-powered-smart-payment-assistant"
+    },
+    {
+     "title": "PayPal SmartCart AI",
+     "url": "https://devpost.com/software/paypal-smartcart-ai"
+    },
+    {
+     "title": "PayPal Sentinel | AI-Powered Issue & Fraud Analytics",
+     "url": "https://devpost.com/software/paypal-sentinel-ai-powered-issue-fraud-analytics"
+    },
+    {
+     "title": "Title : Isabell 02",
+     "url": "https://devpost.com/software/title-isabell-02"
+    },
+    {
+     "title": "payflow ai",
+     "url": "https://devpost.com/software/paypal-smart-copilot"
+    }
+   ]
+  },
+  {
+   "cluster": "F02",
+   "group": "finance",
+   "n": 384,
+   "n_events": 14,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 0.8411458333333334,
+   "terms": [
+    "payment",
+    "payments",
+    "trust",
+    "pay",
+    "money",
+    "autonomous ai",
+    "paypal",
+    "human"
+   ],
+   "exemplars": [
+    {
+     "title": "PayAgent AI",
+     "url": "https://devpost.com/software/payagent-ai-x2l7c1"
+    },
+    {
+     "title": "AgentGate \u2013 Secure AI Agent Payments",
+     "url": "https://devpost.com/software/agentgate-secure-ai-agent-payments"
+    },
+    {
+     "title": "AgentPay AI",
+     "url": "https://devpost.com/software/agentpay-ai-7pgslt"
+    },
+    {
+     "title": "PayMesh",
+     "url": "https://devpost.com/software/paymesh"
+    },
+    {
+     "title": "AgentVault AI \u2014 Autonomous Multi-Agent Financial O S",
+     "url": "https://devpost.com/software/agentvault-ai-autonomous-multi-agent-financial-o-s"
+    }
+   ]
+  },
+  {
+   "cluster": "F03",
+   "group": "finance",
+   "n": 199,
+   "n_events": 1,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 1.0,
+   "terms": [
+    "paypilot",
+    "paypilot ai",
+    "paypal",
+    "payment",
+    "ai ai",
+    "payments",
+    "smarter",
+    "shopping"
+   ],
+   "exemplars": [
+    {
+     "title": "PAYPILOT-AI",
+     "url": "https://devpost.com/software/paypilot-ai-mby2uw"
+    },
+    {
+     "title": "PayPilot AI",
+     "url": "https://devpost.com/software/paypilot-ai-p5uec7"
+    },
+    {
+     "title": "PayPilot \u2014 Autonomous AI Payment Agent",
+     "url": "https://devpost.com/software/paypilot-autonomous-ai-payment-agent"
+    },
+    {
+     "title": "PayPilot-AI",
+     "url": "https://devpost.com/software/paypilot-ai-qswtam"
+    },
+    {
+     "title": "PayPilot AI",
+     "url": "https://devpost.com/software/paypilot-ai-j4vl0t"
+    }
+   ]
+  },
+  {
+   "cluster": "F04",
+   "group": "finance",
+   "n": 195,
+   "n_events": 1,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 1.0,
+   "terms": [
+    "dispute",
+    "disputes",
+    "evidence",
+    "paypal",
+    "paypal dispute",
+    "paypal disputes",
+    "sellers",
+    "drafts"
+   ],
+   "exemplars": [
+    {
+     "title": "DisputePilot: AI-powered dispute triage for PayPal sellers.",
+     "url": "https://devpost.com/software/disputepilot-ai-powered-dispute-triage-for-paypal-sellers"
+    },
+    {
+     "title": "Dispute Defender",
+     "url": "https://devpost.com/software/dispute-defender-1j2eyd"
+    },
+    {
+     "title": "Dispute Defender",
+     "url": "https://devpost.com/software/dispute-defender-1rnt5e"
+    },
+    {
+     "title": "Dispute Defender",
+     "url": "https://devpost.com/software/dispute-defender-v7sxuh"
+    },
+    {
+     "title": "PayPal Dispute Defender",
+     "url": "https://devpost.com/software/paypal-dispute-defender"
+    }
+   ]
+  },
+  {
+   "cluster": "F05",
+   "group": "finance",
+   "n": 237,
+   "n_events": 15,
+   "top_event": "lmaedgehackathon",
+   "top_event_title": "LMA EDGE Hackathon",
+   "top_event_share": 0.8607594936708861,
+   "terms": [
+    "loan",
+    "lending",
+    "loans",
+    "risk",
+    "esg",
+    "credit",
+    "agreements",
+    "covenant"
+   ],
+   "exemplars": [
+    {
+     "title": "LoanLens.ai",
+     "url": "https://devpost.com/software/loanlens-ai-lirsqk"
+    },
+    {
+     "title": "LoanPulse AI",
+     "url": "https://devpost.com/software/loanpulse-ai-3zgjsa"
+    },
+    {
+     "title": "Keeping Loans On Track",
+     "url": "https://devpost.com/software/keeping-loans-on-track-f9sivh"
+    },
+    {
+     "title": "LoanTwin OS",
+     "url": "https://devpost.com/software/loantwin-os"
+    },
+    {
+     "title": "LoanLens-AI",
+     "url": "https://devpost.com/software/loanlens-ai-jdlvxz"
+    }
+   ]
+  },
+  {
+   "cluster": "F06",
+   "group": "finance",
+   "n": 92,
+   "n_events": 3,
+   "top_event": "bunq-hackathon-7-0",
+   "top_event_title": "bunq Hackathon 7.0 - Multimodal AI",
+   "top_event_share": 0.7065217391304348,
+   "terms": [
+    "bunq",
+    "money",
+    "friends",
+    "buddy",
+    "spending",
+    "banking",
+    "financial",
+    "just"
+   ],
+   "exemplars": [
+    {
+     "title": "BunqBuddy",
+     "url": "https://devpost.com/software/bunqbuddy-tv8rhz"
+    },
+    {
+     "title": "bunqY",
+     "url": "https://devpost.com/software/bunqy"
+    },
+    {
+     "title": "bunq Guardian",
+     "url": "https://devpost.com/software/bunq-guardian"
+    },
+    {
+     "title": "Bunq Buddy",
+     "url": "https://devpost.com/software/bunq-buddy-s3j2ei"
+    },
+    {
+     "title": "Bunqsy: Your financial guardian",
+     "url": "https://devpost.com/software/bunqsy-your-financial-guardian"
+    }
+   ]
+  },
+  {
+   "cluster": "F07",
+   "group": "finance",
+   "n": 527,
+   "n_events": 1,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 1.0,
+   "terms": [
+    "paypal",
+    "commerce",
+    "pay",
+    "pays",
+    "shopping",
+    "money",
+    "rules",
+    "payment"
+   ],
+   "exemplars": [
+    {
+     "title": "AgentPay: the PayPal payment rail for AI agents",
+     "url": "https://devpost.com/software/agentpay-the-paypal-payment-rail-for-ai-agents"
+    },
+    {
+     "title": "AgentPay: Autonomous AI Commerce",
+     "url": "https://devpost.com/software/agentpay-autonomous-ai-commerce"
+    },
+    {
+     "title": "AgentTrust: Safe PayPal Payments for AI Shopping Agents",
+     "url": "https://devpost.com/software/agenttrust-safe-paypal-payments-for-ai-shopping-agents"
+    },
+    {
+     "title": "AgentPass",
+     "url": "https://devpost.com/software/agentpass"
+    },
+    {
+     "title": "Mandate - Agentic Shopping with PayPal",
+     "url": "https://devpost.com/software/mandate-agentic-shopping-with-paypal"
+    }
+   ]
+  },
+  {
+   "cluster": "F08",
+   "group": "finance",
+   "n": 79,
+   "n_events": 7,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 0.8227848101265823,
+   "terms": [
+    "split",
+    "share",
+    "splitting",
+    "splits",
+    "snap",
+    "group",
+    "receipt",
+    "paypal"
+   ],
+   "exemplars": [
+    {
+     "title": "SplitPay",
+     "url": "https://devpost.com/software/splitpay-dc6a5o"
+    },
+    {
+     "title": "Split Bill Buddy: AI Receipt Splitter with PayPal",
+     "url": "https://devpost.com/software/split-bill-buddy-ai-receipt-splitter-with-paypal"
+    },
+    {
+     "title": "SplitBill AI",
+     "url": "https://devpost.com/software/splitbill-ai"
+    },
+    {
+     "title": "Split",
+     "url": "https://devpost.com/software/split-npbduj"
+    },
+    {
+     "title": "SplitSync AI",
+     "url": "https://devpost.com/software/splitsync-ai"
+    }
+   ]
+  },
+  {
+   "cluster": "F09",
+   "group": "finance",
+   "n": 251,
+   "n_events": 7,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 0.9760956175298805,
+   "terms": [
+    "payguard",
+    "paypal",
+    "firewall",
+    "payguard ai",
+    "payment",
+    "guard",
+    "payments",
+    "fraud"
+   ],
+   "exemplars": [
+    {
+     "title": "PayGuard AI",
+     "url": "https://devpost.com/software/payguard-ai-4v9xbm"
+    },
+    {
+     "title": "PayGuard AI",
+     "url": "https://devpost.com/software/payguard-ai-ld2kob"
+    },
+    {
+     "title": "PayGuard_AI",
+     "url": "https://devpost.com/software/payguard_ai"
+    },
+    {
+     "title": "PayGuard AI",
+     "url": "https://devpost.com/software/payguard-ai-64tdia"
+    },
+    {
+     "title": "PayGuard AI",
+     "url": "https://devpost.com/software/payguard-ai-t3a7on"
+    }
+   ]
+  },
+  {
+   "cluster": "F10",
+   "group": "finance",
+   "n": 164,
+   "n_events": 2,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 0.9939024390243902,
+   "terms": [
+    "refund",
+    "paypal",
+    "refunds",
+    "recall",
+    "fix",
+    "desk",
+    "evidence",
+    "approve"
+   ],
+   "exemplars": [
+    {
+     "title": "ALIGN Pay",
+     "url": "https://devpost.com/software/align-pay"
+    },
+    {
+     "title": "Heist",
+     "url": "https://devpost.com/software/heist-hwtgsb"
+    },
+    {
+     "title": "Errand",
+     "url": "https://devpost.com/software/errand-1n2k6o"
+    },
+    {
+     "title": "Paywarden",
+     "url": "https://devpost.com/software/paywarden-ac5sbm"
+    },
+    {
+     "title": "RefundProof",
+     "url": "https://devpost.com/software/refundproof"
+    }
+   ]
+  },
+  {
+   "cluster": "F11",
+   "group": "finance",
+   "n": 270,
+   "n_events": 3,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 0.9851851851851852,
+   "terms": [
+    "freelancers",
+    "work",
+    "paypal",
+    "milestone",
+    "freelance",
+    "payments",
+    "client",
+    "paid"
+   ],
+   "exemplars": [
+    {
+     "title": "TrustFlow AI",
+     "url": "https://devpost.com/software/trustflow-ai-5p8b6j"
+    },
+    {
+     "title": "TrustFlow AI",
+     "url": "https://devpost.com/software/trustflow-ai-wlpz4k"
+    },
+    {
+     "title": "FairPay-AI",
+     "url": "https://devpost.com/software/fairpay-ai-yuqsfw"
+    },
+    {
+     "title": "TrustPay AI",
+     "url": "https://devpost.com/software/trustpay-ai-1ay5d0"
+    },
+    {
+     "title": "AI-Powered Freelancer Payment Manager",
+     "url": "https://devpost.com/software/ai-powered-freelancer-payment-manager"
+    }
+   ]
+  },
+  {
+   "cluster": "F12",
+   "group": "finance",
+   "n": 48,
+   "n_events": 6,
+   "top_event": "datathon-polyfinances-bnc-aws",
+   "top_event_title": "Datathon PolyFinances BNC x AWS",
+   "top_event_share": 0.6666666666666666,
+   "terms": [
+    "et",
+    "les",
+    "pour",
+    "le",
+    "ia",
+    "qui",
+    "des",
+    "sur"
+   ],
+   "exemplars": [
+    {
+     "title": "AlphaForge AI",
+     "url": "https://devpost.com/software/alphaforge-ai-93qw1x"
+    },
+    {
+     "title": "AlphaForge",
+     "url": "https://devpost.com/software/alphaforge-ai"
+    },
+    {
+     "title": "team13datathon",
+     "url": "https://devpost.com/software/team13datathon"
+    },
+    {
+     "title": "R\u00e8glement de Comptes",
+     "url": "https://devpost.com/software/reglement-de-comptes"
+    },
+    {
+     "title": "Investment Guardian",
+     "url": "https://devpost.com/software/investment-guardian"
+    }
+   ]
+  },
+  {
+   "cluster": "F13",
+   "group": "finance",
+   "n": 493,
+   "n_events": 3,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 0.9959432048681541,
+   "terms": [
+    "paypal",
+    "pay",
+    "money",
+    "checkout",
+    "pays",
+    "payment",
+    "price",
+    "holds"
+   ],
+   "exemplars": [
+    {
+     "title": "FairAML",
+     "url": "https://devpost.com/software/fairaml"
+    },
+    {
+     "title": "PayPal Agent Desk",
+     "url": "https://devpost.com/software/paypal-agent-desk"
+    },
+    {
+     "title": "PayoutGuard",
+     "url": "https://devpost.com/software/payoutguard"
+    },
+    {
+     "title": "Vendora Pay Al",
+     "url": "https://devpost.com/software/vendora-pay-al"
+    },
+    {
+     "title": "PayPal Buddy",
+     "url": "https://devpost.com/software/paypal-buddy-xwl4hm"
+    }
+   ]
+  },
+  {
+   "cluster": "F14",
+   "group": "finance",
+   "n": 258,
+   "n_events": 31,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 0.47674418604651164,
+   "terms": [
+    "project",
+    "track",
+    "tracking",
+    "digital",
+    "help",
+    "helps",
+    "students",
+    "connect"
+   ],
+   "exemplars": [
+    {
+     "title": "VentureMatch",
+     "url": "https://devpost.com/software/venturematch-56o0u2"
+    },
+    {
+     "title": "Learning Organizer - AI powered video learning platform",
+     "url": "https://devpost.com/software/learning-organizer-ai-powered-video-learning-platform-54vzry"
+    },
+    {
+     "title": "CrewCanvas",
+     "url": "https://devpost.com/software/crewcanvas"
+    },
+    {
+     "title": "20 - HackTivites (Active Events)",
+     "url": "https://devpost.com/software/active-events"
+    },
+    {
+     "title": "Rural Venture Navigator",
+     "url": "https://devpost.com/software/rural-venture-navigator"
+    }
+   ]
+  },
+  {
+   "cluster": "F15",
+   "group": "finance",
+   "n": 250,
+   "n_events": 27,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 0.288,
+   "terms": [
+    "financial",
+    "finance",
+    "money",
+    "savings",
+    "insights",
+    "future",
+    "spending",
+    "decisions"
+   ],
+   "exemplars": [
+    {
+     "title": "FinVision",
+     "url": "https://devpost.com/software/finvision-w1qrie"
+    },
+    {
+     "title": "FinSight AI",
+     "url": "https://devpost.com/software/finsight-ai-0mnc25"
+    },
+    {
+     "title": "Personal AI Finance Assistant",
+     "url": "https://devpost.com/software/personal-ai-finance-assistant"
+    },
+    {
+     "title": "Financial Tracker AI",
+     "url": "https://devpost.com/software/financial-tracker-ai"
+    },
+    {
+     "title": "AI Financial Copilot",
+     "url": "https://devpost.com/software/ai-financial-copilot-afk75p"
+    }
+   ]
+  },
+  {
+   "cluster": "F16",
+   "group": "finance",
+   "n": 98,
+   "n_events": 1,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 1.0,
+   "terms": [
+    "mandate",
+    "allowance",
+    "rules",
+    "spending",
+    "paypal",
+    "mandate ai",
+    "spend",
+    "wallet"
+   ],
+   "exemplars": [
+    {
+     "title": "Mandate",
+     "url": "https://devpost.com/software/mandate-qkn65d"
+    },
+    {
+     "title": "Mandate",
+     "url": "https://devpost.com/software/mandate-ken5lf"
+    },
+    {
+     "title": "Mandate: The Spending Firewall for AI Agents",
+     "url": "https://devpost.com/software/mandate-the-spending-firewall-for-ai-agents"
+    },
+    {
+     "title": "Mandate",
+     "url": "https://devpost.com/software/mandate-84i7mw"
+    },
+    {
+     "title": "Mandate",
+     "url": "https://devpost.com/software/mandate-o2psny"
+    }
+   ]
+  },
+  {
+   "cluster": "F17",
+   "group": "finance",
+   "n": 179,
+   "n_events": 26,
+   "top_event": "gqhacks",
+   "top_event_title": "Gator Quant Hacks",
+   "top_event_share": 0.2569832402234637,
+   "terms": [
+    "portfolio",
+    "trading",
+    "price",
+    "market",
+    "exchange",
+    "trade",
+    "risk",
+    "markets"
+   ],
+   "exemplars": [
+    {
+     "title": "Capital Gambit",
+     "url": "https://devpost.com/software/capital-gambit"
+    },
+    {
+     "title": "Coin",
+     "url": "https://devpost.com/software/coin-9uostm"
+    },
+    {
+     "title": "xGrid",
+     "url": "https://devpost.com/software/xgrid"
+    },
+    {
+     "title": "StockUp.ai",
+     "url": "https://devpost.com/software/stockup-ai-5iw9yu"
+    },
+    {
+     "title": "Pegasus",
+     "url": "https://devpost.com/software/pega-sus"
+    }
+   ]
+  },
+  {
+   "cluster": "F18",
+   "group": "finance",
+   "n": 219,
+   "n_events": 30,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 0.3698630136986301,
+   "terms": [
+    "need",
+    "best",
+    "people",
+    "project",
+    "make",
+    "test",
+    "life",
+    "know"
+   ],
+   "exemplars": [
+    {
+     "title": "WorldLens",
+     "url": "https://devpost.com/software/worldlens-n5g2d1"
+    },
+    {
+     "title": "SynapsePay",
+     "url": "https://devpost.com/software/synapsepay"
+    },
+    {
+     "title": "33 - Cuesly.io",
+     "url": "https://devpost.com/software/side-tables-cuesly-io"
+    },
+    {
+     "title": "Team29_FuriousFive",
+     "url": "https://devpost.com/software/row8_furiousfive"
+    },
+    {
+     "title": "VERN",
+     "url": "https://devpost.com/software/vern"
+    }
+   ]
+  },
+  {
+   "cluster": "F19",
+   "group": "finance",
+   "n": 250,
+   "n_events": 7,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 0.956,
+   "terms": [
+    "invoice",
+    "invoices",
+    "paypal",
+    "paypal invoice",
+    "paypal invoices",
+    "paid",
+    "freelancers",
+    "payment"
+   ],
+   "exemplars": [
+    {
+     "title": "InvoiceAgent: AI Accounts Receivable for PayPal",
+     "url": "https://devpost.com/software/invoiceagent-ai-accounts-receivable-for-paypal"
+    },
+    {
+     "title": "InvoiceChat: AI invoicing for freelancers",
+     "url": "https://devpost.com/software/ai-chat-invoicing-assistant-for-freelancers"
+    },
+    {
+     "title": "InvoicePilot - AI Invoice Agent",
+     "url": "https://devpost.com/software/invoicepilot-ai-invoice-agent"
+    },
+    {
+     "title": "InvoicePilot",
+     "url": "https://devpost.com/software/invoicepilot-j4wfk3"
+    },
+    {
+     "title": "InvoicePilot",
+     "url": "https://devpost.com/software/invoicepilot-tzhc2e"
+    }
+   ]
+  },
+  {
+   "cluster": "F20",
+   "group": "finance",
+   "n": 351,
+   "n_events": 25,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 0.4843304843304843,
+   "terms": [
+    "assistant",
+    "ai ai",
+    "intelligence",
+    "data",
+    "learning",
+    "insights",
+    "tools",
+    "personalized"
+   ],
+   "exemplars": [
+    {
+     "title": "Evolyn",
+     "url": "https://devpost.com/software/evolyn-f2pg6v"
+    },
+    {
+     "title": "Wireup BY TANISH",
+     "url": "https://devpost.com/software/foundry-oqpx9m"
+    },
+    {
+     "title": "Vyro",
+     "url": "https://devpost.com/software/vyro-o2ktpr"
+    },
+    {
+     "title": "stand-in",
+     "url": "https://devpost.com/software/stand-in-klmjyc"
+    },
+    {
+     "title": "AI Research Digest Agent",
+     "url": "https://devpost.com/software/ai-research-digest-agent"
+    }
+   ]
+  },
+  {
+   "cluster": "F21",
+   "group": "finance",
+   "n": 361,
+   "n_events": 10,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 0.9750692520775623,
+   "terms": [
+    "shopping",
+    "paypal",
+    "checkout",
+    "shop",
+    "ai shopping",
+    "assistant",
+    "products",
+    "product"
+   ],
+   "exemplars": [
+    {
+     "title": "AgentPay: Autonomous AI Shopping & Checkout Agent",
+     "url": "https://devpost.com/software/agentpay-autonomous-ai-shopping-checkout-agent"
+    },
+    {
+     "title": "PayPilot",
+     "url": "https://devpost.com/software/paypilot-in1mv3"
+    },
+    {
+     "title": "ShopAccess AI",
+     "url": "https://devpost.com/software/shopaccess-ai"
+    },
+    {
+     "title": "capcart",
+     "url": "https://devpost.com/software/capcart"
+    },
+    {
+     "title": "ShopPilot Ai",
+     "url": "https://devpost.com/software/shoppilot-ai-13avwr"
+    }
+   ]
+  },
+  {
+   "cluster": "F22",
+   "group": "finance",
+   "n": 246,
+   "n_events": 20,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 0.3983739837398374,
+   "terms": [
+    "mnee",
+    "payments",
+    "blockchain",
+    "escrow",
+    "stablecoin",
+    "xrpl",
+    "payment",
+    "chain"
+   ],
+   "exemplars": [
+    {
+     "title": "PayFlow",
+     "url": "https://devpost.com/software/payflow-95hc4y"
+    },
+    {
+     "title": "Flow8",
+     "url": "https://devpost.com/software/flo8"
+    },
+    {
+     "title": "HouseKey",
+     "url": "https://devpost.com/software/housekey-75zx3n"
+    },
+    {
+     "title": "Sovereign Mesh 001",
+     "url": "https://devpost.com/software/sovereign-mesh-001"
+    },
+    {
+     "title": "LedgerPulse",
+     "url": "https://devpost.com/software/ledgerpulse-ai"
+    }
+   ]
+  },
+  {
+   "cluster": "F23",
+   "group": "finance",
+   "n": 366,
+   "n_events": 1,
+   "top_event": "paypalaihackathon",
+   "top_event_title": "PayPal AI Hackathon",
+   "top_event_share": 1.0,
+   "terms": [
+    "paypal",
+    "proof",
+    "money",
+    "checks",
+    "holds",
+    "work",
+    "payment",
+    "pay"
+   ],
+   "exemplars": [
+    {
+     "title": "ProofPay",
+     "url": "https://devpost.com/software/proofpay-9q48ur"
+    },
+    {
+     "title": "ProofPay",
+     "url": "https://devpost.com/software/payagentic-os"
+    },
+    {
+     "title": "ProofPay",
+     "url": "https://devpost.com/software/proofpay-jkvg5l"
+    },
+    {
+     "title": "ProofPay",
+     "url": "https://devpost.com/software/proofpay-elbsyt"
+    },
+    {
+     "title": "ProofPay",
+     "url": "https://devpost.com/software/proofpay-cuvelq"
+    }
+   ]
+  },
+  {
+   "cluster": "A00",
+   "group": "agent",
+   "n": 488,
+   "n_events": 53,
+   "top_event": "allthingsagentichackathon",
+   "top_event_title": "All Things Agentic Hackathon",
+   "top_event_share": 0.12704918032786885,
+   "terms": [
+    "learning",
+    "students",
+    "career",
+    "work",
+    "study",
+    "knowledge",
+    "personal",
+    "learn"
+   ],
+   "exemplars": [
+    {
+     "title": "Syllabus.AI",
+     "url": "https://devpost.com/software/syllabus-ai"
+    },
+    {
+     "title": "EduAssistant",
+     "url": "https://devpost.com/software/eduassist-fw3sil"
+    },
+    {
+     "title": "IntrospectAI",
+     "url": "https://devpost.com/software/introspectai"
+    },
+    {
+     "title": "LearnLoop",
+     "url": "https://devpost.com/software/learnloop-wckjsn"
+    },
+    {
+     "title": "projectdex",
+     "url": "https://devpost.com/software/projectdex"
+    }
+   ]
+  },
+  {
+   "cluster": "A01",
+   "group": "agent",
+   "n": 900,
+   "n_events": 56,
+   "top_event": "allthingsagentichackathon",
+   "top_event_title": "All Things Agentic Hackathon",
+   "top_event_share": 0.16111111111111112,
+   "terms": [
+    "agent ai",
+    "assistant",
+    "tasks",
+    "autonomous ai",
+    "research",
+    "agentic ai",
+    "job",
+    "data"
+   ],
+   "exemplars": [
+    {
+     "title": "AI Assistant",
+     "url": "https://devpost.com/software/ai-assistant-6mt58i"
+    },
+    {
+     "title": "AI Content Studio Agent",
+     "url": "https://devpost.com/software/ai-content-studio-agent"
+    },
+    {
+     "title": "AgentForge",
+     "url": "https://devpost.com/software/agentforge-b2069u"
+    },
+    {
+     "title": "AI Career Agent",
+     "url": "https://devpost.com/software/ai-career-agent"
+    },
+    {
+     "title": "Agent Foundry",
+     "url": "https://devpost.com/software/agent-foundry"
+    }
+   ]
+  },
+  {
+   "cluster": "A02",
+   "group": "agent",
+   "n": 531,
+   "n_events": 44,
+   "top_event": "authorizedtoact",
+   "top_event_title": "Authorized to Act: Auth0 for AI Agents",
+   "top_event_share": 0.3370998116760829,
+   "terms": [
+    "auth0",
+    "security",
+    "token",
+    "vault",
+    "token vault",
+    "auth0 token",
+    "secure",
+    "trust"
+   ],
+   "exemplars": [
+    {
+     "title": "AI Agent Control Center",
+     "url": "https://devpost.com/software/ai-agent-control-center"
+    },
+    {
+     "title": "TokenFlow",
+     "url": "https://devpost.com/software/tokenflow-01u3pd"
+    },
+    {
+     "title": "Agentguard",
+     "url": "https://devpost.com/software/agentguard-xrhjkw"
+    },
+    {
+     "title": "CFO Shield: Zero-Trust Identity for AI Agents",
+     "url": "https://devpost.com/software/cfo-shield-zero-trust-identity-for-ai-agents"
+    },
+    {
+     "title": "Agent-risk-check",
+     "url": "https://devpost.com/software/agent-risk-check"
+    }
+   ]
+  },
+  {
+   "cluster": "A03",
+   "group": "agent",
+   "n": 884,
+   "n_events": 54,
+   "top_event": "allthingsagentichackathon",
+   "top_event_title": "All Things Agentic Hackathon",
+   "top_event_share": 0.20927601809954752,
+   "terms": [
+    "human",
+    "work",
+    "strands",
+    "turns",
+    "humans",
+    "fleet",
+    "live",
+    "autonomous agent"
+   ],
+   "exemplars": [
+    {
+     "title": "AgenticSphere",
+     "url": "https://devpost.com/software/agenticsphere"
+    },
+    {
+     "title": "Agent",
+     "url": "https://devpost.com/software/clinical-trials-agent"
+    },
+    {
+     "title": "Multi Agent",
+     "url": "https://devpost.com/software/multi-agent-rzeajb"
+    },
+    {
+     "title": "DealAgent",
+     "url": "https://devpost.com/software/dealagent-f4m506"
+    },
+    {
+     "title": "AgentixOS",
+     "url": "https://devpost.com/software/agentixos"
+    }
+   ]
+  },
+  {
+   "cluster": "A04",
+   "group": "agent",
+   "n": 686,
+   "n_events": 22,
+   "top_event": "geminiliveagentchallenge",
+   "top_event_title": "Gemini Live Agent Challenge",
+   "top_event_share": 0.3250728862973761,
+   "terms": [
+    "gemini",
+    "live",
+    "powered gemini",
+    "gemini live",
+    "google",
+    "flash",
+    "gemini flash",
+    "cloud"
+   ],
+   "exemplars": [
+    {
+     "title": "Gemini Multimodal Agent Platform",
+     "url": "https://devpost.com/software/gemini-multimodal-agent-platform"
+    },
+    {
+     "title": "Gemini AI Assistant Agent",
+     "url": "https://devpost.com/software/gemini-ai-assistant-agent"
+    },
+    {
+     "title": "gemini-ops-agent",
+     "url": "https://devpost.com/software/gemini-ops-agent"
+    },
+    {
+     "title": "Gemini Horizon",
+     "url": "https://devpost.com/software/gemini-horizon"
+    },
+    {
+     "title": "Gemini 3 Desktop AI Agent",
+     "url": "https://devpost.com/software/ar-bazaar-ai-powered-ar-vr-shopping-revolution-xf81o7"
+    }
+   ]
+  },
+  {
+   "cluster": "A05",
+   "group": "agent",
+   "n": 448,
+   "n_events": 16,
+   "top_event": "agentic-cinema",
+   "top_event_title": "Agentic Cinema: The Blockbuster Hackathon",
+   "top_event_share": 0.8035714285714286,
+   "terms": [
+    "production",
+    "film",
+    "studio",
+    "cinema",
+    "director",
+    "script",
+    "screenplay",
+    "gemini"
+   ],
+   "exemplars": [
+    {
+     "title": "CineOps AI",
+     "url": "https://devpost.com/software/cineops-ai-9d2uwt"
+    },
+    {
+     "title": "Agentic Cinema Studio",
+     "url": "https://devpost.com/software/agentic-cinema-studio-nd95up"
+    },
+    {
+     "title": "Agentic Cinema Studio",
+     "url": "https://devpost.com/software/agentic-cinema-studio-za6i2t"
+    },
+    {
+     "title": "CineMatch / Script Scout Agent",
+     "url": "https://devpost.com/software/cinematch-script-scout-agent"
+    },
+    {
+     "title": "CinemaPilot \u2014 The Autonomous AI Production Office",
+     "url": "https://devpost.com/software/cinemapilot-the-autonomous-ai-production-office"
+    }
+   ]
+  },
+  {
+   "cluster": "A06",
+   "group": "agent",
+   "n": 734,
+   "n_events": 58,
+   "top_event": "qloo",
+   "top_event_title": "Qloo Agentic Hackathon",
+   "top_event_share": 0.20435967302452315,
+   "terms": [
+    "taste",
+    "project",
+    "just",
+    "plan",
+    "people",
+    "cultural",
+    "know",
+    "city"
+   ],
+   "exemplars": [
+    {
+     "title": "OmniAi",
+     "url": "https://devpost.com/software/omniai-mnyd3l"
+    },
+    {
+     "title": "Room",
+     "url": "https://devpost.com/software/room-mqcpge"
+    },
+    {
+     "title": "VibeTrip",
+     "url": "https://devpost.com/software/vibetrip-hqcrze"
+    },
+    {
+     "title": "ReveredInsan",
+     "url": "https://devpost.com/software/reveredinsan"
+    },
+    {
+     "title": "AllTheWay",
+     "url": "https://devpost.com/software/alltheway"
+    }
+   ]
+  },
+  {
+   "cluster": "A07",
+   "group": "agent",
+   "n": 631,
+   "n_events": 19,
+   "top_event": "webmcp",
+   "top_event_title": "The WebMCP Challenge",
+   "top_event_share": 0.9286846275752774,
+   "terms": [
+    "webmcp",
+    "humans",
+    "tools",
+    "native",
+    "browser",
+    "webmcp tools",
+    "human",
+    "web"
+   ],
+   "exemplars": [
+    {
+     "title": "WebMCP Studio",
+     "url": "https://devpost.com/software/webmcp-studio"
+    },
+    {
+     "title": "agent-mission-control-webmcp",
+     "url": "https://devpost.com/software/agent-mission-control-webmcp"
+    },
+    {
+     "title": "AgentOps",
+     "url": "https://devpost.com/software/agentops-pv13xa"
+    },
+    {
+     "title": "Tooling Ready",
+     "url": "https://devpost.com/software/tooling-ready"
+    },
+    {
+     "title": "Agent Arena \u2014 Games That Any Agent Can Play",
+     "url": "https://devpost.com/software/agent-arena-games-that-any-agent-can-play"
+    }
+   ]
+  },
+  {
+   "cluster": "A08",
+   "group": "agent",
+   "n": 555,
+   "n_events": 50,
+   "top_event": "rapid-agent",
+   "top_event_title": "Google Cloud Rapid Agent Hackathon",
+   "top_event_share": 0.1927927927927928,
+   "terms": [
+    "code",
+    "gitlab",
+    "github",
+    "fixes",
+    "fix",
+    "project",
+    "issues",
+    "repo"
+   ],
+   "exemplars": [
+    {
+     "title": "Dev-Copilot",
+     "url": "https://devpost.com/software/dev-copilot-4jcynq"
+    },
+    {
+     "title": "DevPulse",
+     "url": "https://devpost.com/software/devpulse-hv3cgs"
+    },
+    {
+     "title": "GitLab Pipeline Fixer Agent",
+     "url": "https://devpost.com/software/gitlab-pipeline-fixer-agent"
+    },
+    {
+     "title": "DevPulse: Autonomous Developer Workflow Agent",
+     "url": "https://devpost.com/software/devpulse-autonomous-developer-workflow-agent"
+    },
+    {
+     "title": "Pacer",
+     "url": "https://devpost.com/software/pacer-srvi21"
+    }
+   ]
+  },
+  {
+   "cluster": "A09",
+   "group": "agent",
+   "n": 523,
+   "n_events": 58,
+   "top_event": "webmcp",
+   "top_event_title": "The WebMCP Challenge",
+   "top_event_share": 0.1147227533460803,
+   "terms": [
+    "data",
+    "insights",
+    "research",
+    "search",
+    "web",
+    "intelligence",
+    "graph",
+    "rag"
+   ],
+   "exemplars": [
+    {
+     "title": "Agent-Powered Fact Finder",
+     "url": "https://devpost.com/software/agent-powered-fact-finder"
+    },
+    {
+     "title": "Splynx",
+     "url": "https://devpost.com/software/http-localhost-8000-docs"
+    },
+    {
+     "title": "GDELT Open Intelligence Agent",
+     "url": "https://devpost.com/software/gdelt-open-intelligence-agent"
+    },
+    {
+     "title": "AutoLabDrive",
+     "url": "https://devpost.com/software/autolabdrive"
+    },
+    {
+     "title": "Claw",
+     "url": "https://devpost.com/software/claw-bvxuqf"
+    }
+   ]
+  },
+  {
+   "cluster": "A10",
+   "group": "agent",
+   "n": 539,
+   "n_events": 49,
+   "top_event": "geminiliveagentchallenge",
+   "top_event_title": "Gemini Live Agent Challenge",
+   "top_event_share": 0.5231910946196661,
+   "terms": [
+    "voice",
+    "live",
+    "gemini",
+    "voice ai",
+    "gemini live",
+    "assistant",
+    "multimodal",
+    "ai voice"
+   ],
+   "exemplars": [
+    {
+     "title": "Gemini Live Multimodal Agent",
+     "url": "https://devpost.com/software/gemini-live-multimodal-agent"
+    },
+    {
+     "title": "VoiceDesk",
+     "url": "https://devpost.com/software/voicedesk-pdvkly"
+    },
+    {
+     "title": "Live Agent with voice and video",
+     "url": "https://devpost.com/software/live-agent-with-voice-and-video"
+    },
+    {
+     "title": "LangBuddy AI",
+     "url": "https://devpost.com/software/langbuddy-ai"
+    },
+    {
+     "title": "Personal AI Operator: Gemini 2.0 Live Voice Agent",
+     "url": "https://devpost.com/software/personal-ai-operator-gemini-2-0-live-voice-agent"
+    }
+   ]
+  },
+  {
+   "cluster": "A11",
+   "group": "agent",
+   "n": 713,
+   "n_events": 3,
+   "top_event": "qloo",
+   "top_event_title": "Qloo Agentic Hackathon",
+   "top_event_share": 0.9957924263674615,
+   "terms": [
+    "qloo",
+    "taste",
+    "qloo taste",
+    "taste graph",
+    "cultural",
+    "graph",
+    "love",
+    "uses qloo"
+   ],
+   "exemplars": [
+    {
+     "title": "TastePilot",
+     "url": "https://devpost.com/software/tastepilot-5glce8"
+    },
+    {
+     "title": "TasteHost",
+     "url": "https://devpost.com/software/tastehost"
+    },
+    {
+     "title": "TasteToContent",
+     "url": "https://devpost.com/software/tastetocontent"
+    },
+    {
+     "title": "TastePay",
+     "url": "https://devpost.com/software/tastepay"
+    },
+    {
+     "title": "Overlap",
+     "url": "https://devpost.com/software/overlap-9iy76z"
+    }
+   ]
+  },
+  {
+   "cluster": "A12",
+   "group": "agent",
+   "n": 695,
+   "n_events": 13,
+   "top_event": "webmcp",
+   "top_event_title": "The WebMCP Challenge",
+   "top_event_share": 0.9755395683453237,
+   "terms": [
+    "webmcp",
+    "tools",
+    "webmcp tools",
+    "browser",
+    "human",
+    "page",
+    "people",
+    "live"
+   ],
+   "exemplars": [
+    {
+     "title": "Agent-Native Concierge for WebMCP",
+     "url": "https://devpost.com/software/ai-operations-office"
+    },
+    {
+     "title": "Consilium WebMCP",
+     "url": "https://devpost.com/software/consilium-webmcp"
+    },
+    {
+     "title": "Stratum",
+     "url": "https://devpost.com/software/stratum-4bsq0r"
+    },
+    {
+     "title": "WebMCP Doctor",
+     "url": "https://devpost.com/software/webmcp-doctor"
+    },
+    {
+     "title": "E-ternal \u00d7 WebMCP",
+     "url": "https://devpost.com/software/e-ternal-x-webmcp"
+    }
+   ]
+  },
+  {
+   "cluster": "A13",
+   "group": "agent",
+   "n": 512,
+   "n_events": 47,
+   "top_event": "agents-assemble",
+   "top_event_title": "Agents Assemble - The Healthcare AI Endgame",
+   "top_event_share": 0.302734375,
+   "terms": [
+    "care",
+    "healthcare",
+    "patient",
+    "health",
+    "clinical",
+    "fhir",
+    "patients",
+    "medical"
+   ],
+   "exemplars": [
+    {
+     "title": "converge health",
+     "url": "https://devpost.com/software/converge-health"
+    },
+    {
+     "title": "Regina",
+     "url": "https://devpost.com/software/borderless-ow9bfz"
+    },
+    {
+     "title": "CarePilot",
+     "url": "https://devpost.com/software/carepliot"
+    },
+    {
+     "title": "CareForMe",
+     "url": "https://devpost.com/software/careforme"
+    },
+    {
+     "title": "HealthAssistAI",
+     "url": "https://devpost.com/software/healthassistai"
+    }
+   ]
+  },
+  {
+   "cluster": "A14",
+   "group": "agent",
+   "n": 508,
+   "n_events": 55,
+   "top_event": "aws-cds-partner",
+   "top_event_title": "AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon",
+   "top_event_share": 0.13976377952755906,
+   "terms": [
+    "whatsapp",
+    "chat",
+    "email",
+    "aws",
+    "voice",
+    "live",
+    "assistant",
+    "sms"
+   ],
+   "exemplars": [
+    {
+     "title": "Flow",
+     "url": "https://devpost.com/software/flow-hgfl7n"
+    },
+    {
+     "title": "CoS",
+     "url": "https://devpost.com/software/stocky-iqb6jm"
+    },
+    {
+     "title": "Quantara: Autonomous Routing Engine",
+     "url": "https://devpost.com/software/quantara-autonomous-routing-engine"
+    },
+    {
+     "title": "SensePlan",
+     "url": "https://devpost.com/software/senseplan"
+    },
+    {
+     "title": "FrontBox AI",
+     "url": "https://devpost.com/software/frontbox"
+    }
+   ]
+  },
+  {
+   "cluster": "A15",
+   "group": "agent",
+   "n": 994,
+   "n_events": 57,
+   "top_event": "geminiliveagentchallenge",
+   "top_event_title": "Gemini Live Agent Challenge",
+   "top_event_share": 0.1851106639839034,
+   "terms": [
+    "intelligence",
+    "world",
+    "live",
+    "companion",
+    "game",
+    "life",
+    "helps",
+    "vision"
+   ],
+   "exemplars": [
+    {
+     "title": "AI Garden",
+     "url": "https://devpost.com/software/ai-garden"
+    },
+    {
+     "title": "Zhee",
+     "url": "https://devpost.com/software/zhee"
+    },
+    {
+     "title": "CloudPulse AI Enterprise Multimodal Reasoning",
+     "url": "https://devpost.com/software/cloudpulse-ai-enterprise-multimodal-reasoning"
+    },
+    {
+     "title": "Nova AI - Multimodal Live Agent",
+     "url": "https://devpost.com/software/nova-ai-pj9ev7"
+    },
+    {
+     "title": "InfiniteMind",
+     "url": "https://devpost.com/software/infinitemind-2385rb"
+    }
+   ]
+  },
+  {
+   "cluster": "A16",
+   "group": "agent",
+   "n": 339,
+   "n_events": 22,
+   "top_event": "cockroachdb-ai",
+   "top_event_title": "CockroachDB \u00d7 AWS Hackathon - Build with Agentic Memory",
+   "top_event_share": 0.7374631268436578,
+   "terms": [
+    "memory",
+    "cockroachdb",
+    "persistent",
+    "agent memory",
+    "remembers",
+    "recall",
+    "aws",
+    "agentic memory"
+   ],
+   "exemplars": [
+    {
+     "title": "Memo AI - Persistent Memory Agent",
+     "url": "https://devpost.com/software/memo-ai-persistent-memory-agent-kzpxwb"
+    },
+    {
+     "title": "MemoryForge AI",
+     "url": "https://devpost.com/software/memoryforge-ai"
+    },
+    {
+     "title": "Market Memory Mesh Agents",
+     "url": "https://devpost.com/software/agentmemcockroach"
+    },
+    {
+     "title": "Memora AI",
+     "url": "https://devpost.com/software/memora-ai-8db6ct"
+    },
+    {
+     "title": "Resolve Memory Agent",
+     "url": "https://devpost.com/software/resolve-memory-agent"
+    }
+   ]
+  },
+  {
+   "cluster": "A17",
+   "group": "agent",
+   "n": 587,
+   "n_events": 42,
+   "top_event": "splunk",
+   "top_event_title": "Splunk Agentic Ops Hackathon",
+   "top_event_share": 0.3577512776831346,
+   "terms": [
+    "splunk",
+    "incident",
+    "sentinel",
+    "response",
+    "incidents",
+    "mcp",
+    "alerts",
+    "root"
+   ],
+   "exemplars": [
+    {
+     "title": "Splunk Agentic Ops \u2014 AI-Powered Security Operations Agent",
+     "url": "https://devpost.com/software/splunk-agentic-ops-ai-powered-security-operations-agent"
+    },
+    {
+     "title": "Splunk SentinelOps AI",
+     "url": "https://devpost.com/software/splunk-sentinelops-ai"
+    },
+    {
+     "title": "SentinelAI",
+     "url": "https://devpost.com/software/sentinelai-2v0g9d"
+    },
+    {
+     "title": "AUTONOMOUS INCIDENT COMMANDER",
+     "url": "https://devpost.com/software/autonomous-incident-commander-c2et0y"
+    },
+    {
+     "title": "SplunkSentinel",
+     "url": "https://devpost.com/software/splunksentinel"
+    }
+   ]
+  },
+  {
+   "cluster": "A18",
+   "group": "agent",
+   "n": 487,
+   "n_events": 55,
+   "top_event": "allthingsagentichackathon",
+   "top_event_title": "All Things Agentic Hackathon",
+   "top_event_share": 0.13347022587268995,
+   "terms": [
+    "financial",
+    "finance",
+    "money",
+    "payment",
+    "ledger",
+    "crypto",
+    "spending",
+    "credit"
+   ],
+   "exemplars": [
+    {
+     "title": "FinEasy",
+     "url": "https://devpost.com/software/fineasy"
+    },
+    {
+     "title": "LedgerAgent AI",
+     "url": "https://devpost.com/software/developers-xa3nw7"
+    },
+    {
+     "title": "FinAgent \u2014 Autonomous AI Personal Finance Assistant",
+     "url": "https://devpost.com/software/finagent-6fx29t"
+    },
+    {
+     "title": "Smart Expense Tracker Agent",
+     "url": "https://devpost.com/software/smart-job-application-agent"
+    },
+    {
+     "title": "Ledger Mind",
+     "url": "https://devpost.com/software/ledger-mind"
+    }
+   ]
+  },
+  {
+   "cluster": "A19",
+   "group": "agent",
+   "n": 451,
+   "n_events": 47,
+   "top_event": "agentic-cinema",
+   "top_event_title": "Agentic Cinema: The Blockbuster Hackathon",
+   "top_event_share": 0.1973392461197339,
+   "terms": [
+    "video",
+    "videos",
+    "studio",
+    "content",
+    "live",
+    "music",
+    "media",
+    "turns"
+   ],
+   "exemplars": [
+    {
+     "title": "Sniply.fun",
+     "url": "https://devpost.com/software/sniply-fun"
+    },
+    {
+     "title": "CreatorPilot",
+     "url": "https://devpost.com/software/creatorpilot-g2qdmj"
+    },
+    {
+     "title": "MediaMind",
+     "url": "https://devpost.com/software/multimodel_agent"
+    },
+    {
+     "title": "TimeTrail",
+     "url": "https://devpost.com/software/timetrail-l1t649"
+    },
+    {
+     "title": "Worldsmith",
+     "url": "https://devpost.com/software/worldsmith"
+    }
+   ]
+  },
+  {
+   "cluster": "A20",
+   "group": "agent",
+   "n": 697,
+   "n_events": 53,
+   "top_event": "allthingsagentichackathon",
+   "top_event_title": "All Things Agentic Hackathon",
+   "top_event_share": 0.1908177905308465,
+   "terms": [
+    "evidence",
+    "human",
+    "legal",
+    "risk",
+    "compliance",
+    "fraud",
+    "trust",
+    "governance"
+   ],
+   "exemplars": [
+    {
+     "title": "Phoenix Audit",
+     "url": "https://devpost.com/software/phoenix-audit"
+    },
+    {
+     "title": "AI Evidence in Action",
+     "url": "https://devpost.com/software/ai-evidence-in-action"
+    },
+    {
+     "title": "CivicGuardian AI",
+     "url": "https://devpost.com/software/civicguardian-ai"
+    },
+    {
+     "title": "Aegis",
+     "url": "https://devpost.com/software/aegis-zw29ev"
+    },
+    {
+     "title": "AI Governance Gateway",
+     "url": "https://devpost.com/software/ai-governance-gateway"
+    }
+   ]
+  },
+  {
+   "cluster": "A21",
+   "group": "agent",
+   "n": 563,
+   "n_events": 50,
+   "top_event": "rapid-agent",
+   "top_event_title": "Google Cloud Rapid Agent Hackathon",
+   "top_event_share": 0.12433392539964476,
+   "terms": [
+    "market",
+    "marketing",
+    "sales",
+    "shopping",
+    "business",
+    "commerce",
+    "product",
+    "customer"
+   ],
+   "exemplars": [
+    {
+     "title": "AI Shopping Agent",
+     "url": "https://devpost.com/software/ai-shopping-agent-4xn3us"
+    },
+    {
+     "title": "GOOGLE RAPID RETAIL AGENT",
+     "url": "https://devpost.com/software/google-rapid-retail-agent"
+    },
+    {
+     "title": "shop3",
+     "url": "https://devpost.com/software/shop3"
+    },
+    {
+     "title": "RetailMind AI",
+     "url": "https://devpost.com/software/retailmind-ai-qfbge7"
+    },
+    {
+     "title": "MarketPulse AI: Actionable Insights. Automated.",
+     "url": "https://devpost.com/software/marketpulse-ai-actionable-insights-automated"
+    }
+   ]
+  },
+  {
+   "cluster": "A22",
+   "group": "agent",
+   "n": 210,
+   "n_events": 23,
+   "top_event": "geminiliveagentchallenge",
+   "top_event_title": "Gemini Live Agent Challenge",
+   "top_event_share": 0.5857142857142857,
+   "terms": [
+    "story",
+    "stories",
+    "storyteller",
+    "storytelling",
+    "illustrated",
+    "children",
+    "voice",
+    "creative"
+   ],
+   "exemplars": [
+    {
+     "title": "StoryPixie",
+     "url": "https://devpost.com/software/storypixie"
+    },
+    {
+     "title": "StoryWeave AI",
+     "url": "https://devpost.com/software/bargain-ai"
+    },
+    {
+     "title": "Creative Storyteller",
+     "url": "https://devpost.com/software/creative-storyteller-9o1uky"
+    },
+    {
+     "title": "Creative Storyteller",
+     "url": "https://devpost.com/software/creative-storyteller-x62zbj"
+    },
+    {
+     "title": "creative-storyteller-agent",
+     "url": "https://devpost.com/software/creative-storyteller-agent"
+    }
+   ]
+  },
+  {
+   "cluster": "A23",
+   "group": "agent",
+   "n": 690,
+   "n_events": 45,
+   "top_event": "allthingsagentichackathon",
+   "top_event_title": "All Things Agentic Hackathon",
+   "top_event_share": 0.20869565217391303,
+   "terms": [
+    "evidence",
+    "human",
+    "claim",
+    "compliance",
+    "turns",
+    "legal",
+    "claims",
+    "case"
+   ],
+   "exemplars": [
+    {
+     "title": "ProofFlow",
+     "url": "https://devpost.com/software/proofflow-agent"
+    },
+    {
+     "title": "ProofFleet",
+     "url": "https://devpost.com/software/prooffleet"
+    },
+    {
+     "title": "ClaimBack",
+     "url": "https://devpost.com/software/claimback-1o30wk"
+    },
+    {
+     "title": "evidenza \u2014 Evidence-Led Release Agent",
+     "url": "https://devpost.com/software/evidenza-evidence-led-release-agent"
+    },
+    {
+     "title": "EMID Proofline \u2014 Integrity Before Intelligence",
+     "url": "https://devpost.com/software/emid-proofline-integrity-before-intelligence"
+    }
+   ]
+  },
+  {
+   "cluster": "A24",
+   "group": "agent",
+   "n": 336,
+   "n_events": 14,
+   "top_event": "slackhack",
+   "top_event_title": "Slack Agent Builder Challenge",
+   "top_event_share": 0.8928571428571429,
+   "terms": [
+    "slack",
+    "slack agent",
+    "team",
+    "inside slack",
+    "inside",
+    "agent slack",
+    "mcp",
+    "workspace"
+   ],
+   "exemplars": [
+    {
+     "title": "Catch Me Up",
+     "url": "https://devpost.com/software/catch-me-up-e9c5m6"
+    },
+    {
+     "title": "SlackMind",
+     "url": "https://devpost.com/software/slackmind-o4uxkp"
+    },
+    {
+     "title": "SlackFlow AI",
+     "url": "https://devpost.com/software/studymate-ai-t9wzvj"
+    },
+    {
+     "title": "Cue \u2014 The Autonomous Work Agent for Slack",
+     "url": "https://devpost.com/software/cue-the-autonomous-work-agent-for-slack"
+    },
+    {
+     "title": "Slack Agent",
+     "url": "https://devpost.com/software/slack-agent-j0b563"
+    }
+   ]
+  },
+  {
+   "cluster": "A25",
+   "group": "agent",
+   "n": 318,
+   "n_events": 43,
+   "top_event": "agentsforhumans",
+   "top_event_title": "Agents for Humans Hackathon",
+   "top_event_share": 0.1761006289308176,
+   "terms": [
+    "food",
+    "meal",
+    "farmers",
+    "crop",
+    "meals",
+    "nutrition",
+    "kitchen",
+    "recipes"
+   ],
+   "exemplars": [
+    {
+     "title": "PantryPilot AI",
+     "url": "https://devpost.com/software/pantrypilot-ai"
+    },
+    {
+     "title": "GrainGain",
+     "url": "https://devpost.com/software/graingain"
+    },
+    {
+     "title": "MealCart - AI Shopping Assistant",
+     "url": "https://devpost.com/software/reconcileai"
+    },
+    {
+     "title": "PantryPilot \u2014 Your Kitchen, Co-Piloted",
+     "url": "https://devpost.com/software/pantrypilot-your-kitchen-co-piloted"
+    },
+    {
+     "title": "Food Bank Operations Agent",
+     "url": "https://devpost.com/software/food-bank-operations-agent"
+    }
+   ]
+  },
+  {
+   "cluster": "A26",
+   "group": "agent",
+   "n": 697,
+   "n_events": 47,
+   "top_event": "aws-agent-hackathon",
+   "top_event_title": "AWS AI Agent Global Hackathon",
+   "top_event_share": 0.20229555236728838,
+   "terms": [
+    "cloud",
+    "aws",
+    "bedrock",
+    "google",
+    "google cloud",
+    "data",
+    "operations",
+    "enterprise"
+   ],
+   "exemplars": [
+    {
+     "title": "AutoTriage & AutoFix Agent",
+     "url": "https://devpost.com/software/autotriage-autofix-agent"
+    },
+    {
+     "title": "AgentOps \u2013 Autonomous AI Infrastructure Engineer",
+     "url": "https://devpost.com/software/agentops-autonomous-ai-infrastructure-engineer"
+    },
+    {
+     "title": "Cloudops agent",
+     "url": "https://devpost.com/software/cloudops-agent"
+    },
+    {
+     "title": "AgenticBI",
+     "url": "https://devpost.com/software/agenticbi"
+    },
+    {
+     "title": "AgentOps Autonomous AIML Deployment Orchestrator onSageMaker",
+     "url": "https://devpost.com/software/agentops-autonomous-aiml-deployment-orchestrator-onsagemaker"
+    }
+   ]
+  },
+  {
+   "cluster": "A27",
+   "group": "agent",
+   "n": 524,
+   "n_events": 55,
+   "top_event": "agents-assemble",
+   "top_event_title": "Agents Assemble - The Healthcare AI Endgame",
+   "top_event_share": 0.22328244274809161,
+   "terms": [
+    "healthcare",
+    "clinical",
+    "health",
+    "patient",
+    "care",
+    "medical",
+    "assistant",
+    "patients"
+   ],
+   "exemplars": [
+    {
+     "title": "MediLink AI-agent: Intelligent Healthcare Assistant",
+     "url": "https://devpost.com/software/medilink-ai-agent-intelligent-healthcare-assistant"
+    },
+    {
+     "title": "AI Medical Assistant",
+     "url": "https://devpost.com/software/ai-medical-assistant-6kpjh5"
+    },
+    {
+     "title": "ClinicMind AI",
+     "url": "https://devpost.com/software/clinicmind-ai"
+    },
+    {
+     "title": "Mediflow ai",
+     "url": "https://devpost.com/software/medicore-4ta1gr"
+    },
+    {
+     "title": "Med-AI: AI-Powered Preliminary Health Diagnosis Tool",
+     "url": "https://devpost.com/software/med-ai-ai-powered-preliminary-health-diagnosis-tool-bntg4w"
+    }
+   ]
+  },
+  {
+   "cluster": "A28",
+   "group": "agent",
+   "n": 449,
+   "n_events": 15,
+   "top_event": "datahub",
+   "top_event_title": "Build with DataHub: The Agent Hackathon",
+   "top_event_share": 0.9287305122494433,
+   "terms": [
+    "datahub",
+    "lineage",
+    "data",
+    "metadata",
+    "schema",
+    "datahub lineage",
+    "writes",
+    "ml"
+   ],
+   "exemplars": [
+    {
+     "title": "Data Reliability Agent",
+     "url": "https://devpost.com/software/data-reliability-agent"
+    },
+    {
+     "title": "DataGuardian AI",
+     "url": "https://devpost.com/software/datacompass-v3jifn"
+    },
+    {
+     "title": "AIDataGate \u2014 DataHub-aware Operations Copilot",
+     "url": "https://devpost.com/software/build-with-datahub"
+    },
+    {
+     "title": "Sentinel \u2014 ML Pre-Mortem Agent for DataHub",
+     "url": "https://devpost.com/software/sentinel-ml-pre-mortem-agent-for-datahub"
+    },
+    {
+     "title": "Breaking-Change Radar",
+     "url": "https://devpost.com/software/breaking-change-radar"
+    }
+   ]
+  },
+  {
+   "cluster": "A29",
+   "group": "agent",
+   "n": 430,
+   "n_events": 45,
+   "top_event": "geminiliveagentchallenge",
+   "top_event_title": "Gemini Live Agent Challenge",
+   "top_event_share": 0.2116279069767442,
+   "terms": [
+    "learning",
+    "tutor",
+    "study",
+    "students",
+    "ai tutor",
+    "student",
+    "learn",
+    "personalized"
+   ],
+   "exemplars": [
+    {
+     "title": "Study Buddy",
+     "url": "https://devpost.com/software/study-buddy-0l42a7"
+    },
+    {
+     "title": "AI Study Agent",
+     "url": "https://devpost.com/software/ai-study-agent-yc21xp"
+    },
+    {
+     "title": "StudyBuddy_AI",
+     "url": "https://devpost.com/software/studybuddy_ai"
+    },
+    {
+     "title": "EOLAS - Educational AI Agent",
+     "url": "https://devpost.com/software/eolas-educational-ai-agent"
+    },
+    {
+     "title": "Studypilot",
+     "url": "https://devpost.com/software/studypilot-nibwk2"
+    }
+   ]
+  }
+ ]
+}

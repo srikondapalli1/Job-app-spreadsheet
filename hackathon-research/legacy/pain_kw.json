@@ -1,0 +1,216 @@
+[
+ {
+  "pain": "Prediction-market resolution",
+  "n": 0,
+  "paypal": 0,
+  "wins": 0,
+  "top": 0,
+  "ex": []
+ },
+ {
+  "pain": "Prediction-market insider trading",
+  "n": 0,
+  "paypal": 0,
+  "wins": 0,
+  "top": 0,
+  "ex": []
+ },
+ {
+  "pain": "Broker API key / account takeover",
+  "n": 0,
+  "paypal": 0,
+  "wins": 0,
+  "top": 0,
+  "ex": []
+ },
+ {
+  "pain": "Vendor master-data mess",
+  "n": 0,
+  "paypal": 0,
+  "wins": 0,
+  "top": 0,
+  "ex": []
+ },
+ {
+  "pain": "Record of what AI told investors",
+  "n": 0,
+  "paypal": 0,
+  "wins": 0,
+  "top": 0,
+  "ex": []
+ },
+ {
+  "pain": "Know-your-agent / agent identity",
+  "n": 1,
+  "paypal": 1,
+  "wins": 0,
+  "top": 0,
+  "ex": [
+   "TALOS : AI Agent KYA Firewal"
+  ]
+ },
+ {
+  "pain": "Agent herding / systemic risk",
+  "n": 2,
+  "paypal": 0,
+  "wins": 0,
+  "top": 0,
+  "ex": [
+   "Graph Databases for the Loan",
+   "Macro-Stability Through Priv"
+  ]
+ },
+ {
+  "pain": "Deepfake exec / voice-clone approvals",
+  "n": 2,
+  "paypal": 1,
+  "wins": 0,
+  "top": 0,
+  "ex": [
+   "DeepfakeShield for PayPal",
+   "Video Auto-Uploader ScoopOS,"
+  ]
+ },
+ {
+  "pain": "Vendor bank-change / supplier impersonation",
+  "n": 3,
+  "paypal": 0,
+  "wins": 0,
+  "top": 0,
+  "ex": [
+   "Privacy-First E-Commerce DAp",
+   "LedgerLine",
+   "OnFile"
+  ]
+ },
+ {
+  "pain": "Agent revocation / kill switch",
+  "n": 5,
+  "paypal": 3,
+  "wins": 0,
+  "top": 0,
+  "ex": [
+   "bunqCautious",
+   "PayPal - Keyring",
+   "Mandate",
+   "Penny"
+  ]
+ },
+ {
+  "pain": "Supplier AP-portal friction",
+  "n": 5,
+  "paypal": 1,
+  "wins": 1,
+  "top": 0,
+  "ex": [
+   "Finn: Multimodal AI Claims A",
+   "IDM Download",
+   "2 - Public Engagement Portal",
+   "Lupa: a payment permissions "
+  ]
+ },
+ {
+  "pain": "AML alert triage / SAR",
+  "n": 6,
+  "paypal": 2,
+  "wins": 0,
+  "top": 0,
+  "ex": [
+   "SmurfDetect",
+   "Smurf",
+   "Ghost Factory",
+   "PayGuard AI"
+  ]
+ },
+ {
+  "pain": "Bot backtest-to-live gap / overfitting",
+  "n": 7,
+  "paypal": 1,
+  "wins": 1,
+  "top": 1,
+  "ex": [
+   "Reading the fine print",
+   "8K backtest",
+   "Debt Issuance and Option Rep",
+   "Where's My Bitcoin?"
+  ]
+ },
+ {
+  "pain": "AI scams on older adults",
+  "n": 7,
+  "paypal": 6,
+  "wins": 0,
+  "top": 0,
+  "ex": [
+   "GranGuard",
+   "SafeSend: AI Scam Shield for",
+   "Sahaya: shop by voice, safel",
+   "CaringU"
+  ]
+ },
+ {
+  "pain": "Consumer liability for own agents",
+  "n": 8,
+  "paypal": 5,
+  "wins": 0,
+  "top": 0,
+  "ex": [
+   "Bidzy",
+   "AgentLiability",
+   "PayPath",
+   "capturegaurd"
+  ]
+ },
+ {
+  "pain": "AP exceptions / non-PO invoices",
+  "n": 22,
+  "paypal": 2,
+  "wins": 6,
+  "top": 1,
+  "ex": [
+   "87 - The Exception Handlers",
+   "closemate-starter",
+   "LedgerLine",
+   "PayVault"
+  ]
+ },
+ {
+  "pain": "Agent authority policy / limits",
+  "n": 156,
+  "paypal": 147,
+  "wins": 0,
+  "top": 0,
+  "ex": [
+   "Ugent Boardroom",
+   "Vox",
+   "Lynn - Visionally impaired A",
+   "Loan Autopilot - Safe Autono"
+  ]
+ },
+ {
+  "pain": "Agent-purchase disputes / chargebacks",
+  "n": 175,
+  "paypal": 166,
+  "wins": 2,
+  "top": 1,
+  "ex": [
+   "bunq FairSplit",
+   "Contractify",
+   "Syndicate Ledger",
+   "Flow8"
+  ]
+ },
+ {
+  "pain": "SMB late payments / collections",
+  "n": 230,
+  "paypal": 212,
+  "wins": 0,
+  "top": 0,
+  "ex": [
+   "bunq Purchase Advisor",
+   "bunq Horizon",
+   "Bunq Lance",
+   "Personal Purchase Planner"
+  ]
+ }
+]

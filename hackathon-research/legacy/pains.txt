@@ -1,0 +1,20 @@
+AP exceptions :: handling the accounts payable invoice exceptions and non-PO invoices that consume most of AP staff time
+Vendor bank change fraud :: verifying vendor bank detail change requests to stop vendor email compromise payment fraud
+Agent autonomy policy :: deciding and writing a policy for which finance decisions an AI agent may make autonomously and with what limits
+AML false positives :: reducing AML alert false positives and the backlog of investigations and SAR writing for compliance analysts
+Agent purchase disputes :: proving what a shopper authorized when an AI agent buys the wrong thing, handling chargebacks and disputes for agent purchases
+Bank sees the agent :: banks identifying when a customer's AI agent is acting on an account and verifying its authority (know your agent)
+Agent revocation :: instantly revoking or pausing an AI agent's authority to move money across services when something goes wrong
+Prediction market resolution :: resolving ambiguous prediction market questions fairly and handling resolution disputes
+Prediction market insider trading :: detecting insider trading and suspicious bets on prediction markets before news breaks
+Bot backtest to live gap :: showing retail traders whether their AI trading bot strategy will survive real costs, slippage and overfitting before going live
+Correlated agent herding :: detecting when many AI trading agents herd on the same signal and amplify market moves
+Broker API key takeover :: protecting retail trading accounts and API keys used by bots from account takeover
+SMB late payments :: getting small businesses paid on time and chasing overdue invoices without damaging client relationships
+Supplier portal friction :: suppliers submitting invoices into many different enterprise AP portals
+AI scams on seniors :: protecting older adults from AI-enabled scams and voice impersonation that drain savings
+Deepfake CEO approval :: stopping deepfake voice or video of executives used to approve urgent payments
+Vendor master data mess :: cleaning duplicate and outdated vendor master data that breaks AP automation
+What the AI told investors :: auditing and recording what AI assistants told retail investors for regulators
+Agent liability transfer :: consumers understanding and limiting liability when banks make them responsible for their AI agents' actions
+Syndicated loan operations :: reconciling payments and tracking covenants across syndicated loans

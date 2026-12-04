@@ -1,0 +1,1755 @@
+{
+ "paypalaihackathon": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "paypalaihackathon",
+  "title": "PayPal AI Hackathon",
+  "api_dates": "Oct 01 - Nov 12, 2026",
+  "start": "2026-10-01",
+  "end": "2026-11-12",
+  "themes": [
+   "Low/No Code",
+   "Machine Learning/AI",
+   "Web"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 35805,
+  "url": "https://paypalaihackathon.devpost.com/"
+ },
+ "money-talks-2-nyc": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "money-talks-2-nyc",
+  "title": "AI x Fintech Hackathon - Money Talks 2",
+  "api_dates": "Oct 17, 2026",
+  "start": "2026-10-17",
+  "end": "2026-10-17",
+  "themes": [
+   "Fintech"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 63,
+  "url": "https://money-talks-2-nyc.devpost.com/"
+ },
+ "money-talks-3": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "money-talks-3",
+  "title": "Money Talks #3",
+  "api_dates": "Nov 21, 2026",
+  "start": "2026-11-21",
+  "end": "2026-11-21",
+  "themes": [
+   "Fintech",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 24,
+  "url": "https://money-talks-3.devpost.com/"
+ },
+ "paris-fintech-hackathon-2026": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "paris-fintech-hackathon-2026",
+  "title": "Paris Fintech Hackathon 2026",
+  "api_dates": "Apr 25 - 26, 2026",
+  "start": "2026-04-25",
+  "end": "2026-04-26",
+  "themes": [
+   "Education",
+   "Fintech",
+   "Social Good"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 99,
+  "url": "https://paris-fintech-hackathon-2026.devpost.com/"
+ },
+ "syndicate-by-maximor": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "syndicate-by-maximor",
+  "title": "Syndicate by Maximor",
+  "api_dates": "Sep 05 - 06, 2026",
+  "start": "2026-09-05",
+  "end": "2026-09-06",
+  "themes": [
+   "Beginner Friendly",
+   "Fintech",
+   "Open Ended"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 309,
+  "url": "https://syndicate-by-maximor.devpost.com/"
+ },
+ "smbp-finhack": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "smbp-finhack",
+  "title": "SMBP FinHack",
+  "api_dates": "Nov 18 - 27, 2026",
+  "start": "2026-11-18",
+  "end": "2026-11-27",
+  "themes": [
+   "Beginner Friendly",
+   "Fintech",
+   "Open Ended"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 62,
+  "url": "https://smbp-finhack.devpost.com/"
+ },
+ "lmaedgehackathon": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "lmaedgehackathon",
+  "title": "LMA EDGE Hackathon",
+  "api_dates": "Dec 01, 2025 - Jan 14, 2026",
+  "start": "2025-12-01",
+  "end": "2026-01-14",
+  "themes": [
+   "Blockchain",
+   "Fintech",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 2067,
+  "url": "https://lmaedgehackathon.devpost.com/"
+ },
+ "bunq-hackathon-7-0": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "bunq-hackathon-7-0",
+  "title": "bunq Hackathon 7.0 - Multimodal AI",
+  "api_dates": "Apr 24 - 25, 2026",
+  "start": "2026-04-24",
+  "end": "2026-04-25",
+  "themes": [
+   "Fintech",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 351,
+  "url": "https://bunq-hackathon-7-0.devpost.com/"
+ },
+ "pinch-me-i-want-50k": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "pinch-me-i-want-50k",
+  "title": "Pinch Me! I Want 50K: A Nationwide Australian Payments & Fintech Hackathon",
+  "api_dates": "Jun 23 - Jul 22, 2026",
+  "start": "2026-06-23",
+  "end": "2026-07-22",
+  "themes": [
+   "Fintech",
+   "Machine Learning/AI",
+   "Open Ended"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 267,
+  "url": "https://pinch-me-i-want-50k.devpost.com/"
+ },
+ "mnee-eth": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "mnee-eth",
+  "title": "MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",
+  "api_dates": "Nov 17, 2025 - Jan 12, 2026",
+  "start": "2025-11-17",
+  "end": "2026-01-12",
+  "themes": [
+   "Blockchain",
+   "Machine Learning/AI",
+   "Gaming"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 1054,
+  "url": "https://mnee-eth.devpost.com/"
+ },
+ "payhack-2025": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "payhack-2025",
+  "title": "PayHack 2025",
+  "api_dates": "Jun 16 - Jul 01, 2025",
+  "start": "2025-06-16",
+  "end": "2025-07-01",
+  "themes": [
+   "Fintech",
+   "Machine Learning/AI",
+   "Cybersecurity"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 84,
+  "url": "https://payhack-2025.devpost.com/"
+ },
+ "financeai-hackathon": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "financeai-hackathon",
+  "title": "FinanceAI Telecom Paris Hackathon",
+  "api_dates": "May 15, 2025",
+  "start": "2025-05-15",
+  "end": "2025-05-15",
+  "themes": [
+   "Fintech",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 49,
+  "url": "https://financeai-hackathon.devpost.com/"
+ },
+ "conviction-trading-hack": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "conviction-trading-hack",
+  "title": "Alpaca x Conviction Trading Hackathon",
+  "api_dates": "Sep 20, 2026",
+  "start": "2026-09-20",
+  "end": "2026-09-20",
+  "themes": [
+   "Fintech",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 13,
+  "url": "https://conviction-trading-hack.devpost.com/"
+ },
+ "creeklabs-ai-trading-challenge": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "creeklabs-ai-trading-challenge",
+  "title": "AI Trading Sandbox Challenge - U.S. Market",
+  "api_dates": "Jan 09 - 16, 2026",
+  "start": "2026-01-09",
+  "end": "2026-01-16",
+  "themes": [
+   "Fintech",
+   "Machine Learning/AI",
+   "Quantum"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 41,
+  "url": "https://creeklabs-ai-trading-challenge.devpost.com/"
+ },
+ "gqhacks": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "gqhacks",
+  "title": "Gator Quant Hacks",
+  "api_dates": "Oct 02 - 04, 2026",
+  "start": "2026-10-02",
+  "end": "2026-10-04",
+  "themes": [
+   "Fintech",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 208,
+  "url": "https://gqhacks.devpost.com/"
+ },
+ "martingale-hacks": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "martingale-hacks",
+  "title": "Martingale Hacks",
+  "api_dates": "Dec 09, 2025 - Feb 28, 2026",
+  "start": "2025-12-09",
+  "end": "2026-02-28",
+  "themes": [
+   "Beginner Friendly",
+   "Fintech",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 202,
+  "url": "https://martingale-hacks.devpost.com/"
+ },
+ "nyc-vc-hack": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "nyc-vc-hack",
+  "title": "Deal Flow: NYC's First VC Hackathon @ Betaworks",
+  "api_dates": "Oct 24, 2026",
+  "start": "2026-10-24",
+  "end": "2026-10-24",
+  "themes": [
+   "Machine Learning/AI",
+   "Web"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 102,
+  "url": "https://nyc-vc-hack.devpost.com/"
+ },
+ "north-carolina-fidhacks-2026": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "north-carolina-fidhacks-2026",
+  "title": "North Carolina FidHacks 2026",
+  "api_dates": "May 11 - 12, 2026",
+  "start": "2026-05-11",
+  "end": "2026-05-12",
+  "themes": [
+   "Fintech",
+   "Social Good",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 68,
+  "url": "https://north-carolina-fidhacks-2026.devpost.com/"
+ },
+ "merrimack-fidhacks-2026": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "merrimack-fidhacks-2026",
+  "title": "Merrimack FidHacks 2026",
+  "api_dates": "Jun 25 - 26, 2026",
+  "start": "2026-06-25",
+  "end": "2026-06-26",
+  "themes": [
+   "Fintech",
+   "Social Good",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 55,
+  "url": "https://merrimack-fidhacks-2026.devpost.com/"
+ },
+ "westlake-fidhacks-2026": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "westlake-fidhacks-2026",
+  "title": "Westlake FidHacks 2026",
+  "api_dates": "Jul 09 - 10, 2026",
+  "start": "2026-07-09",
+  "end": "2026-07-10",
+  "themes": [
+   "Fintech",
+   "Social Good",
+   "Web"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 54,
+  "url": "https://westlake-fidhacks-2026.devpost.com/"
+ },
+ "nc-fidhacks-2025": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "nc-fidhacks-2025",
+  "title": "North Carolina FidHacks 2025",
+  "api_dates": "May 13 - 14, 2025",
+  "start": "2025-05-13",
+  "end": "2025-05-14",
+  "themes": [
+   "Fintech",
+   "Social Good",
+   "Web"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 48,
+  "url": "https://nc-fidhacks-2025.devpost.com/"
+ },
+ "hacktheconcretejungle-lv": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "hacktheconcretejungle-lv",
+  "title": "Hack the Concrete Jungle: Money 20/20  Las Vegas Edition",
+  "api_dates": "Oct 26 - 29, 2025",
+  "start": "2025-10-26",
+  "end": "2025-10-29",
+  "themes": [
+   "E-commerce/Retail",
+   "Fintech",
+   "Social Good"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 35,
+  "url": "https://hacktheconcretejungle-lv.devpost.com/"
+ },
+ "intellibus-hackathon-2025": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "intellibus-hackathon-2025",
+  "title": "Intellibus Hackathon 2025",
+  "api_dates": "Mar 15 - 16, 2025",
+  "start": "2025-03-15",
+  "end": "2025-03-16",
+  "themes": [
+   "Databases",
+   "Machine Learning/AI",
+   "Fintech"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 644,
+  "url": "https://intellibus-hackathon-2025.devpost.com/"
+ },
+ "fetch-ai-hackathon": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "fetch-ai-hackathon",
+  "title": "Global AI Agents League",
+  "api_dates": "Feb 14 - Apr 08, 2025",
+  "start": "2025-02-14",
+  "end": "2025-04-08",
+  "themes": [
+   "Blockchain",
+   "Fintech",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 1456,
+  "url": "https://fetch-ai-hackathon.devpost.com/"
+ },
+ "scoop-ai-hackathon-beta": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "scoop-ai-hackathon-beta",
+  "title": "Scoop AI Hackathon Silicon Valley Bowl",
+  "api_dates": "Nov 22 - 23, 2025",
+  "start": "2025-11-22",
+  "end": "2025-11-23",
+  "themes": [
+   "Blockchain",
+   "Fintech",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 89,
+  "url": "https://scoop-ai-hackathon-beta.devpost.com/"
+ },
+ "finance-cybersecurity2026": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "finance-cybersecurity2026",
+  "title": "Financial Cybersecurity Challenge 2026",
+  "api_dates": "Oct 03 - 04, 2026",
+  "start": "2026-10-03",
+  "end": "2026-10-04",
+  "themes": [
+   "Beginner Friendly",
+   "Cybersecurity",
+   "Fintech"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 29,
+  "url": "https://finance-cybersecurity2026.devpost.com/"
+ },
+ "acm-marketsphere-2026": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "acm-marketsphere-2026",
+  "title": "ACM Marketsphere 2026",
+  "api_dates": "Sep 17 - 20, 2026",
+  "start": "2026-09-17",
+  "end": "2026-09-20",
+  "themes": [
+   "Enterprise",
+   "Fintech"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 22,
+  "url": "https://acm-marketsphere-2026.devpost.com/"
+ },
+ "algoconnect-quantathon-2026": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "algoconnect-quantathon-2026",
+  "title": "AlgoConnect Quantathon - 2026",
+  "api_dates": "Nov 22 - 28, 2026",
+  "start": "2026-11-22",
+  "end": "2026-11-28",
+  "themes": [
+   "Fintech",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 26,
+  "url": "https://algoconnect-quantathon-2026.devpost.com/"
+ },
+ "build-pitch-w-raylu": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "build-pitch-w-raylu",
+  "title": "Build & Pitch w/ Raylu",
+  "api_dates": "May 13 - 31, 2026",
+  "start": "2026-05-13",
+  "end": "2026-05-31",
+  "themes": [
+   "Fintech",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 46,
+  "url": "https://build-pitch-w-raylu.devpost.com/"
+ },
+ "dic-2025-finance-track": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "dic-2025-finance-track",
+  "title": "Digital Innovation Challenge 2025 - Finance Track",
+  "api_dates": "Nov 20, 2025 - Apr 07, 2026",
+  "start": "2025-11-20",
+  "end": "2026-04-07",
+  "themes": [
+   "Fintech",
+   "Machine Learning/AI",
+   "Social Good"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 179,
+  "url": "https://dic-2025-finance-track.devpost.com/"
+ },
+ "bankofthefuture": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "bankofthefuture",
+  "title": "FNB Botswana: Bank of the Future",
+  "api_dates": "May 21 - Jun 08, 2025",
+  "start": "2025-05-21",
+  "end": "2025-06-08",
+  "themes": [
+   "Beginner Friendly",
+   "Design",
+   "Fintech"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 571,
+  "url": "https://bankofthefuture.devpost.com/"
+ },
+ "hackathon-mel-elevenlabs": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "hackathon-mel-elevenlabs",
+  "title": "Miami AI Hackathon: Mel + ElevenLabs",
+  "api_dates": "Sep 19, 2026",
+  "start": "2026-09-19",
+  "end": "2026-09-19",
+  "themes": [
+   "Beginner Friendly",
+   "Fintech",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 48,
+  "url": "https://hackathon-mel-elevenlabs.devpost.com/"
+ },
+ "sdxucsd-agent-hackathon": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "sdxucsd-agent-hackathon",
+  "title": "SDxUCSD Agent Hackathon",
+  "api_dates": "Apr 12, 2026",
+  "start": "2026-04-12",
+  "end": "2026-04-12",
+  "themes": [
+   "Databases",
+   "Fintech",
+   "Productivity"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 72,
+  "url": "https://sdxucsd-agent-hackathon.devpost.com/"
+ },
+ "redhawk-builds-2026": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "redhawk-builds-2026",
+  "title": "Redhawk Builds 2026",
+  "api_dates": "Nov 01 - 08, 2026",
+  "start": "2026-11-01",
+  "end": "2026-11-08",
+  "themes": [
+   "Fintech",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 69,
+  "url": "https://redhawk-builds-2026.devpost.com/"
+ },
+ "hack-atlantic-2026": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "hack-atlantic-2026",
+  "title": "Hack Atlantic",
+  "api_dates": "Sep 27, 2026",
+  "start": "2026-09-27",
+  "end": "2026-09-27",
+  "themes": [
+   "Beginner Friendly",
+   "DevOps",
+   "Fintech"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 49,
+  "url": "https://hack-atlantic-2026.devpost.com/"
+ },
+ "datathon-polyfinances-bnc-aws": {
+  "group": "finance",
+  "reason": "v1 curated finance event",
+  "slug": "datathon-polyfinances-bnc-aws",
+  "title": "Datathon PolyFinances BNC x AWS",
+  "api_dates": "Nov 14 - 16, 2026",
+  "start": "2026-11-14",
+  "end": "2026-11-16",
+  "themes": [
+   "Education",
+   "Fintech",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": false,
+  "api_registrations": 172,
+  "url": "https://datathon-polyfinances-bnc-aws.devpost.com/"
+ },
+ "finhacks-2025": {
+  "group": "finance",
+  "reason": "finance-titled event found in v2 discovery (Fintech theme + finance purpose)",
+  "slug": "finhacks-2025",
+  "title": "FinHacks 2025",
+  "api_dates": "Jan 18 - 19, 2025",
+  "start": "2025-01-18",
+  "end": "2025-01-19",
+  "themes": [
+   "Fintech"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 101,
+  "url": "https://finhacks-2025.devpost.com/"
+ },
+ "bunq-hackathon": {
+  "group": "finance",
+  "reason": "finance-titled event found in v2 discovery (Fintech theme + finance purpose)",
+  "slug": "bunq-hackathon",
+  "title": "Hackthon 6.0 bunq AI Agents",
+  "api_dates": "May 02 - 03, 2025",
+  "start": "2025-05-02",
+  "end": "2025-05-03",
+  "themes": [
+   "Fintech",
+   "Low/No Code",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 163,
+  "url": "https://bunq-hackathon.devpost.com/"
+ },
+ "finbilim25": {
+  "group": "finance",
+  "reason": "finance-titled event found in v2 discovery (Fintech theme + finance purpose)",
+  "slug": "finbilim25",
+  "title": "FinBilim FinTech Hackathon 2025",
+  "api_dates": "Dec 01 - 29, 2025",
+  "start": "2025-12-01",
+  "end": "2025-12-29",
+  "themes": [
+   "Beginner Friendly",
+   "Education",
+   "Low/No Code"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 190,
+  "url": "https://finbilim25.devpost.com/"
+ },
+ "nus-fintech-summit-2026": {
+  "group": "finance",
+  "reason": "finance-titled event found in v2 discovery (Fintech theme + finance purpose)",
+  "slug": "nus-fintech-summit-2026",
+  "title": " NUS Fintech Summit 2026",
+  "api_dates": "Jan 06 - 08, 2026",
+  "start": "2026-01-06",
+  "end": "2026-01-08",
+  "themes": [
+   "Blockchain",
+   "Fintech",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 212,
+  "url": "https://nus-fintech-summit-2026.devpost.com/"
+ },
+ "the-fintech-hackathon": {
+  "group": "finance",
+  "reason": "finance-titled event found in v2 discovery (Fintech theme + finance purpose)",
+  "slug": "the-fintech-hackathon",
+  "title": "The FinTech Hackathon",
+  "api_dates": "Feb 28 - Mar 01, 2026",
+  "start": "2026-02-28",
+  "end": "2026-03-01",
+  "themes": [
+   "Education",
+   "Fintech",
+   "Open Ended"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 83,
+  "url": "https://the-fintech-hackathon.devpost.com/"
+ },
+ "datathon-polyfinances-2025": {
+  "group": "finance",
+  "reason": "finance-titled event found in v2 discovery (Fintech theme + finance purpose)",
+  "slug": "datathon-polyfinances-2025",
+  "title": "Datathon PolyFinances 2025",
+  "api_dates": "Nov 01 - 02, 2025",
+  "start": "2025-11-01",
+  "end": "2025-11-02",
+  "themes": [
+   "Fintech",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 109,
+  "url": "https://datathon-polyfinances-2025.devpost.com/"
+ },
+ "xstocks-market-open": {
+  "group": "finance",
+  "reason": "finance-titled event found in v2 discovery (Fintech theme + finance purpose)",
+  "slug": "xstocks-market-open",
+  "title": "xStocks Hackathon EthCC: Market Open",
+  "api_dates": "Mar 31 - Apr 02, 2026",
+  "start": "2026-03-31",
+  "end": "2026-04-02",
+  "themes": [
+   "Blockchain",
+   "Fintech"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 109,
+  "url": "https://xstocks-market-open.devpost.com/"
+ },
+ "wisestart-2026-tll": {
+  "group": "finance",
+  "reason": "finance-titled event found in v2 discovery (Fintech theme + finance purpose)",
+  "slug": "wisestart-2026-tll",
+  "title": "WiseStart 2026 Hackathon: Tallinn",
+  "api_dates": "Nov 13 - 14, 2026",
+  "start": "2026-11-13",
+  "end": "2026-11-14",
+  "themes": [
+   "Open Ended",
+   "Fintech",
+   "Beginner Friendly"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 57,
+  "url": "https://wisestart-2026-tll.devpost.com/"
+ },
+ "aic-ic-2026": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "aic-ic-2026",
+  "title": "AIC Internal Competition -2026 (Agentic AI) ",
+  "api_dates": "Sep 30 - Oct 12, 2026",
+  "start": "2026-09-30",
+  "end": "2026-10-12",
+  "themes": [
+   "Machine Learning/AI",
+   "Open Ended"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 71,
+  "url": "https://aic-ic-2026.devpost.com/"
+ },
+ "qloo": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "qloo",
+  "title": "Qloo Agentic Hackathon",
+  "api_dates": "Sep 30 - Oct 30, 2026",
+  "start": "2026-09-30",
+  "end": "2026-10-30",
+  "themes": [
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 2980,
+  "url": "https://qloo.devpost.com/"
+ },
+ "aws-cds-partner": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "aws-cds-partner",
+  "title": "AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon",
+  "api_dates": "Sep 14 - Oct 28, 2026",
+  "start": "2026-09-14",
+  "end": "2026-10-28",
+  "themes": [
+   "Communication",
+   "Mobile",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 1131,
+  "url": "https://aws-cds-partner.devpost.com/"
+ },
+ "webmcp": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "webmcp",
+  "title": "The WebMCP Challenge",
+  "api_dates": "Aug 25 - Sep 04, 2026",
+  "start": "2026-08-25",
+  "end": "2026-09-04",
+  "themes": [
+   "Machine Learning/AI",
+   "E-commerce/Retail",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 7038,
+  "url": "https://webmcp.devpost.com/"
+ },
+ "agentsforhumans": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "agentsforhumans",
+  "title": "Agents for Humans Hackathon",
+  "api_dates": "Aug 10 - Sep 14, 2026",
+  "start": "2026-08-10",
+  "end": "2026-09-14",
+  "themes": [
+   "Beginner Friendly",
+   "Machine Learning/AI",
+   "Open Ended"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 9746,
+  "url": "https://agentsforhumans.devpost.com/"
+ },
+ "allthingsagentichackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "allthingsagentichackathon",
+  "title": "All Things Agentic Hackathon",
+  "api_dates": "Aug 04 - 31, 2026",
+  "start": "2026-08-04",
+  "end": "2026-08-31",
+  "themes": [
+   "Enterprise",
+   "Machine Learning/AI",
+   "Productivity"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 12252,
+  "url": "https://allthingsagentichackathon.devpost.com/"
+ },
+ "agentic-cinema": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "agentic-cinema",
+  "title": "Agentic Cinema: The Blockbuster Hackathon",
+  "api_dates": "Jul 27 - Sep 09, 2026",
+  "start": "2026-07-27",
+  "end": "2026-09-09",
+  "themes": [
+   "Databases",
+   "Machine Learning/AI",
+   "Open Ended"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 10077,
+  "url": "https://agentic-cinema.devpost.com/"
+ },
+ "datahub": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "datahub",
+  "title": "Build with DataHub: The Agent Hackathon",
+  "api_dates": "Jul 06 - Aug 10, 2026",
+  "start": "2026-07-06",
+  "end": "2026-08-10",
+  "themes": [
+   "Machine Learning/AI",
+   "DevOps",
+   "Open Ended"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 3049,
+  "url": "https://datahub.devpost.com/"
+ },
+ "cockroachdb-ai": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "cockroachdb-ai",
+  "title": "CockroachDB \u00d7 AWS Hackathon - Build with Agentic Memory",
+  "api_dates": "Jun 30 - Aug 18, 2026",
+  "start": "2026-06-30",
+  "end": "2026-08-18",
+  "themes": [
+   "Machine Learning/AI",
+   "Databases",
+   "DevOps"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 3685,
+  "url": "https://cockroachdb-ai.devpost.com/"
+ },
+ "hackathon-elk-gcp": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "hackathon-elk-gcp",
+  "title": "Hackathon New Delhi: Build AI Agents",
+  "api_dates": "Jul 18, 2026",
+  "start": "2026-07-18",
+  "end": "2026-07-18",
+  "themes": [
+   "Databases",
+   "DevOps",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 108,
+  "url": "https://hackathon-elk-gcp.devpost.com/"
+ },
+ "multiagents-hackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "multiagents-hackathon",
+  "title": "Multiagents Hackathon",
+  "api_dates": "Jun 26, 2026",
+  "start": "2026-06-26",
+  "end": "2026-06-26",
+  "themes": [
+   "Machine Learning/AI",
+   "Open Ended",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 79,
+  "url": "https://multiagents-hackathon.devpost.com/"
+ },
+ "agentic-engineering-hack": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "agentic-engineering-hack",
+  "title": "Agentic Engineering Hack",
+  "api_dates": "May 23, 2026",
+  "start": "2026-05-23",
+  "end": "2026-05-23",
+  "themes": [
+   "IoT",
+   "Machine Learning/AI",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 205,
+  "url": "https://agentic-engineering-hack.devpost.com/"
+ },
+ "slackhack": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "slackhack",
+  "title": "Slack Agent Builder Challenge",
+  "api_dates": "May 20 - Jul 13, 2026",
+  "start": "2026-05-20",
+  "end": "2026-07-13",
+  "themes": [
+   "Beginner Friendly",
+   "Enterprise",
+   "Low/No Code"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 4399,
+  "url": "https://slackhack.devpost.com/"
+ },
+ "uipath-agenthack": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "uipath-agenthack",
+  "title": "UiPath AgentHack",
+  "api_dates": "May 15 - Jun 29, 2026",
+  "start": "2026-05-15",
+  "end": "2026-06-29",
+  "themes": [
+   "Enterprise",
+   "Machine Learning/AI",
+   "Robotic Process Automation"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 3991,
+  "url": "https://uipath-agenthack.devpost.com/"
+ },
+ "openclawagenthon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "openclawagenthon",
+  "title": "OpenClaw Agenthon Build Club x RISTEK Fasilkom UI",
+  "api_dates": "May 13 - 15, 2026",
+  "start": "2026-05-13",
+  "end": "2026-05-15",
+  "themes": [
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 124,
+  "url": "https://openclawagenthon.devpost.com/"
+ },
+ "hacknight-elk-aws": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "hacknight-elk-aws",
+  "title": "Hacknight Bengaluru: Build AI Agents",
+  "api_dates": "May 08 - 09, 2026",
+  "start": "2026-05-08",
+  "end": "2026-05-09",
+  "themes": [
+   "Databases",
+   "Social Good",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 103,
+  "url": "https://hacknight-elk-aws.devpost.com/"
+ },
+ "ship-to-prod": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "ship-to-prod",
+  "title": "Ship to Prod - Agentic Engineering Hackathon",
+  "api_dates": "Apr 24, 2026",
+  "start": "2026-04-24",
+  "end": "2026-04-24",
+  "themes": [
+   "IoT",
+   "Machine Learning/AI",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 155,
+  "url": "https://ship-to-prod.devpost.com/"
+ },
+ "rapid-agent": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "rapid-agent",
+  "title": "Google Cloud Rapid Agent Hackathon",
+  "api_dates": "May 05 - Jun 11, 2026",
+  "start": "2026-05-05",
+  "end": "2026-06-11",
+  "themes": [
+   "Databases",
+   "Machine Learning/AI",
+   "Open Ended"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 14422,
+  "url": "https://rapid-agent.devpost.com/"
+ },
+ "deep-agents-hackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "deep-agents-hackathon",
+  "title": "Deep Agents Hackathon",
+  "api_dates": "Mar 27, 2026",
+  "start": "2026-03-27",
+  "end": "2026-03-27",
+  "themes": [
+   "IoT",
+   "Machine Learning/AI",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 153,
+  "url": "https://deep-agents-hackathon.devpost.com/"
+ },
+ "agents-assemble": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "agents-assemble",
+  "title": "Agents Assemble - The Healthcare AI Endgame",
+  "api_dates": "Mar 04 - May 12, 2026",
+  "start": "2026-03-04",
+  "end": "2026-05-12",
+  "themes": [
+   "Health",
+   "Machine Learning/AI",
+   "Beginner Friendly"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 4285,
+  "url": "https://agents-assemble.devpost.com/"
+ },
+ "autonomous-agents-hackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "autonomous-agents-hackathon",
+  "title": "Autonomous Agents Hackathon",
+  "api_dates": "Feb 27, 2026",
+  "start": "2026-02-27",
+  "end": "2026-02-27",
+  "themes": [
+   "IoT",
+   "Machine Learning/AI",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 205,
+  "url": "https://autonomous-agents-hackathon.devpost.com/"
+ },
+ "airia-hackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "airia-hackathon",
+  "title": "Airia AI Agents Hackathon",
+  "api_dates": "Feb 16 - Mar 19, 2026",
+  "start": "2026-02-16",
+  "end": "2026-03-19",
+  "themes": [
+   "Machine Learning/AI",
+   "Beginner Friendly",
+   "Enterprise"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 1477,
+  "url": "https://airia-hackathon.devpost.com/"
+ },
+ "geminiliveagentchallenge": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "geminiliveagentchallenge",
+  "title": "Gemini Live Agent Challenge",
+  "api_dates": "Feb 16 - Mar 16, 2026",
+  "start": "2026-02-16",
+  "end": "2026-03-16",
+  "themes": [
+   "Communication",
+   "Machine Learning/AI",
+   "Voice skills"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 11813,
+  "url": "https://geminiliveagentchallenge.devpost.com/"
+ },
+ "authorizedtoact": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "authorizedtoact",
+  "title": "Authorized to Act: Auth0 for AI Agents",
+  "api_dates": "Mar 02 - Apr 07, 2026",
+  "start": "2026-03-02",
+  "end": "2026-04-07",
+  "themes": [
+   "Machine Learning/AI",
+   "Open Ended",
+   "Beginner Friendly"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 2840,
+  "url": "https://authorizedtoact.devpost.com/"
+ },
+ "elasticsearch": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "elasticsearch",
+  "title": "Elasticsearch Agent Builder Hackathon",
+  "api_dates": "Jan 22 - Feb 27, 2026",
+  "start": "2026-01-22",
+  "end": "2026-02-27",
+  "themes": [
+   "Databases",
+   "Machine Learning/AI",
+   "Serverless"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 2086,
+  "url": "https://elasticsearch.devpost.com/"
+ },
+ "agentic-orchestration-hack": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "agentic-orchestration-hack",
+  "title": "Agentic Orchestration Hack",
+  "api_dates": "Jan 16, 2026",
+  "start": "2026-01-16",
+  "end": "2026-01-16",
+  "themes": [
+   "IoT",
+   "Voice skills",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 170,
+  "url": "https://agentic-orchestration-hack.devpost.com/"
+ },
+ "agi-real": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "agi-real",
+  "title": "AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",
+  "api_dates": "Nov 23, 2025",
+  "start": "2025-11-23",
+  "end": "2025-11-23",
+  "themes": [
+   "Machine Learning/AI",
+   "Web",
+   "Robotic Process Automation"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 132,
+  "url": "https://agi-real.devpost.com/"
+ },
+ "production-agents-hackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "production-agents-hackathon",
+  "title": "Production Agents Hackathon",
+  "api_dates": "Nov 21, 2025",
+  "start": "2025-11-21",
+  "end": "2025-11-21",
+  "themes": [
+   "Machine Learning/AI",
+   "Voice skills",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 172,
+  "url": "https://production-agents-hackathon.devpost.com/"
+ },
+ "self-evolving-agents-hack": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "self-evolving-agents-hack",
+  "title": "Self-Evolving Agents Hack",
+  "api_dates": "Nov 15, 2025",
+  "start": "2025-11-15",
+  "end": "2025-11-15",
+  "themes": [
+   "Machine Learning/AI",
+   "Voice skills",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 140,
+  "url": "https://self-evolving-agents-hack.devpost.com/"
+ },
+ "agent-verse": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "agent-verse",
+  "title": "AgentVerse",
+  "api_dates": "Nov 01 - 02, 2025",
+  "start": "2025-11-01",
+  "end": "2025-11-02",
+  "themes": [
+   "IoT",
+   "Machine Learning/AI",
+   "Productivity"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 135,
+  "url": "https://agent-verse.devpost.com/"
+ },
+ "the-future-of-agents-hackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "the-future-of-agents-hackathon",
+  "title": "The Future of Agents Hackathon",
+  "api_dates": "Oct 17, 2025",
+  "start": "2025-10-17",
+  "end": "2025-10-17",
+  "themes": [
+   "Machine Learning/AI",
+   "Voice skills",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 110,
+  "url": "https://the-future-of-agents-hackathon.devpost.com/"
+ },
+ "aws-agentic-ai-hackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "aws-agentic-ai-hackathon",
+  "title": "AWS AI Agents Hackathon",
+  "api_dates": "Oct 10, 2025",
+  "start": "2025-10-10",
+  "end": "2025-10-10",
+  "themes": [
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 192,
+  "url": "https://aws-agentic-ai-hackathon.devpost.com/"
+ },
+ "nyc-ai-agents-hackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "nyc-ai-agents-hackathon",
+  "title": "NYC - AI Agents Hackathon",
+  "api_dates": "Oct 04, 2025",
+  "start": "2025-10-04",
+  "end": "2025-10-04",
+  "themes": [
+   "Machine Learning/AI",
+   "Voice skills",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 135,
+  "url": "https://nyc-ai-agents-hackathon.devpost.com/"
+ },
+ "mcp-ai-agents-hackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "mcp-ai-agents-hackathon",
+  "title": "MCP - AI Agents Hackathon",
+  "api_dates": "Sep 19, 2025",
+  "start": "2025-09-19",
+  "end": "2025-09-19",
+  "themes": [
+   "Machine Learning/AI",
+   "Voice skills",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 144,
+  "url": "https://mcp-ai-agents-hackathon.devpost.com/"
+ },
+ "aws-agent-hackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "aws-agent-hackathon",
+  "title": "AWS AI Agent Global Hackathon",
+  "api_dates": "Sep 08 - Oct 22, 2025",
+  "start": "2025-09-08",
+  "end": "2025-10-22",
+  "themes": [
+   "DevOps",
+   "Enterprise",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 9354,
+  "url": "https://aws-agent-hackathon.devpost.com/"
+ },
+ "afore-agent-foundry": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "afore-agent-foundry",
+  "title": "Afore x AI Valley: Agent Foundry",
+  "api_dates": "Aug 23, 2025",
+  "start": "2025-08-23",
+  "end": "2025-08-23",
+  "themes": [
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 94,
+  "url": "https://afore-agent-foundry.devpost.com/"
+ },
+ "ai-agent-infra": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "ai-agent-infra",
+  "title": "AI Agent & Infra Hackathon",
+  "api_dates": "Aug 12 - 14, 2025",
+  "start": "2025-08-12",
+  "end": "2025-08-14",
+  "themes": [
+   "Machine Learning/AI",
+   "Serverless"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 60,
+  "url": "https://ai-agent-infra.devpost.com/"
+ },
+ "agents-in-the-loop-2025": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "agents-in-the-loop-2025",
+  "title": "Agents In The Loop Hackathon - 2025",
+  "api_dates": "Aug 02, 2025",
+  "start": "2025-08-02",
+  "end": "2025-08-02",
+  "themes": [
+   "Machine Learning/AI",
+   "Beginner Friendly"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 105,
+  "url": "https://agents-in-the-loop-2025.devpost.com/"
+ },
+ "a2a-agents-hackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "a2a-agents-hackathon",
+  "title": "A2A - Agents Hackathon",
+  "api_dates": "Jul 26, 2025",
+  "start": "2025-07-26",
+  "end": "2025-07-26",
+  "themes": [
+   "Machine Learning/AI",
+   "Voice skills",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 129,
+  "url": "https://a2a-agents-hackathon.devpost.com/"
+ },
+ "mcp-aws-enterprise-agents": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "mcp-aws-enterprise-agents",
+  "title": "MCP - AWS - Enterprise Agents Challenge",
+  "api_dates": "Jul 25, 2025",
+  "start": "2025-07-25",
+  "end": "2025-07-25",
+  "themes": [
+   "Machine Learning/AI",
+   "Voice skills",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 146,
+  "url": "https://mcp-aws-enterprise-agents.devpost.com/"
+ },
+ "100agents": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "100agents",
+  "title": "100 Agents Hackathon - Pushing The Limits of Agentic AI",
+  "api_dates": "Jun 14 - 29, 2025",
+  "start": "2025-06-14",
+  "end": "2025-06-29",
+  "themes": [
+   "Machine Learning/AI",
+   "Beginner Friendly",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 651,
+  "url": "https://100agents.devpost.com/"
+ },
+ "aws-mcp-agents-hackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "aws-mcp-agents-hackathon",
+  "title": "AWS MCP Agents Hackathon",
+  "api_dates": "May 30, 2025",
+  "start": "2025-05-30",
+  "end": "2025-05-30",
+  "themes": [
+   "Machine Learning/AI",
+   "Voice skills",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 196,
+  "url": "https://aws-mcp-agents-hackathon.devpost.com/"
+ },
+ "mcp-and-a2a-hackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "mcp-and-a2a-hackathon",
+  "title": "MCP and A2A Hackathon - AWS Edition",
+  "api_dates": "May 02, 2025",
+  "start": "2025-05-02",
+  "end": "2025-05-02",
+  "themes": [
+   "Machine Learning/AI",
+   "Voice skills",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 155,
+  "url": "https://mcp-and-a2a-hackathon.devpost.com/"
+ },
+ "googlecloudmultiagents": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "googlecloudmultiagents",
+  "title": "Agent Development Kit Hackathon with Google Cloud",
+  "api_dates": "May 12 - Jun 23, 2025",
+  "start": "2025-05-12",
+  "end": "2025-06-23",
+  "themes": [
+   "Machine Learning/AI",
+   "Low/No Code",
+   "Open Ended"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 10379,
+  "url": "https://googlecloudmultiagents.devpost.com/"
+ },
+ "ai-agents-hackathon-gtc": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "ai-agents-hackathon-gtc",
+  "title": "AI Agents Hackathon",
+  "api_dates": "Mar 22, 2025",
+  "start": "2025-03-22",
+  "end": "2025-03-22",
+  "themes": [
+   "Machine Learning/AI",
+   "Voice skills",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 137,
+  "url": "https://ai-agents-hackathon-gtc.devpost.com/"
+ },
+ "ai-agent-beginners-hackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "ai-agent-beginners-hackathon",
+  "title": "AI Agent beginners Hackathon",
+  "api_dates": "Mar 30 - Apr 06, 2025",
+  "start": "2025-03-30",
+  "end": "2025-04-06",
+  "themes": [
+   "Beginner Friendly",
+   "Mobile",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 319,
+  "url": "https://ai-agent-beginners-hackathon.devpost.com/"
+ },
+ "agentforcehackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "agentforcehackathon",
+  "title": "Agentforce Virtual Hackathon",
+  "api_dates": "Mar 05 - Apr 30, 2025",
+  "start": "2025-03-05",
+  "end": "2025-04-30",
+  "themes": [
+   "Machine Learning/AI",
+   "Beginner Friendly",
+   "Low/No Code"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 7210,
+  "url": "https://agentforcehackathon.devpost.com/"
+ },
+ "multimodal-ai-agents": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "multimodal-ai-agents",
+  "title": "Multimodal AI Agents",
+  "api_dates": "Feb 15 - 16, 2025",
+  "start": "2025-02-15",
+  "end": "2025-02-16",
+  "themes": [
+   "Machine Learning/AI",
+   "Voice skills",
+   "Web"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 180,
+  "url": "https://multimodal-ai-agents.devpost.com/"
+ },
+ "arangodbhackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "arangodbhackathon",
+  "title": "Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph",
+  "api_dates": "Feb 10 - Mar 10, 2025",
+  "start": "2025-02-10",
+  "end": "2025-03-10",
+  "themes": [
+   "Databases",
+   "Machine Learning/AI",
+   "Open Ended"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 1678,
+  "url": "https://arangodbhackathon.devpost.com/"
+ },
+ "agentic-ai-innovation-2026": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "agentic-ai-innovation-2026",
+  "title": "Agentic AI Innovation Challenge 2026",
+  "api_dates": "Jun 30 - Jul 15, 2026",
+  "start": "2026-06-30",
+  "end": "2026-07-15",
+  "themes": [
+   "Machine Learning/AI",
+   "Open Ended",
+   "Social Good"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 298,
+  "url": "https://agentic-ai-innovation-2026.devpost.com/"
+ },
+ "splunk": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "splunk",
+  "title": "Splunk Agentic Ops Hackathon",
+  "api_dates": "May 18 - Jun 15, 2026",
+  "start": "2026-05-18",
+  "end": "2026-06-15",
+  "themes": [
+   "Machine Learning/AI",
+   "Cybersecurity",
+   "Enterprise"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 2347,
+  "url": "https://splunk.devpost.com/"
+ },
+ "nvidia-aws": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "nvidia-aws",
+  "title": "Agentic AI Unleashed: AWS & NVIDIA Hackathon",
+  "api_dates": "Oct 13 - Nov 04, 2025",
+  "start": "2025-10-13",
+  "end": "2025-11-04",
+  "themes": [
+   "Enterprise",
+   "DevOps",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 1955,
+  "url": "https://nvidia-aws.devpost.com/"
+ },
+ "tidb-2025-hackathon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "tidb-2025-hackathon",
+  "title": "TiDB AgentX Hackathon 2025",
+  "api_dates": "Aug 01 - Sep 16, 2025",
+  "start": "2025-08-01",
+  "end": "2025-09-16",
+  "themes": [
+   "Databases",
+   "Machine Learning/AI",
+   "Serverless"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 2650,
+  "url": "https://tidb-2025-hackathon.devpost.com/"
+ },
+ "agenthacks": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "agenthacks",
+  "title": "AgentHacks 2025",
+  "api_dates": "May 23 - 24, 2025",
+  "start": "2025-05-23",
+  "end": "2025-05-24",
+  "themes": [
+   "Cybersecurity",
+   "Machine Learning/AI",
+   "Productivity"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 176,
+  "url": "https://agenthacks.devpost.com/"
+ },
+ "agentic-rag-a-thon": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "agentic-rag-a-thon",
+  "title": "Proving Ground: Agentic Startup RAG-a-thon",
+  "api_dates": "May 16 - 18, 2025",
+  "start": "2025-05-16",
+  "end": "2025-05-18",
+  "themes": [
+   "Enterprise"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 215,
+  "url": "https://agentic-rag-a-thon.devpost.com/"
+ },
+ "dais-for-good-2026": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "dais-for-good-2026",
+  "title": "Databricks Apps & Agents for Good Hackathon 2026",
+  "api_dates": "Jun 15 - 16, 2026",
+  "start": "2026-06-15",
+  "end": "2026-06-16",
+  "themes": [
+   "Enterprise",
+   "Machine Learning/AI",
+   "Social Good"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 362,
+  "url": "https://dais-for-good-2026.devpost.com/"
+ },
+ "self-improving-agents-hack": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "self-improving-agents-hack",
+  "title": "Self Improving Agents Hack",
+  "api_dates": "Feb 21, 2026",
+  "start": "2026-02-21",
+  "end": "2026-02-21",
+  "themes": [
+   "Enterprise",
+   "Machine Learning/AI",
+   "Productivity"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 209,
+  "url": "https://self-improving-agents-hack.devpost.com/"
+ },
+ "irlrobots": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "irlrobots",
+  "title": "Robotic Agents Hackathon",
+  "api_dates": "Mar 13, 2026",
+  "start": "2026-03-13",
+  "end": "2026-03-13",
+  "themes": [
+   "Beginner Friendly",
+   "Open Ended"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 111,
+  "url": "https://irlrobots.devpost.com/"
+ },
+ "1t-agents": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "1t-agents",
+  "title": "One Trillion Agents Hackathon",
+  "api_dates": "Jan 31 - Mar 02, 2025",
+  "start": "2025-01-31",
+  "end": "2025-03-02",
+  "themes": [
+   "Blockchain",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 2006,
+  "url": "https://1t-agents.devpost.com/"
+ },
+ "ahh-legion-health-atlas": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "ahh-legion-health-atlas",
+  "title": "Autonomous Healthcare Hackathon | Legion Health x Atlas",
+  "api_dates": "Jun 13 - 14, 2026",
+  "start": "2026-06-13",
+  "end": "2026-06-14",
+  "themes": [
+   "Health",
+   "Machine Learning/AI"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 74,
+  "url": "https://ahh-legion-health-atlas.devpost.com/"
+ },
+ "ai-smart-city-hackathon-2026": {
+  "group": "agent",
+  "reason": "agent-focused title; winners marked; >=25 projects",
+  "slug": "ai-smart-city-hackathon-2026",
+  "title": "AI Autonomous Smart City Hackathon 2026",
+  "api_dates": "Apr 30 - May 04, 2026",
+  "start": "2026-04-30",
+  "end": "2026-05-04",
+  "themes": [
+   "IoT",
+   "Machine Learning/AI",
+   "Social Good"
+  ],
+  "api_winners_announced": true,
+  "api_registrations": 86,
+  "url": "https://ai-smart-city-hackathon-2026.devpost.com/"
+ }
+}

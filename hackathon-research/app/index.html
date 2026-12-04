@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hackathon Evidence Lab</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a research workbench. Header with tab bar, one working pane per tab, a detail drawer for the selected project/cluster/event. */
+:root{--bg:#f4f6f9;--surface:#ffffff;--fg:#17202e;--muted:#5b6678;--line:#dde2ea;--accent:#257de0;--s2:#f47230;--grey:#a3adbc;--grey2:#d3d9e2;--warn:#8a5a00;--warnbg:#fdf3dc;
+  --font:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161c;--surface:#1a1f27;--fg:#e5e9f0;--muted:#98a2b3;--line:#2b323d;--accent:#338ced;--s2:#e76624;--grey:#6d7889;--grey2:#38404c;--warn:#f2c46d;--warnbg:#2c2514;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12161c;--surface:#1a1f27;--fg:#e5e9f0;--muted:#98a2b3;--line:#2b323d;--accent:#338ced;--s2:#e76624;--grey:#6d7889;--grey2:#38404c;--warn:#f2c46d;--warnbg:#2c2514;color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:14px;line-height:1.5;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 40px}
+a{color:var(--accent)}
+.wrap{max-width:1280px;margin:0 auto}
+header{padding-block:18px 8px}
+h1{font-size:20px;margin:0 0 2px;font-weight:600;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0;max-width:90ch}
+nav{display:flex;gap:2px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-top:12px}
+nav a{padding:9px 12px;color:var(--muted);text-decoration:none;border-bottom:2px solid transparent;font-weight:500;font-size:13px}
+nav a[aria-current=page]{color:var(--fg);border-color:var(--accent)}
+nav a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main{padding-top:16px}
+h2{font-size:16px;margin:0 0 4px;font-weight:600}
+h3{font-size:13px;margin:18px 0 6px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.row{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}
+.col{flex:1 1 360px;min-width:0}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px}
+.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:10px 0}
+.controls label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--muted)}
+select,input[type=search],input[type=text]{font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:5px 8px;min-width:0;max-width:100%}
+button{font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:5px 10px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+.note{color:var(--muted);font-size:12.5px;max-width:100ch;margin:6px 0}
+.callout{background:var(--warnbg);color:var(--warn);border-radius:4px;padding:8px 10px;font-size:12.5px;margin:8px 0;max-width:110ch}
+.tablewrap{overflow-x:auto;max-width:100%}
+table{border-collapse:collapse;width:100%;font-size:12.5px}
+th,td{padding:5px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--muted);cursor:pointer;white-space:nowrap;position:sticky;top:0;background:var(--surface)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;font-family:var(--mono);font-size:12px}
+tr.sel td{background:color-mix(in srgb,var(--accent) 10%,transparent)}
+tr[data-i]{cursor:pointer}
+.tag{display:inline-block;padding:1px 7px;border-radius:10px;font-size:11.5px;border:1px solid var(--grey);color:var(--muted);white-space:nowrap}
+.tag.supported{background:var(--accent);border-color:var(--accent);color:#fff}
+.tag.directional{border-color:var(--s2);color:var(--s2)}
+.tag.fragile{border-style:dashed;border-color:var(--s2);color:var(--s2)}
+.tag.insufficient{border-style:dotted}
+.plot{width:100%;min-height:380px}
+.drawer{position:sticky;top:8px}
+.drawer h2{overflow-wrap:anywhere}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:12.5px}
+.kv dt{color:var(--muted)}.kv dd{margin:0;overflow-wrap:anywhere}
+.mono{font-family:var(--mono);font-size:12px}
+.stat{display:flex;gap:18px;flex-wrap:wrap;margin:8px 0}
+.stat div{min-width:110px}.stat b{display:block;font-size:20px;font-variant-numeric:tabular-nums;font-weight:600}.stat span{font-size:12px;color:var(--muted)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:4px 0}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.md h2{margin-top:18px}.md h3{text-transform:none;letter-spacing:0;font-size:14px;color:var(--fg)}
+.md table{margin:8px 0}
+ul.tight{margin:4px 0;padding-left:18px}ul.tight li{margin:2px 0}
+.loading{color:var(--muted);padding:30px 0}
+details{margin:6px 0}summary{cursor:pointer;color:var(--muted)}
+@media (max-width:700px){.drawer{position:static}}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/plotly.js/2.35.2/plotly.min.js"></script>
+
+</head><body>
+<div class="wrap">
+<header>
+  <h1>Hackathon Evidence Lab</h1>
+  <p class="sub" id="tagline">Winners, non-winners and crowding across finance and agent hackathons on Devpost. Every figure links back to a project page, an event page or a dated source.</p>
+  <nav id="nav" aria-label="Sections"></nav>
+</header>
+<main id="main"><p class="loading">Loading data…</p></main>
+</div>
+
+<script>
+"use strict";
+const TABS=[["overview","Overview"],["map","Project map"],["clusters","Clusters"],["features","Winner vs non-winner"],["combos","Combinations"],["events","Events"],["opps","Opportunities"],["analyzer","Event analyzer"],["audit","Audit & limits"]];
+const BASE=(document.currentScript&&document.currentScript.src)?'':'';
+const loaded={};
+function load(name){ if(loaded[name]) return loaded[name]; return loaded[name]=new Promise((res,rej)=>{const s=document.createElement('script');s.src='data/'+name+'.js';s.onload=res;s.onerror=()=>rej(new Error('could not load data/'+name+'.js'));document.head.appendChild(s)})}
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const f=(x,d=2)=>x==null||!isFinite(x)?'–':Number(x).toFixed(d);
+const pct=(x,d=1)=>x==null?'–':(100*x).toFixed(d)+'%';
+const css=n=>getComputedStyle(document.body).getPropertyValue(n).trim();
+const EVL={supported:'supported',directional:'directional','fragile (driven by few events)':'fragile',uncertain:'uncertain','insufficient (E<3)':'insufficient',no_data:'insufficient'};
+const evTag=e=>{const k=EVL[e]||'insufficient';return `<span class="tag ${k}">${esc(k==='fragile'?'fragile':e&&e.startsWith('insufficient')?'E<3, no inference':e||'no data')}</span>`};
+const link=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
+const dv=s=>'https://devpost.com/software/'+s;
+function th(){return {bg:css('--surface'),fg:css('--fg'),muted:css('--muted'),line:css('--line'),acc:css('--accent'),s2:css('--s2'),grey:css('--grey'),grey2:css('--grey2')}}
+function lay(o={}){const t=th();return Object.assign({paper_bgcolor:t.bg,plot_bgcolor:t.bg,font:{family:'IBM Plex Sans, system-ui, sans-serif',size:12,color:t.fg},margin:{l:56,r:16,t:16,b:48},hoverlabel:{bgcolor:t.bg,bordercolor:t.line,font:{color:t.fg}},
+  xaxis:Object.assign({gridcolor:t.line,zerolinecolor:t.line,linecolor:t.line},o.xaxis||{}),yaxis:Object.assign({gridcolor:t.line,zerolinecolor:t.line,linecolor:t.line},o.yaxis||{}),legend:{orientation:'h',y:-0.18}},Object.fromEntries(Object.entries(o).filter(([k])=>k!=='xaxis'&&k!=='yaxis')))}
+const PC={responsive:true,displaylogo:false,modeBarButtonsToRemove:['lasso2d','select2d']};
+function sortable(tbl,rows,cols,onrow,sel){ // cols: [key,label,fmt,isNum]
+  let sk=null,dir=-1;
+  const draw=()=>{const rs=sk?[...rows].sort((a,b)=>{const x=a[sk],y=b[sk];return (x==null)-(y==null)||(typeof x==='number'?(x-y):String(x).localeCompare(String(y)))*1}).map(r=>r):rows;if(sk&&dir<0)rs.reverse();
+    tbl.innerHTML='<thead><tr>'+cols.map(c=>`<th class="${c[3]?'n':''}" data-k="${c[0]}">${esc(c[1])}${sk===c[0]?(dir<0?' ▼':' ▲'):''}</th>`).join('')+'</tr></thead><tbody>'+rs.map((r,i)=>`<tr data-i="${rows.indexOf(r)}" class="${sel&&sel(r)?'sel':''}">`+cols.map(c=>`<td class="${c[3]?'n':''}">${c[2]?c[2](r[c[0]],r):esc(r[c[0]])}</td>`).join('')+'</tr>').join('')+'</tbody>';
+    $$('th',tbl).forEach(h=>h.onclick=()=>{const k=h.dataset.k;if(sk===k)dir=-dir;else{sk=k;dir=-1}draw()});
+    if(onrow)$$('tr[data-i]',tbl).forEach(tr=>tr.onclick=()=>onrow(rows[+tr.dataset.i]))};
+  draw()}
+function md(src){ // minimal markdown: headings, tables, bullets, links, bold
+  const inl=s=>esc(s).replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/_([^_]+)_/g,'<i>$1</i>');
+  const L=src.split('\n');let out='',i=0;
+  while(i<L.length){const l=L[i];
+    if(l.startsWith('|')){const rows=[];while(i<L.length&&L[i].startsWith('|')){rows.push(L[i]);i++}const cells=r=>r.replace(/^\||\|$/g,'').split('|').map(c=>c.trim());
+      out+='<div class="tablewrap"><table><thead><tr>'+cells(rows[0]).map(c=>`<th>${inl(c)}</th>`).join('')+'</tr></thead><tbody>'+rows.slice(2).map(r=>'<tr>'+cells(r).map(c=>`<td>${inl(c)}</td>`).join('')+'</tr>').join('')+'</tbody></table></div>';continue}
+    if(l.startsWith('# ')){out+=`<h2>${inl(l.slice(2))}</h2>`}else if(l.startsWith('### ')){out+=`<h3>${inl(l.slice(4))}</h3>`}else if(l.startsWith('## ')){out+=`<h2>${inl(l.slice(3))}</h2>`}
+    else if(l.startsWith('- ')){let b='';while(i<L.length&&L[i].startsWith('- ')){b+=`<li>${inl(L[i].slice(2))}</li>`;i++}out+=`<ul class="tight">${b}</ul>`;continue}
+    else if(l.trim()){out+=`<p class="note">${inl(l)}</p>`} i++}
+  return out}
+const stat=(items)=>`<div class="stat">${items.map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')}</div>`;
+const selOpts=(arr,cur)=>arr.map(([v,l])=>`<option value="${esc(v)}"${v===cur?' selected':''}>${esc(l)}</option>`).join('');
+
+/* ---------- router ---------- */
+const VIEWS={};let current=null;
+function nav(){ $('#nav').innerHTML=TABS.map(([k,l])=>`<a href="#${k}" ${k===current?'aria-current="page"':''}>${l}</a>`).join('')}
+async function route(){const k=(location.hash||'#overview').slice(1);current=VIEWS[k]?k:'overview';nav();const m=$('#main');m.innerHTML='<p class="loading">Loading…</p>';
+  try{await VIEWS[current](m)}catch(e){m.innerHTML=`<div class="callout">Could not render this tab: ${esc(e.message)}</div>`;console.error(e)}}
+window.addEventListener('hashchange',route);
+const rerender=()=>{if(current)route()};
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>setTimeout(rerender,50));
+new MutationObserver(()=>setTimeout(rerender,50)).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+
+/* ---------- Overview ---------- */
+VIEWS.overview=async m=>{await load('tables');const T=window.TBL,C=T.coverage;
+  const cl=T.clusters,cnt={};cl.forEach(c=>{const e=EVL[(c.prize||{}).evidence]||'insufficient';cnt[e]=(cnt[e]||0)+1});
+  const sc=T.selfcheck,g=n=>sc.find(r=>r.scenario.startsWith(n)&&r.subset==='all')||{};
+  const v1=T.v1.filter(r=>r.outcome==='v1_definition'&&r.group.startsWith('Conditional'))[0],v1p=T.v1.filter(r=>r.outcome==='prize'&&r.group.startsWith('Conditional'))[0];
+  const dirs=cl.filter(c=>c.prize&&c.prize.evidence==='directional'&&c.prize.E>=3).sort((a,b)=>a.prize.q_fdr-b.prize.q_fdr);
+  const sup=T.feature_lift.filter(r=>r.population==='all'&&r.length_adjusted&&r.evidence==='supported'&&CHAR.includes(r.group)).sort((a,b)=>b.SIR-a.SIR);
+  const auc=Object.fromEntries(T.auc.map(r=>[r.feature_set,r]));
+  m.innerHTML=`<div class="row"><div class="col" style="flex:2 1 560px">
+   <h2>What this is</h2><p class="note">An auditable dataset of ${C.n_projects_listed.toLocaleString()} projects from ${C.n_events} Devpost hackathons (${C.group_counts.finance} finance, ${C.group_counts.agent} agent-focused), with statistics that compare each project only with others from the same event.
+   Results are associations in submitted work, not causes of winning, and not market demand. Every tab says how many events and winners a number rests on.</p>
+   ${stat([[C.n_projects_listed.toLocaleString(),'projects listed'],[C.n_projects_with_detail.toLocaleString(),'with full text'],[C.outcome_status_counts.results_marked,'events with marked results'],[(C.projects_by_outcome.winner_named+C.projects_by_outcome.winner_placement).toLocaleString(),'prize-winning projects'],[C.projects_by_outcome.unknown.toLocaleString(),'projects with unknown outcome']])}
+   <h2>What the data supports</h2><ul class="tight">
+    <li><b>Most problem areas win at about the event rate.</b> Of ${cl.length} clusters, ${cnt.supported||0} are labelled supported, ${cnt.directional||0} directional, ${cnt.uncertain||0} uncertain and ${cnt.insufficient||0} too small to test (fewer than 3 expected winners). See <a href="#clusters">Clusters</a>.</li>
+    <li><b>v1's headline cluster does not survive.</b> "Conditional payments &amp; bookkeeping" had ${v1?v1.n_rows:'?'} judged projects and ${v1?v1.O:'?'} wins under v1's definition (expected ${v1?f(v1.E):'?'}); with credit-only awards removed it has ${v1p?v1p.O:'?'} win. That is too little to say anything. See <a href="#audit">Audit &amp; limits</a>.</li>
+    <li><b>Where a signal exists.</b> ${dirs.length?'Directional clusters: '+dirs.map(c=>`${esc(c.id)} ${esc(c.name)} (lift ${f(c.prize.SIR)}, ${f(c.prize.ci_lo)}–${f(c.prize.ci_hi)}, q ${f(c.prize.q_fdr,2)})`).join('; ')+'. None has q below 0.10 because 54 clusters were tested.':'No cluster has a directional signal.'}</li>
+    <li><b>What distinguishes winners within the same event.</b> After adjusting for page length, traits labelled supported: ${sup.length?sup.map(r=>`${esc(FNAME[r.group]||r.group)} (lift ${f(r.SIR)}, ${f(r.ci_lo)}–${f(r.ci_hi)})`).join('; '):'none'}. Memory, agent-implementation, multimodal, technology tags and "real API" use are all within noise of 1 once length is controlled. Description length itself predicts winners in held-out events far better than any technology or problem feature set (below).</li>
+    <li><b>Page length is a confounder.</b> Winners write longer pages (about 0.3 SD within event) and keyword tags fire more often in longer text. A random keyword whose hit rate grows with length is called "supported" ${f(g('fulltext_unadjusted, LENGTH').pct_supported,0)}% of the time without adjustment and ${f(g('fulltext_len_adjusted, LENGTH').pct_supported,0)}% with it. All full-text results here are length-adjusted; unadjusted values are shown beside them.</li>
+    <li><b>Technology alone barely predicts winning.</b> Held-out-event AUC: technology ${f((auc.technology||{}).auc_weighted,2)}, problem space and specificity ${f((auc['problem_space+specificity']||{}).auc_weighted,2)}, description length alone ${f((auc.description_length_only||{}).auc_weighted,2)}, all three families ${f((auc.all_three||{}).auc_weighted,2)} (0.5 is chance).</li>
+   </ul>
+   <h2>How to read the labels</h2>
+   <p class="note"><span class="tag supported">supported</span> exact and bootstrap intervals exclude 1, q&lt;0.10, leave-one-event-out stays on one side of 1, no event supplies 60% or more of the winners. <span class="tag directional">directional</span> one interval excludes 1 and leave-one-out is stable; about ${f(g('complete_listing').pct_directional,0)}% of random clusters get this label by chance. <span class="tag fragile">fragile</span> flips when one event is removed. <span class="tag">uncertain</span> intervals include 1. <span class="tag insufficient">E&lt;3</span> fewer than three expected winners, no inference attempted.</p>
+   </div>
+   <div class="col panel" style="flex:1 1 300px"><h3 style="margin-top:0">Where to look</h3><ul class="tight">
+    <li><a href="#map">Project map</a>: every project in embedding space; colour by outcome, group, approach, cluster or event; click for the Devpost page.</li>
+    <li><a href="#clusters">Clusters</a>: size against event-adjusted lift, with intervals and sample sizes.</li>
+    <li><a href="#features">Winner vs non-winner</a>: same-event, same-category comparisons.</li>
+    <li><a href="#combos">Combinations</a>: six pre-registered hypotheses and the full exploratory grid.</li>
+    <li><a href="#events">Events</a>: size, awards, criteria, and which events drive which results.</li>
+    <li><a href="#opps">Opportunities</a>: market evidence, hackathon crowding, feasibility and fit kept as separate axes.</li>
+    <li><a href="#analyzer">Event analyzer</a>: output for the Dec 5 2026 Manhattan event.</li>
+    <li><a href="#audit">Audit &amp; limits</a>: coverage, validation of the text proxies, null calibration, v1 replication.</li></ul></div></div>`};
+
+/* ---------- Project map ---------- */
+const MAP={mode:'outcome',target:'',judgedOnly:false,q:'',sel:null};
+VIEWS.map=async m=>{await Promise.all([load('umap'),load('tables')]);const U=window.UMAP,n=U.x.length;
+  const OUT=['Unknown outcome (event did not mark winners)','No prize (or credits only)','Named / sponsor prize','Placement (1st-3rd, grand prize)'];
+  const targets={tech:U.tech_names.map((t,i)=>[i,t.replace(/_/g,' ')]),cluster:U.cl_ids.map((c,i)=>[i,c+' '+U.cl_names[i]]),event:U.ev_ids.map((e,i)=>[i,U.ev_titles[i].slice(0,60)]).sort((a,b)=>a[1].localeCompare(b[1]))};
+  m.innerHTML=`<div class="row"><div class="col" style="flex:3 1 640px"><div class="controls">
+   <label>Colour by<select id="mode">${selOpts([['outcome','Outcome'],['group','Population (finance / agent)'],['tech','Technical approach (highlight one)'],['cluster','Cluster (highlight one)'],['event','Event (highlight one)']],MAP.mode)}</select></label>
+   <label id="tl" ${['tech','cluster','event'].includes(MAP.mode)?'':'hidden'}>Highlight<select id="target"></select></label>
+   <label>Find title<input type="search" id="q" value="${esc(MAP.q)}" placeholder="e.g. escrow"></label>
+   <label style="flex-direction:row;align-items:center;gap:6px"><input type="checkbox" id="judged" ${MAP.judgedOnly?'checked':''}>judged events only</label></div>
+   <div class="legend" id="lg"></div><div id="plot" class="plot" style="height:620px"></div>
+   <p class="note">Positions come from a 2-D UMAP of title + tagline embeddings (same information for every project). Distances are approximate; clusters are k-means groups in the original 384-d space. ${n.toLocaleString()} projects. Click a point.</p></div>
+   <div class="col drawer panel" style="flex:1 1 320px" id="drawer"><p class="note">Select a project to see its award strings, cluster, event and, where full text was collected, its description and feature flags.</p></div></div>`;
+  const sel=$('#target');const fill=()=>{if(targets[MAP.mode]){sel.innerHTML=selOpts(targets[MAP.mode].map(([i,l])=>[String(i),l]),String(MAP.target))}};
+  if(!MAP.target)MAP.target=targets.tech[0][0];fill();
+  const col=th();const colors=[col.grey2,col.grey,col.acc,col.s2];
+  function draw(){
+    const q=MAP.q.trim().toLowerCase();const idx=[];for(let i=0;i<n;i++){if(MAP.judgedOnly&&U.o[i]<0)continue;idx.push(i)}
+    const traces=[];const mk=(name,ii,color,size,op)=>{if(!ii.length)return;traces.push({type:'scattergl',mode:'markers',name,x:ii.map(i=>U.x[i]),y:ii.map(i=>U.y[i]),text:ii.map(i=>U.t[i]),customdata:ii,hovertemplate:'%{text}<extra>'+esc(name)+'</extra>',marker:{color,size,opacity:op}})};
+    let lg=[];
+    if(MAP.mode==='outcome'){const g=[[],[],[],[]];idx.forEach(i=>{const o=U.o[i];g[o<=-1?0:o<=1?1:o===2?2:3].push(i)});[0,1,2,3].forEach(k=>{mk(OUT[k],g[k],colors[k],k>=2?6:3,k>=2?0.95:k===0?0.35:0.45);lg.push([colors[k],OUT[k]+' ('+g[k].length.toLocaleString()+')'])})}
+    else if(MAP.mode==='group'){const a=idx.filter(i=>!U.g[i]),b=idx.filter(i=>U.g[i]);mk('Finance events',a,col.acc,3.5,.6);mk('Agent events',b,col.s2,3.5,.5);lg=[[col.acc,'Finance events ('+a.length.toLocaleString()+')'],[col.s2,'Agent events ('+b.length.toLocaleString()+')']]}
+    else{const t=+MAP.target;const hit=i=>MAP.mode==='tech'?((U.tech[i]>>t)&1):MAP.mode==='cluster'?U.c[i]===t:U.e[i]===t;const a=idx.filter(i=>!hit(i)),b=idx.filter(i=>hit(i));
+      mk('Other projects',a,col.grey2,3,.4);mk('Highlighted',b,col.acc,5,.9);lg=[[col.grey2,'Other ('+a.length.toLocaleString()+')'],[col.acc,'Highlighted ('+b.length.toLocaleString()+')']]}
+    if(q){const hit=idx.filter(i=>U.t[i].toLowerCase().includes(q));mk('Title match',hit,col.s2,9,1);lg.push([col.s2,'Title match ('+hit.length+')'])}
+    $('#lg').innerHTML=lg.map(([c,l])=>`<span><i style="background:${c}"></i>${esc(l)}</span>`).join('');
+    Plotly.react('plot',traces,lay({showlegend:false,margin:{l:10,r:10,t:10,b:10},xaxis:{visible:false},yaxis:{visible:false,scaleanchor:'x'},hovermode:'closest',dragmode:'pan'}),Object.assign({scrollZoom:true},PC));
+    $('#plot').on('plotly_click',d=>{const p=d.points[0];show(Array.isArray(p.customdata)?p.customdata[0]:p.customdata)})}
+  function show(i){MAP.sel=i;const D=window.DET&&window.DET.rows[U.p[i]];const oc=U.o[i];
+    const run=async()=>{if(U.p[i]&&!window.DET){await load('detail')}const D=U.p[i]&&window.DET?window.DET.rows[U.p[i]]:null;const FL=window.DET?window.DET.flags:[];
+      $('#drawer').innerHTML=`<h2>${esc(U.t[i])}</h2><p>${link(dv(U.u[i]),'Open on Devpost ↗')}</p><dl class="kv"><dt>Event</dt><dd>${esc(U.ev_titles[U.e[i]])}</dd><dt>Cluster</dt><dd>${esc(U.cl_ids[U.c[i]])} ${esc(U.cl_names[U.c[i]])}</dd><dt>Population</dt><dd>${U.g[i]?'agent events':'finance events'}</dd>
+      <dt>Outcome</dt><dd>${esc(oc<0?'unknown (event has no marked winners)':['no prize','credits / minor badge','named or sponsor prize','placement'][oc])}</dd>${D?`<dt>Award strings</dt><dd>${esc((D.aw||[]).join('; ')||'none')}</dd><dt>Tagline</dt><dd>${esc(D.tg)}</dd><dt>Built with</dt><dd>${esc((D.bw||[]).join(', '))}</dd><dt>Words / team</dt><dd>${D.n??'–'} words, team of ${D.ts??'?'}</dd><dt>Sampling prob.</dt><dd>${D.sp==null?'1 (winner or fully collected)':f(D.sp,3)}</dd>
+      <dt>Proxy flags</dt><dd>${FL.map((k,j)=>D.f[j]==='1'?`<span class="tag">${esc(k)}</span>`:'').join(' ')||'none set'}</dd><dt>Description (first 420 chars)</dt><dd>${esc(D.d)}…</dd>`:'<dt>Full text</dt><dd>not collected for this project (non-winner outside the sample, or event without detail pages)</dd>'}</dl>`};run()}
+  $('#mode').onchange=e=>{MAP.mode=e.target.value;$('#tl').hidden=!targets[MAP.mode];if(targets[MAP.mode]){MAP.target=targets[MAP.mode][0][0];fill()}draw()};
+  $('#target').onchange=e=>{MAP.target=e.target.value;draw()};$('#judged').onchange=e=>{MAP.judgedOnly=e.target.checked;draw()};$('#q').oninput=e=>{MAP.q=e.target.value;draw()};
+  draw();if(MAP.sel!=null)show(MAP.sel)};
+
+/* ---------- Clusters ---------- */
+const CL={outcome:'prize',pop:'all',ci:'exact',sel:null,hide:true};
+VIEWS.clusters=async m=>{await load('tables');const T=window.TBL;
+  m.innerHTML=`<div class="row"><div class="col" style="flex:3 1 640px"><h2>Cluster size against event-adjusted lift</h2>
+  <p class="note">Each point is a k-means cluster of title+tagline embeddings, fitted separately inside the finance and agent populations. Lift is observed ÷ expected winners, expected from each project's own event rate; 1.0 is chance. Vertical bars are 95% intervals. Marker size grows with expected winners (E), the quantity that sets how much a cluster can tell us.</p>
+  <div class="controls"><label>Outcome<select id="o">${selOpts([['prize','Any prize (named, sponsor or placement)'],['overall','Overall placement only'],['any_badge','Any badge incl. credits (v1 style)']],CL.outcome)}</select></label>
+  <label>Population<select id="p">${selOpts([['all','Both'],['finance','Finance events'],['agent','Agent events']],CL.pop)}</select></label>
+  <label>Interval<select id="ci">${selOpts([['exact','Exact Poisson'],['boot','Event bootstrap']],CL.ci)}</select></label>
+  <label style="flex-direction:row;align-items:center;gap:6px"><input type="checkbox" id="hide" ${CL.hide?'checked':''}>hide clusters with E&lt;3</label></div>
+  <div class="legend"><span><i style="background:var(--accent)"></i>supported</span><span><i style="background:var(--s2)"></i>directional or fragile</span><span><i style="background:var(--grey)"></i>uncertain</span><span><i style="background:transparent;border:1px solid var(--grey)"></i>E&lt;3 (no inference)</span></div>
+  <div id="plot" class="plot" style="height:480px"></div></div>
+  <div class="col drawer panel" id="drawer" style="flex:1 1 330px"></div></div><h3>All clusters</h3><div class="tablewrap panel"><table id="tbl"></table></div>`;
+  const rows=()=>T.clusters.filter(c=>(CL.pop==='all'||c.group===CL.pop)).map(c=>({c,r:c[CL.outcome]})).filter(x=>x.r&&x.r.E!=null);
+  function draw(){const t=th();let R=rows();if(CL.hide)R=R.filter(x=>x.r.E>=3);
+    const colr=e=>e==='supported'?t.acc:(e==='directional'||e.startsWith('fragile'))?t.s2:t.grey;
+    const lo=x=>CL.ci==='exact'?x.r.ci_lo:x.r.boot_lo,hi=x=>CL.ci==='exact'?x.r.ci_hi:x.r.boot_hi;
+    const tr={type:'scatter',mode:'markers',x:R.map(x=>x.c.n),y:R.map(x=>x.r.SIR),text:R.map(x=>x.c.id+' '+x.c.name),customdata:R.map(x=>x.c.id),
+      error_y:{type:'data',symmetric:false,array:R.map(x=>Math.min((hi(x)??x.r.SIR)-x.r.SIR,6)),arrayminus:R.map(x=>x.r.SIR-(lo(x)??x.r.SIR)),color:t.grey,thickness:1,width:2},
+      marker:{size:R.map(x=>Math.max(7,Math.min(26,5+3*Math.sqrt(x.r.E)))),color:R.map(x=>x.r.E<3?'rgba(0,0,0,0)':colr(x.r.evidence)),line:{color:R.map(x=>x.r.E<3?t.grey:colr(x.r.evidence)),width:1.5}},
+      hovertemplate:'%{text}<br>n=%{x} projects<br>lift %{y:.2f}<extra></extra>'};
+    Plotly.react('plot',[tr],lay({xaxis:{title:'projects in cluster (log scale)',type:'log',tickvals:[30,100,300,1000],ticktext:['30','100','300','1,000']},yaxis:{title:'lift (observed ÷ expected winners)',range:[0,Math.max(3,...R.map(x=>Math.min(hi(x)??0,4)))+.2]},showlegend:false,
+      shapes:[{type:'line',xref:'paper',x0:0,x1:1,y0:1,y1:1,line:{color:t.muted,dash:'dot',width:1}}]}),PC);
+    $('#plot').on('plotly_click',d=>{CL.sel=d.points[0].customdata;detail()});
+    sortable($('#tbl'),R.map(x=>({id:x.c.id,name:x.c.name,group:x.c.group,n:x.c.n,ev:x.c.n_events,O:x.r.O,E:x.r.E,SIR:x.r.SIR,lo:lo(x),hi:hi(x),q:x.r.q_fdr,loeo:(x.r.loeo_min!=null?f(x.r.loeo_min)+'–'+f(x.r.loeo_max):'–'),top:x.r.top_event_share_of_O,evidence:x.r.evidence})),
+      [['id','ID'],['name','Cluster'],['group','Pop.'],['n','Projects',null,1],['ev','Events',null,1],['O','Prize wins',v=>f(v,0),1],['E','Expected',v=>f(v,1),1],['SIR','Lift',v=>f(v),1],['lo','CI lo',v=>f(v),1],['hi','CI hi',v=>f(v),1],['q','q (FDR)',v=>f(v,3),1],['loeo','Leave-1-event-out',null,1],['top','Top event share of wins',v=>pct(v,0),1],['evidence','Evidence',v=>evTag(v)]],r=>{CL.sel=r.id;detail()},r=>r.id===CL.sel)}
+  function detail(){const c=T.clusters.find(x=>x.id===CL.sel);const d=$('#drawer');if(!c){d.innerHTML='<p class="note">Click a cluster for its leave-one-event-out range, event concentration, trend, outcome sensitivity and example projects.</p>';return}
+    const o=k=>c[k]?`<tr><td>${{prize:'Any prize',overall:'Overall placement',any_badge:'Any badge'}[k]}</td><td class="n">${f(c[k].O,0)} / ${f(c[k].E,1)}</td><td class="n">${f(c[k].SIR)} (${f(c[k].ci_lo)}–${f(c[k].ci_hi)})</td><td>${evTag(c[k].evidence)}</td></tr>`:'';const p=c.prize||{};
+    d.innerHTML=`<h2>${esc(c.id)} ${esc(c.name)}</h2><p class="note">${esc(c.group)} events · ${c.n.toLocaleString()} projects across ${c.n_events} events · terms: ${esc(c.terms.slice(0,6).join(', '))}</p>
+     <div class="tablewrap"><table><thead><tr><th>Outcome</th><th class="n">O / E</th><th class="n">Lift (95% CI)</th><th>Label</th></tr></thead><tbody>${o('prize')}${o('overall')}${o('any_badge')}</tbody></table></div>
+     <dl class="kv"><dt>Leave-one-event-out</dt><dd>${f(p.loeo_min)}–${f(p.loeo_max)}${p.loeo_worst_event?' (most influential: '+esc(p.loeo_worst_event)+')':''}</dd><dt>Largest event's share of wins</dt><dd>${pct(p.top_event_share_of_O,0)}</dd><dt>Event bootstrap CI</dt><dd>${f(p.boot_lo)}–${f(p.boot_hi)}</dd><dt>Random-effects RR across events</dt><dd>${f(p.meta_rr)} (${f(p.meta_lo)}–${f(p.meta_hi)}), I² ${pct(p.I2,0)}, ${pct(p.frac_events_pos,0)} of events positive</dd><dt>Shrunken lift</dt><dd>${f(p.SIR_shrunk)}</dd><dt>Biggest event by projects</dt><dd>${esc(c.top_event)} (${pct(c.top_event_share,0)})</dd>
+     <dt>Share of its population</dt><dd>${c.trend?pct(c.trend.share_2025)+' (2025, n='+c.trend.n_2025+') → '+pct(c.trend.share_2026)+' (2026, n='+c.trend.n_2026+')':'–'}</dd></dl>
+     <h3>Closest-to-centre projects</h3><ul class="tight">${c.exemplars.map(e=>`<li>${link(e.url,e.title)}</li>`).join('')}</ul>`}
+  $('#o').onchange=e=>{CL.outcome=e.target.value;draw()};$('#p').onchange=e=>{CL.pop=e.target.value;draw()};$('#ci').onchange=e=>{CL.ci=e.target.value;draw()};$('#hide').onchange=e=>{CL.hide=e.target.checked;draw()};
+  draw();detail()};
+
+/* ---------- Winner vs non-winner ---------- */
+const FT={pop:'all',fam:'char'};
+const CHAR=['scope_narrow','scope_broad','specific_problem','generic_problem','has_persona','agentic_impl','agentic_tagline','agent_washing','persistent_memory','human_in_loop','real_api','uses_sponsor_tech','multimodal','has_numeric_claims','has_video','has_repo','has_live_demo','user_facing_ui','hi_n_built_with','hi_n_tech_tags','hi_tech_rarity','hi_n_ext_apis','hi_n_images','hi_desc_words','hi_n_numeric_claims','hi_n_sponsor_hits','hi_team_size'];
+const FNAME={scope_narrow:'narrow workflow (strict rule)',scope_broad:'broad platform wording',specific_problem:'jargon-dense specific problem (strict rule)',generic_problem:'generic problem wording',has_persona:'names a persona',agentic_impl:'agent implementation evidence',agentic_tagline:'"agent" in tagline',agent_washing:'agent in tagline, no implementation evidence',persistent_memory:'memory / learning',human_in_loop:'human-in-the-loop (proxy unreliable)',real_api:'uses external APIs',uses_sponsor_tech:'uses sponsor technology',multimodal:'multimodal',has_numeric_claims:'numeric result claims',has_video:'demo video',has_repo:'repository link',has_live_demo:'live demo link',user_facing_ui:'user-facing UI',hi_n_built_with:'many built-with tags (top quartile)',hi_n_tech_tags:'many technical approaches (top quartile)',hi_tech_rarity:'rare technology mix (top quartile)',hi_n_ext_apis:'many external APIs (top quartile)',hi_n_images:'many images (top quartile)',hi_desc_words:'long description (top quartile)',hi_n_numeric_claims:'many numeric claims (top quartile)',hi_n_sponsor_hits:'many sponsor-technology mentions (top quartile)',hi_team_size:'larger team (top quartile)'};
+VIEWS.features=async m=>{await load('tables');const T=window.TBL;
+  m.innerHTML=`<h2>Winners vs non-winners inside the same event</h2><p class="note">Left: event-adjusted lift of projects having each trait (prize outcome), with and without adjustment for description length. Right: odds ratios from logistic regressions with an event fixed effect, then adding length, then adding problem cluster. Traits are rule-based proxies read from text; the Audit tab shows how well each one matches a hand-labelled sample.</p>
+  <div class="callout">Reading guide: if an interval is wide or the adjusted and unadjusted points disagree, the trait is mostly a marker of longer or more polished pages. Nothing here shows that a trait causes winning. The outcome includes sponsor prizes, which usually require using that sponsor's technology, so sponsor-technology traits are partly built into the outcome. Odds ratios exceed lifts when a trait is common (most projects mention sponsor technology). Likes follow results rather than predict them and are not shown.</div>
+  <div class="controls"><label>Population<select id="p">${selOpts([['all','Both'],['finance','Finance events'],['agent','Agent events']],FT.pop)}</select></label>
+  <label>Trait family<select id="fam">${selOpts([['char','Characteristics (codebook)'],['tech','Technical approach tags'],['dom','Problem-domain tags']],FT.fam)}</select></label></div>
+  <div class="row"><div class="col" style="flex:1 1 520px"><h3>Event-adjusted lift</h3><div id="p1" class="plot"></div></div><div class="col" style="flex:1 1 520px"><h3>Odds ratio, same event (characteristics)</h3><div id="p2" class="plot"></div></div></div>
+  <div class="row"><div class="col"><h3>Technology or problem? Predicting winners in a held-out event</h3><div id="p3" class="plot" style="min-height:260px"></div><p class="note">Logistic models are trained on all other events and scored on each held-out event; AUC is averaged over events weighted by winner count. 0.5 is chance. Intervals bootstrap events.</p></div>
+   <div class="col"><h3>Judging-criteria emphasis (exploratory)</h3><div class="tablewrap"><table id="mr"></table></div><p class="note">Slope of per-event log risk ratio on the share of published criteria weight in each dimension. Only events that publish criteria enter; most do not publish weights.</p></div></div>`;
+  function draw(){const t=th();const famOk=f=>FT.fam==='char'?CHAR.includes(f):FT.fam==='tech'?f.startsWith('tech_')&&!['tech_rarity','tech_n_rare'].includes(f):f.startsWith('dom_');
+    const A=T.feature_lift.filter(r=>r.population===FT.pop&&famOk(r.group)&&r.E>=3&&r.SIR!=null);const names=[...new Set(A.map(r=>r.group))];
+    const adj=Object.fromEntries(A.filter(r=>r.length_adjusted).map(r=>[r.group,r])),un=Object.fromEntries(A.filter(r=>!r.length_adjusted).map(r=>[r.group,r]));
+    const order=names.filter(n=>adj[n]).sort((a,b)=>adj[a].SIR-adj[b].SIR);const lab=n=>(FNAME[n]||n.replace(/^(tech_|dom_)/,'').replace(/_/g,' '));
+    const tr=(d,name,color,off,sym)=>({type:'scatter',mode:'markers',name,y:order.map(lab),x:order.map(n=>d[n]?d[n].SIR:null),error_x:{type:'data',symmetric:false,array:order.map(n=>d[n]?Math.min(d[n].ci_hi-d[n].SIR,5):0),arrayminus:order.map(n=>d[n]?d[n].SIR-d[n].ci_lo:0),color,thickness:1.2,width:0},marker:{color,size:7,symbol:sym},
+      customdata:order.map(n=>d[n]?[d[n].O,d[n].E,d[n].evidence,d[n].n_events_universe]:null),hovertemplate:'%{y}<br>lift %{x:.2f}<br>O=%{customdata[0]:.0f}, E=%{customdata[1]:.1f}<br>%{customdata[2]}<extra>'+name+'</extra>'});
+    Plotly.react('p1',[tr(un,'unadjusted',t.s2,0,'diamond-open'),tr(adj,'length-adjusted',t.acc,0,'circle')],lay({height:Math.max(380,order.length*22+110),margin:{l:230,r:16,t:10,b:60},xaxis:{title:'lift (1 = event base rate)',type:'log',range:[Math.log10(.3),Math.log10(4)],tickvals:[.3,.5,1,2,4]},yaxis:{automargin:true},shapes:[{type:'line',yref:'paper',x0:1,x1:1,y0:0,y1:1,line:{color:t.muted,dash:'dot',width:1}}]}),PC);
+    const X=T.assoc.filter(r=>r.population===FT.pop&&CHAR.includes(r.term)&&r.OR>0&&isFinite(r.OR)&&r.lo!=null&&r.hi!=null&&r.hi<50);const terms=[...new Set(X.map(r=>r.term))];
+    const by=mod=>Object.fromEntries(X.filter(r=>r.model===mod).map(r=>[r.term,r]));const M={event_FE:by('event_FE'),len:by('event_FE+length'),cat:by('event_FE+category_FE+length')};
+    const ord2=terms.filter(n=>M.len[n]).sort((a,b)=>M.len[a].OR-M.len[b].OR);
+    const t2=(d,name,color,sym)=>({type:'scatter',mode:'markers',name,y:ord2.map(lab),x:ord2.map(n=>d[n]?d[n].OR:null),error_x:{type:'data',symmetric:false,array:ord2.map(n=>d[n]?d[n].hi-d[n].OR:0),arrayminus:ord2.map(n=>d[n]?d[n].OR-d[n].lo:0),color,thickness:1.2,width:0},marker:{color,size:7,symbol:sym},customdata:ord2.map(n=>d[n]?[d[n].p,d[n].q_fdr,d[n].n_winners,d[n].n_events]:null),hovertemplate:'%{y}<br>OR %{x:.2f}<br>p=%{customdata[0]:.3f}, q=%{customdata[1]:.3f}<br>%{customdata[2]:.0f} winners, %{customdata[3]} events<extra>'+name+'</extra>'});
+    Plotly.react('p2',[t2(M.event_FE,'event only',t.s2,'diamond-open'),t2(M.len,'+ length',t.acc,'circle'),t2(M.cat,'+ length + problem cluster',t.grey,'square')],lay({height:Math.max(380,ord2.length*26+110),margin:{l:230,r:16,t:10,b:60},xaxis:{title:'odds ratio of winning (1 = no association)',type:'log',range:[Math.log10(.3),Math.log10(5)],tickvals:[.3,.5,1,2,4]},yaxis:{automargin:true},shapes:[{type:'line',yref:'paper',x0:1,x1:1,y0:0,y1:1,line:{color:t.muted,dash:'dot',width:1}}]}),PC);
+    const AU=T.auc;Plotly.react('p3',[{type:'bar',orientation:'h',y:AU.map(r=>r.feature_set.replace(/_/g,' ')),x:AU.map(r=>r.auc_weighted),error_x:{type:'data',symmetric:false,array:AU.map(r=>r.hi-r.auc_weighted),arrayminus:AU.map(r=>r.auc_weighted-r.lo),color:t.muted,thickness:1.2},marker:{color:t.acc},hovertemplate:'%{y}<br>AUC %{x:.3f}<extra></extra>',customdata:AU.map(r=>r.n_features)}],lay({height:280,margin:{l:190,r:16,t:10,b:44},xaxis:{title:'held-out-event AUC',range:[.45,.65]},yaxis:{autorange:'reversed',automargin:true},shapes:[{type:'line',yref:'paper',x0:.5,x1:.5,y0:0,y1:1,line:{color:t.muted,dash:'dot',width:1}}]}),PC);
+    sortable($('#mr'),T.metareg.filter(r=>r.p<0.2).map(r=>Object.assign({},r,{feature:lab(r.feature)})).sort((a,b)=>a.p-b.p).slice(0,12),[['feature','Trait'],['moderator','Criterion share'],['coef','Slope',v=>f(v),1],['se','SE',v=>f(v),1],['p','p',v=>f(v,3),1],['k_events','Events',null,1]])}
+  $('#p').onchange=e=>{FT.pop=e.target.value;draw()};$('#fam').onchange=e=>{FT.fam=e.target.value;draw()};draw()};
+
+/* ---------- Combinations ---------- */
+const CB={pop:'all',la:'true',metric:'sir',sel:null};
+VIEWS.combos=async m=>{await load('tables');const T=window.TBL;
+  m.innerHTML=`<h2>Combinations of problem and approach</h2><p class="note">Six hypotheses were written down before any result was seen (confirmatory). The grid below tests every problem-domain × approach pair with at least 20 projects (exploratory); with hundreds of cells, a few look interesting by chance, so read the label and the q-value, not the colour.</p>
+  <div class="controls"><label>Population<select id="p">${selOpts([['all','Both'],['finance','Finance events'],['agent','Agent events']],CB.pop)}</select></label><label>Page-length control<select id="la">${selOpts([['true','Adjusted (event × length strata)'],['false','Not adjusted']],CB.la)}</select></label></div>
+  <h3>Pre-specified hypotheses</h3><div class="tablewrap panel"><table id="pre"></table></div><p class="note">"Both" row = projects with both traits. Interaction OR asks whether the pair wins more or less than the two traits combined predict (event fixed effects, length-controlled when adjusted). Below 1 means the combination is not additive-plus; E&lt;3 rows carry no inference.</p>
+  <h3>Exploratory grid</h3><div class="controls"><label>Colour shows<select id="met">${selOpts([['sir','Lift (observed ÷ expected winners)'],['cooc','Crowding: co-occurrence ratio'],['n','Projects in cell']],CB.metric)}</select></label></div>
+  <div class="row"><div class="col" style="flex:3 1 640px"><div id="hm" class="plot" style="height:640px"></div></div><div class="col panel drawer" id="drawer" style="flex:1 1 300px"><p class="note">Click a cell. Cells with fewer than 3 expected winners are blank.</p></div></div>`;
+  const key=r=>r.dom+'|'+r.appr;
+  function draw(){const la=CB.la==='true';const P=T.combos_pre.filter(r=>r.population===CB.pop&&r.length_adjusted===la&&r.part==='A&B');
+    sortable($('#pre'),P.map(r=>({n:r.name,rows:r.n_rows,O:r.O,E:r.E,SIR:r.SIR,lo:r.ci_lo,hi:r.ci_hi,loeo:r.loeo_min!=null?f(r.loeo_min)+'–'+f(r.loeo_max):'–',ior:r.interaction_OR,ip:r.interaction_p,ev:r.evidence})),[['n','Hypothesis'],['rows','Both traits',null,1],['O','Wins',v=>f(v,0),1],['E','Expected',v=>f(v,1),1],['SIR','Lift',v=>f(v),1],['lo','CI lo',v=>f(v),1],['hi','CI hi',v=>f(v),1],['loeo','Leave-1-event-out',null,1],['ior','Interaction OR',v=>f(v),1],['ip','p',v=>f(v,2),1],['ev','Evidence',v=>evTag(v)]]);
+    const G=T.combos_grid.filter(r=>r.population===CB.pop&&r.length_adjusted===la);const doms=[...new Set(G.map(r=>r.dom))].sort(),apps=[...new Set(G.map(r=>r.appr))].sort();const idx=Object.fromEntries(G.map(r=>[key(r),r]));
+    const t=th();const nm=s=>s.replace(/^(dom_|tech_)/,'').replace(/_/g,' ');
+    const z=doms.map(d=>apps.map(a=>{const r=idx[d+'|'+a];if(!r)return null;return CB.metric==='sir'?Math.log2(Math.max(r.SIR||.25,.25)):CB.metric==='cooc'?Math.log2(Math.max(r.cooccur_ratio||.25,.25)):Math.log10(r.n_rows)}));
+    const txt=doms.map(d=>apps.map(a=>{const r=idx[d+'|'+a];return r?`${nm(d)} × ${nm(a)}<br>lift ${f(r.SIR)} (${f(r.ci_lo)}–${f(r.ci_hi)}), O=${f(r.O,0)}, E=${f(r.E,1)}<br>${r.n_rows} projects · crowding ${f(r.cooccur_ratio)}<br>${r.evidence}, q=${f(r.q_fdr,3)}`:''}));
+    const div=[[0,t.s2],[.5,t.grey2],[1,t.acc]],seq=[[0,t.grey2],[1,t.acc]];
+    Plotly.react('hm',[{type:'heatmap',x:apps.map(nm),y:doms.map(nm),z,text:txt,hoverinfo:'text',colorscale:CB.metric==='n'||CB.metric==='cooc'?seq:div,zmid:CB.metric==='sir'?0:undefined,zmin:CB.metric==='sir'?-2:undefined,zmax:CB.metric==='sir'?2:undefined,xgap:1,ygap:1,
+      colorbar:{title:CB.metric==='sir'?'log2 lift':CB.metric==='cooc'?'log2 crowding':'log10 projects',len:.5}}],lay({margin:{l:150,r:10,t:10,b:150},xaxis:{tickangle:-45,automargin:true},yaxis:{automargin:true,autorange:'reversed'}}),PC);
+    $('#hm').on('plotly_click',d=>{const p=d.points[0];const r=G.find(x=>nm(x.dom)===p.y&&nm(x.appr)===p.x);if(!r)return;$('#drawer').innerHTML=`<h2>${esc(nm(r.dom))} × ${esc(nm(r.appr))}</h2><p>${evTag(r.evidence)}</p><dl class="kv"><dt>Lift</dt><dd>${f(r.SIR)} (exact ${f(r.ci_lo)}–${f(r.ci_hi)}; bootstrap ${f(r.boot_lo)}–${f(r.boot_hi)})</dd><dt>Wins / expected</dt><dd>${f(r.O,0)} / ${f(r.E,1)}</dd><dt>Projects (rows)</dt><dd>${r.n_rows}</dd><dt>q (FDR within family)</dt><dd>${f(r.q_fdr,3)}</dd><dt>Events positive</dt><dd>${pct(r.frac_events_pos,0)}</dd><dt>Top event's share of wins</dt><dd>${pct(r.top_event_share_of_O,0)}</dd><dt>Share of corpus</dt><dd>${pct(r.corpus_share,2)} (problem ${pct(r.share_A,1)}, approach ${pct(r.share_B,1)})</dd><dt>Crowding ratio</dt><dd>${f(r.cooccur_ratio)} (below 1 = rarer than independence predicts)</dd></dl>`})}
+  $('#p').onchange=e=>{CB.pop=e.target.value;draw()};$('#la').onchange=e=>{CB.la=e.target.value;draw()};$('#met').onchange=e=>{CB.metric=e.target.value;draw()};draw()};
+
+/* ---------- Events ---------- */
+const EV={sel:null,feat:'specific_problem'};
+VIEWS.events=async m=>{await load('tables');const T=window.TBL;const E=T.events;
+  m.innerHTML=`<h2>Events</h2><p class="note">Event size, prize structure and published criteria set how much each result can mean. Events without marked winners appear in crowding counts but never as losers.</p>
+  <div class="row"><div class="col" style="flex:3 1 560px"><div id="p1" class="plot" style="height:420px"></div><div class="legend"><span><i style="background:var(--accent)"></i>finance events</span><span><i style="background:var(--s2)"></i>agent events</span><span><i style="background:transparent;border:1px solid var(--grey)"></i>no marked winners (outcome unknown)</span></div></div><div class="col panel drawer" id="drawer" style="flex:1 1 320px"></div></div>
+  <h3>Event × trait: log odds ratio of winning within the event</h3><div class="controls"><label>Minimum winners with full text<select id="mn">${selOpts([['3','3'],['5','5'],['8','8']],'3')}</select></label></div><div id="hm" class="plot" style="height:560px"></div><p class="note">Each cell compares prize winners with the (re-weighted) sampled non-winners of one event. Cells with few winners are noisy and are hidden below the chosen minimum. Not length-adjusted: this is a descriptive view of how consistent a trait is from event to event.</p>
+  <h3>All events</h3><div class="tablewrap panel"><table id="tbl"></table></div>`;
+  const rate=e=>e.n_prize_winners>0?e.n_prize_winners/e.n_listed:null;
+  function draw(){const t=th();const R=E.filter(e=>e.n_listed>0);const mk=(arr,name,color,hollow)=>({type:'scatter',mode:'markers',name,x:arr.map(e=>e.n_listed),y:arr.map(e=>hollow?0:rate(e)),text:arr.map(e=>e.title),customdata:arr.map(e=>e.slug),marker:{size:arr.map(e=>7+Math.sqrt(e.n_prize_winners||1)*2),color:hollow?'rgba(0,0,0,0)':color,line:{color,width:1.5}},hovertemplate:'%{text}<br>%{x} projects listed<extra>'+name+'</extra>'});
+    const M=R.filter(e=>e.outcome_status==='results_marked');
+    Plotly.react('p1',[mk(M.filter(e=>e.group==='finance'),'finance',t.acc),mk(M.filter(e=>e.group==='agent'),'agent',t.s2),mk(R.filter(e=>e.outcome_status!=='results_marked'),'unknown',t.grey,true)],lay({showlegend:false,xaxis:{title:'projects listed (log scale)',type:'log',tickvals:[10,30,100,300,1000,3000],ticktext:['10','30','100','300','1,000','3,000']},yaxis:{title:'share of projects with a prize',tickformat:'.0%',rangemode:'tozero'}}),PC);
+    $('#p1').on('plotly_click',d=>{EV.sel=d.points[0].customdata;detail()});
+    const mn=+($('#mn').value);const F=T.event_feat.filter(r=>r.n_win>=mn&&r.log_or!=null);const feats=[...new Set(F.map(r=>r.feature))].sort();const evs=[...new Set(F.map(r=>r.event))];const tt=Object.fromEntries(E.map(e=>[e.slug,e.title.slice(0,46)]));
+    const idx=Object.fromEntries(F.map(r=>[r.event+'|'+r.feature,r]));
+    Plotly.react('hm',[{type:'heatmap',x:feats.map(x=>FNAME[x]||x),y:evs.map(e=>tt[e]),z:evs.map(e=>feats.map(x=>{const r=idx[e+'|'+x];return r?Math.max(-3,Math.min(3,r.log_or)):null})),text:evs.map(e=>feats.map(x=>{const r=idx[e+'|'+x];return r?`${tt[e]}<br>${FNAME[x]||x}<br>log OR ${f(r.log_or)}; ${r.n_win} winners vs ~${f(r.n_non_est,0)} non-winners`:''})),hoverinfo:'text',colorscale:[[0,t.s2],[.5,t.grey2],[1,t.acc]],zmid:0,zmin:-3,zmax:3,xgap:1,ygap:1,colorbar:{title:'log OR',len:.5}}],lay({margin:{l:290,r:10,t:10,b:170},xaxis:{tickangle:-45,automargin:true},yaxis:{automargin:true,autorange:'reversed'}}),PC);
+    sortable($('#tbl'),E.map(e=>Object.assign({},e,{rate:rate(e),crit:(e.criteria_names||[]).length})),[['title','Event',(v,r)=>link(r.url,v)],['group','Pop.'],['start','Start'],['n_listed','Listed',null,1],['n_prize_winners','Prize winners',null,1],['n_placement_winners','Placements',null,1],['rate','Prize rate',v=>pct(v),1],['crit','Criteria',null,1],['n_sponsors','Sponsors',null,1],['outcome_status','Outcome status']],r=>{EV.sel=r.slug;detail()},r=>r.slug===EV.sel)}
+  function detail(){const e=E.find(x=>x.slug===EV.sel);const d=$('#drawer');if(!e){d.innerHTML='<p class="note">Click an event for its prizes, published criteria and which clusters it contributes most winners to.</p>';return}
+    d.innerHTML=`<h2>${esc(e.title)}</h2><p>${link(e.url,'Devpost page ↗')}</p><dl class="kv"><dt>Population</dt><dd>${e.group}</dd><dt>Dates</dt><dd>${esc(e.start)} → ${esc(e.end)}</dd><dt>Registrations</dt><dd>${e.api_registrations??'–'}</dd><dt>Projects listed</dt><dd>${e.n_listed}</dd><dt>Prize winners</dt><dd>${e.n_prize_winners} (${e.n_placement_winners} placements, ${e.n_overall_winners} overall)</dd><dt>Any badge</dt><dd>${e.n_badges}</dd><dt>Outcome status</dt><dd>${esc(e.outcome_status)}</dd><dt>Criteria published</dt><dd>${(e.criteria_names||[]).join('; ')||'none'}${e.has_criteria&&!e.has_criteria_weights?' (no weights)':''}</dd><dt>Sponsors / judges listed</dt><dd>${e.n_sponsors} / ${e.n_judges}</dd><dt>Selected because</dt><dd>${esc(e.select_reason)}</dd></dl>
+    <h3>Clusters with most prize wins here</h3><div id="evcl" class="note">loading…</div>`;load('umap').then(()=>{const U=window.UMAP,ei=U.ev_ids.indexOf(e.slug),c={};for(let i=0;i<U.x.length;i++)if(U.e[i]===ei&&U.o[i]>=2)c[U.c[i]]=(c[U.c[i]]||0)+1;const top=Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,5);$('#evcl').innerHTML=top.length?'<ul class="tight">'+top.map(([k,v])=>`<li>${esc(U.cl_ids[k])} ${esc(U.cl_names[k])}: ${v}</li>`).join('')+'</ul>':'No prize winners marked.'})}
+  $('#mn').onchange=draw;draw();detail()};
+
+/* ---------- Opportunities ---------- */
+const OP={sel:null};
+VIEWS.opps=async m=>{await load('tables');const T=window.TBL;const O=T.opportunities.filter(o=>!o.id.startsWith('cmp_')),CMP=T.opportunities.filter(o=>o.id.startsWith('cmp_'));const AJ=Object.fromEntries((T.analyzer_json.opportunities||[]).map(o=>[o.id,o]));
+  m.innerHTML=`<h2>Opportunity candidates</h2><p class="note">Four things are kept apart on purpose: market evidence (dated sources), hackathon crowding (computed from the corpus), feasibility (analyst judgement with a stated reason) and judging fit (computed per event in the analyzer). An empty corner of the hackathon corpus is not evidence of demand, so each candidate states why the gap may exist for a reason other than novelty.</p>
+  <div class="row"><div class="col" style="flex:3 1 560px"><div id="p1" class="plot" style="height:440px"></div><div class="legend"><span><i style="background:var(--accent)"></i>candidate</span><span><i style="background:var(--grey)"></i>crowded benchmark topic (for scale)</span></div></div><div class="col panel drawer" id="drawer" style="flex:1 1 360px"></div></div>
+  <h3>Candidates</h3><div class="tablewrap panel"><table id="tbl"></table></div><p class="note">Market score: 0 none, 1 anecdotal or vendor-only, 2 several independent dated sources, 3 regulatory or enforcement action with primary or major-press sources. Feasibility: 0 needs unavailable data or access, 3 fully demoable with public data in a day.</p>`;
+  const t=th();const jit=(i)=>((i*37)%11-5)/60;
+  const pts=O.map((o,i)=>({o,x:Math.max(o.per_1000_listed,0.02),y:(o.market_score||0)+jit(i)}));const cm=CMP.map((o,i)=>({o,x:Math.max(o.per_1000_listed,0.02),y:-0.3}));
+  Plotly.react('p1',[{type:'scatter',mode:'markers+text',x:pts.map(p=>p.x),y:pts.map(p=>p.y),text:pts.map(p=>p.o.id),textposition:'top center',textfont:{size:10,color:t.muted},customdata:pts.map(p=>p.o.id),marker:{size:pts.map(p=>10+6*(p.o.feasibility_score||0)),color:t.acc,opacity:.85,line:{color:t.bg,width:2}},hovertemplate:'%{customdata}<br>%{x:.2f} projects per 1000 listed<extra></extra>',name:'candidates'},
+    {type:'scatter',mode:'markers',x:cm.map(p=>p.x),y:cm.map(p=>p.y),text:cm.map(p=>p.o.title.replace('(comparison)','').slice(0,30)),marker:{size:12,color:t.grey,symbol:'diamond'},hovertemplate:'%{text}<br>%{x:.1f} per 1000<extra>benchmark</extra>',name:'benchmarks'}],
+    lay({showlegend:false,margin:{l:60,r:20,t:10,b:55},xaxis:{title:'projects touching the topic per 1,000 listed (log; 0.02 = none found)',type:'log'},yaxis:{title:'market evidence score (0-3, jittered)',range:[-.9,3.5],tickvals:[0,1,2,3]},annotations:[{x:0,y:-0.3,xref:'paper',yref:'y',text:'benchmarks',showarrow:false,xanchor:'left',font:{size:10,color:t.muted}}]}),PC);
+  $('#p1').on('plotly_click',d=>{const id=d.points[0].customdata;if(id){OP.sel=id;detail()}});
+  function detail(){const o=O.find(x=>x.id===OP.sel);const d=$('#drawer');if(!o){d.innerHTML='<p class="note">Click a candidate for sources, probes, existing projects and why the gap may exist.</p>';return}const a=AJ[o.id]||{};
+    d.innerHTML=`<h2>${esc(o.title)}</h2><dl class="kv"><dt>Market evidence</dt><dd>${o.market_score}/3. ${esc(o.market_note)}</dd><dt>Hackathon crowding</dt><dd>${esc(o.hackathon_gap)}; ${o.n_listing_matches} listing matches (${o.n_finance} finance, ${o.n_agent} agent), ${f(o.per_1000_listed,2)} per 1,000; ${pct(o.share_full_text_est,2)} of full-text corpus; ${f(o.prize_winners,0)} prize winners vs ${f(o.expected,2)} expected</dd><dt>Feasibility</dt><dd>${o.feasibility_score}/3. ${esc(o.feasibility_note)}</dd><dt>Why the gap may exist</dt><dd>${esc(o.why_gap_may_exist)}</dd>
+    <dt>Fit with Dec 5 event</dt><dd>${a.fit_tracks&&a.fit_tracks.length?'tracks: '+esc(a.fit_tracks.join(', ')):'no track match'}; sponsors: ${esc((a.fit_sponsors||[]).join(', ')||'none')}</dd><dt>Screening result</dt><dd>${a.pursue_candidate?'<span class="tag supported">passes screen</span>':'not now: '+esc((a.blockers||[]).join('; '))}</dd></dl>
+    <h3>Dated sources</h3><ul class="tight">${(o.evidence||[]).map(e=>`<li>${link(e.url,e.publisher)} · ${esc(e.date)}${e.date_precision&&e.date_precision!=='day'?' ('+esc(e.date_precision)+')':''} · ${esc(e.source_type)}<br><span class="note">${esc(e.supports)} Caveat: ${esc(e.caveat||'none')}</span></li>`).join('')}</ul>
+    <h3>Closest existing projects</h3><ul class="tight">${(o.example_projects||[]).slice(0,6).map(x=>`<li>${link(x.url,x.title)}</li>`).join('')||'<li>none found by the probe</li>'}</ul>`}
+  sortable($('#tbl'),O.map(o=>({id:o.id,title:o.title,market:o.market_score,gap:o.hackathon_gap,per:o.per_1000_listed,feas:o.feasibility_score,pass:(AJ[o.id]||{}).pursue_candidate})),[['title','Candidate'],['market','Market (0-3)',null,1],['gap','Hackathon gap'],['per','Per 1,000',v=>f(v,2),1],['feas','Feasibility (0-3)',null,1],['pass','Screen',v=>v?'<span class="tag supported">passes</span>':'<span class="tag">no</span>']],r=>{OP.sel=r.id;detail()},r=>r.id===OP.sel);detail()};
+
+/* ---------- Analyzer ---------- */
+VIEWS.analyzer=async m=>{await load('tables');const T=window.TBL;
+  m.innerHTML=`<h2>Event analyzer: Agentic Finance Hack, 5 Dec 2026</h2><p class="note">Generated by <span class="mono">python src/analyzer.py analyzer_configs/agentic_finance_hack_2026-12-05.json</span>. Give it any theme, sponsor list, tracks, hours and (if published) criteria; it returns the most similar past events, what was repeatedly attempted and repeatedly won there, apparently saturated approaches, sponsor-technology lifts, what winners built in comparable time, and the four-axis opportunity table. This event published no prizes or criteria, so none are assumed.</p><div class="panel md">${md(T.analyzer)}</div>`};
+
+/* ---------- Audit ---------- */
+VIEWS.audit=async m=>{await load('tables');const T=window.TBL,C=T.coverage;
+  const covRows=(o,title)=>`<h3>${title}</h3><div class="tablewrap"><table><tbody>${Object.entries(o).map(([k,v])=>`<tr><td>${esc(k.replace(/_/g,' '))}</td><td class="n">${f(v,1)}%</td><td style="width:40%"><div style="height:8px;background:var(--grey2);border-radius:4px"><div style="height:8px;width:${Math.min(100,v)}%;background:${v<50?'var(--s2)':'var(--accent)'};border-radius:4px"></div></div></td></tr>`).join('')}</tbody></table></div>`;
+  m.innerHTML=`<h2>Audit and limits</h2>
+  <div class="row"><div class="col"><h3 style="margin-top:0">Dataset</h3>${stat([[C.n_events,'events'],[C.n_projects_listed.toLocaleString(),'projects'],[C.n_projects_with_detail.toLocaleString(),'full pages'],[f(C.winners_detail_coverage,1)+'%','winners with full page'],[C.detail_description_words_median,'median words']])}
+   <p class="note">Outcome status of events: ${Object.entries(C.outcome_status_counts).map(([k,v])=>v+' '+k.replace(/_/g,' ')).join(', ')}. Projects by outcome: ${Object.entries(C.projects_by_outcome).map(([k,v])=>v.toLocaleString()+' '+k.replace(/_/g,' ')).join(', ')}.</p>
+   ${covRows(C.event_fields,'Event fields present (% of events)')}${covRows(C.detail_sections,'Write-up sections present (% of full pages)')}${covRows(C.project_fields_detail,'Other full-page fields present (%)')}</div>
+  <div class="col"><h3 style="margin-top:0">Fields requested but not available as native data</h3><ul class="tight"><li><b>Problem, solution, implementation</b>: taken from the author's own headings (Inspiration / What it does / How we built it); about a quarter of pages do not use these headings.</li><li><b>Target user, industry, workflow</b>: derived by rule from text (<span class="mono">target_user</span>, domain tags); Devpost has no such fields.</li><li><b>Award placement</b>: from the gallery award string; a project can hold several.</li><li><b>Judging criteria</b>: published by ${f(C.event_fields.criteria,0)}% of events, with weights for ${f(C.event_fields.has_criteria_weights,0)}%.</li><li><b>Judges, scores</b>: judges listed; scores are never public.</li><li><b>Team size</b>: team members on the project page; the gallery avatars undercount.</li><li><b>Sponsor integrations</b>: sponsor logos on ${f(C.event_fields.sponsors,0)}% of event pages; matched by name in text and tags.</li></ul>
+   <div class="callout">Large unknowns: the PayPal event contributes ${(window.TBL.events.find(e=>e.slug==='paypalaihackathon')||{}).n_listed||'~4,800'} listed projects with no announced winners. They shape the crowding picture, never the win-rate tables.</div></div></div>
+  <h3>Do the text proxies match a hand-labelled sample?</h3><p class="note">${T.validation[0]?T.validation[0].n:40} full-text projects (half winners) were labelled by the analyst from the visible text. This is a smoke test: one labeller, truncated text, small n.</p><div class="tablewrap panel"><table id="val"></table></div>
+  <h3>Null calibration: how often does a random trait get a label?</h3><div class="tablewrap panel"><table id="sc"></table></div><p class="note">Random traits independent of winning within an event, 400 per scenario. "Length-driven" traits have a hit rate that rises with page length, like real keyword tags.</p>
+  <h3>Replication of the v1 report's cluster claims</h3><div class="tablewrap panel"><table id="v1"></table></div><p class="note">v1 definition = any badge, 13 hand-picked events. Other rows use the v2 universe. Clusters are v1's own assignments, mapped to v2 projects by URL.</p>
+  <h3>Stability of clustering</h3><p class="note">Adjusted Rand index between the full fit and 80% subsamples: finance ${T.stability.finance.map(x=>f(x,2)).join(', ')}; agent ${T.stability.agent.map(x=>f(x,2)).join(', ')}. Values near 0.5 mean cluster boundaries are soft: use clusters as neighbourhoods, not categories.</p>
+  <h3>Limitations</h3><ul class="tight"><li>Only ${C.n_events} events found through Devpost's public listing; non-Devpost events and private rubrics are invisible.</li><li>Winner ribbons mix main-judge placements with sponsor prizes. Both are reported; the primary outcome is any prize of tier named or higher.</li><li>"No ribbon" means no prize marked on Devpost, not a confirmed loss.</li><li>Associations only. Lift of a trait can reflect polish, team quality or topic choice.</li><li>Full-text analyses rest on sampled non-winners (re-weighted); sampling rate is stored per project.</li><li>The "directional" label has a false-positive rate near 5% by construction; "supported" is far stricter. With hundreds of tested cells, some will be spurious.</li><li>Opportunity feasibility scores are judgement. Market scores rest on dated sources, some of which are trade press or vendor material; three dates could not be verified and are flagged.</li></ul>`;
+  sortable($('#val'),T.validation,[['feature','Proxy'],['n','n',null,1],['labelled_pos','Labelled yes',null,1],['predicted_pos','Predicted yes',null,1],['precision','Precision',v=>f(v),1],['recall','Recall',v=>f(v),1],['accuracy','Accuracy',v=>f(v),1],['kappa','Kappa',v=>f(v),1]]);
+  sortable($('#sc'),T.selfcheck.filter(r=>r.subset==='all'),[['scenario','Scenario'],['n_masks','Traits',null,1],['pct_exact_CI_excludes_1','% exact CI excludes 1',v=>f(v,1),1],['pct_perm_p_lt_05','% permutation p<.05',v=>f(v,1),1],['pct_supported','% "supported"',v=>f(v,1),1],['pct_directional','% "directional"',v=>f(v,1),1]]);
+  sortable($('#v1'),T.v1,[['outcome','Outcome'],['group','v1 cluster'],['n_rows','Judged projects',null,1],['O','Wins',v=>f(v,0),1],['E','Expected',v=>f(v,1),1],['SIR','Lift',v=>f(v),1],['ci_lo','CI lo',v=>f(v),1],['ci_hi','CI hi',v=>f(v),1],['loeo_worst_event','Most influential event'],['evidence','Evidence',v=>evTag(v)]])};
+route();
+</script>
+</body></html>

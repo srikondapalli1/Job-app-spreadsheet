@@ -1,0 +1,11 @@
+scenario,subset,n_masks,pct_exact_CI_excludes_1,pct_perm_p_lt_05,pct_supported,pct_directional,pct_fragile,mean_SIR
+complete_listing (cluster-type analyses),all,400,2.0,5.25,0.25,6.5,0.0,1.000309938837771
+complete_listing (cluster-type analyses),E>=3,400,2.0,5.25,0.25,6.5,0.0,1.000309938837771
+"fulltext_unadjusted, random masks",all,400,1.25,4.0,0.0,4.75,0.0,0.9897775578177763
+"fulltext_unadjusted, random masks",E>=3,400,1.25,4.0,0.0,4.75,0.0,0.9897775578177763
+"fulltext_len_adjusted, random masks",all,400,0.5,5.0,0.25,4.5,0.0,1.0010768832387396
+"fulltext_len_adjusted, random masks",E>=3,400,0.5,5.0,0.25,4.5,0.0,1.0010768832387396
+"fulltext_unadjusted, LENGTH-DRIVEN masks",all,400,46.25,58.75,45.75,9.5,0.0,1.311160163202466
+"fulltext_unadjusted, LENGTH-DRIVEN masks",E>=3,400,46.25,58.75,45.75,9.5,0.0,1.311160163202466
+"fulltext_len_adjusted, LENGTH-DRIVEN masks",all,400,4.0,11.75,1.0,9.25,0.0,1.0617248714719019
+"fulltext_len_adjusted, LENGTH-DRIVEN masks",E>=3,400,4.0,11.75,1.0,9.25,0.0,1.0617248714719019

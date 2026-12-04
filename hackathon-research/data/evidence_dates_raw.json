@@ -1,0 +1,177 @@
+[
+ {
+  "url": "https://www.opb.org/article/2026/10/27/polymarket-has-investigated-dozens-of-election-cases/",
+  "status": 200,
+  "date": "2026-10-27",
+  "date_basis": "page json-ld",
+  "title": "Polymarket has investigated 'dozens' of election-related cases"
+ },
+ {
+  "url": "https://www.npr.org/2026/04/26/nx-s1-5786856/u-s-looks-into-regulating-prediction-market-sites-like-kalshi-and-polymarket",
+  "status": 200,
+  "date": "2026-04-26",
+  "date_basis": "page meta",
+  "title": "U.S. looks into regulating prediction market sites like Kalshi and Polymarket"
+ },
+ {
+  "url": "https://www.bloomberg.com/news/articles/2026-04-25/insider-trading-cases-threaten-reckoning-for-prediction-markets",
+  "status": 403,
+  "date": "2026-04-25",
+  "date_basis": "url path",
+  "title": null
+ },
+ {
+  "url": "https://www.hsfkramer.com/insights/2026-04/bad-bets-recent-enforcement-actions-against-prediction-market-participants-misusing-insider-information",
+  "status": 403,
+  "date": null,
+  "date_basis": null,
+  "title": null
+ },
+ {
+  "url": "https://cointelegraph.com/news/us-house-probe-kalshi-polymarket-insider-trading",
+  "status": 200,
+  "date": "2026-05-22",
+  "date_basis": "page meta",
+  "title": "US House Lawmakers Launch Probe into Kalshi, Polymarket Insider Trading"
+ },
+ {
+  "url": "https://www.covers.com/industry/feds-investigating-possible-insider-trading-prediction-platforms-march-31-2026",
+  "status": 200,
+  "date": "2026-03-31",
+  "date_basis": "page json-ld",
+  "title": "Feds Probing Possible Insider Trading on Prediction Platforms"
+ },
+ {
+  "url": "https://theblock.co/post/403600/polymarket-upholds-no-outcome-strategy-bitcoin-sale-market",
+  "status": 403,
+  "date": null,
+  "date_basis": null,
+  "title": null
+ },
+ {
+  "url": "https://thedefiant.io/news/markets/usd85m-polymarket-dispute-over-strategy-s-may-bitcoin-sale-puts-uma-s-token-voting-oracle-on",
+  "status": 403,
+  "date": null,
+  "date_basis": null,
+  "title": null
+ },
+ {
+  "url": "https://cryptoslate.com/polymarket-faces-major-credibility-crisis-after-whales-forced-a-yes-ufo-vote-without-evidence/",
+  "status": 200,
+  "date": "2025-12-10",
+  "date_basis": "page meta",
+  "title": "Polymarket faces major credibility crisis after whales forced a \"YES\" UFO vote without evidence"
+ },
+ {
+  "url": "https://www.americanbanker.com/payments/news/banks-should-reconsider-putting-ai-agent-liability-on-consumers",
+  "status": 200,
+  "date": "2026-11-23",
+  "date_basis": "page meta",
+  "title": "Banks should reconsider putting AI agent liability on consumers | American Banker"
+ },
+ {
+  "url": "https://www.verdantix.com/insights/blog/ai-agents-in-customer-bank-accounts",
+  "status": 200,
+  "date": "2026-11-17",
+  "date_basis": "page meta",
+  "title": "AI Agents In Customer Bank Accounts | Verdantix"
+ },
+ {
+  "url": "https://www.foxnews.com/tech/banks-warn-ai-agents-could-leave-you-paying-mistakes",
+  "status": 200,
+  "date": "2026-11-29",
+  "date_basis": "page json-ld",
+  "title": "Banks warn AI agents could leave you paying for mistakes"
+ },
+ {
+  "url": "https://www.americanbanker.com/news/banks-navigate-ai-risks-solo-as-regulators-play-catch-up",
+  "status": 200,
+  "date": "2026-11-03",
+  "date_basis": "page meta",
+  "title": "Banks navigate AI risks solo as regulators play catch-up | American Banker"
+ },
+ {
+  "url": "https://www.esma.europa.eu/node/236847",
+  "status": 200,
+  "date": null,
+  "date_basis": null,
+  "title": "ESMA and national authorities to examine the use of AI in investment services"
+ },
+ {
+  "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents",
+  "status": 200,
+  "date": "2026-11-26",
+  "date_basis": "page meta",
+  "title": "Personal AI agents: good practice and areas for improvement"
+ },
+ {
+  "url": "https://www.financemagnates.com/fintech/eu-regulators-to-check-what-ai-told-retail-investors/",
+  "status": 200,
+  "date": "2026-12-01",
+  "date_basis": "page json-ld",
+  "title": "EU Regulators to Check What AI Told Retail Investors"
+ },
+ {
+  "url": "https://www.truist.com/content/dam/truist-bank/us/en/documents/info/cci/2026-afp-payments-fraud-control-survey-report-key-highlights.pdf",
+  "status": 200,
+  "date": null,
+  "date_basis": null,
+  "title": null
+ },
+ {
+  "url": "https://www.cfodive.com/press-release/20260127-ai-fraud-outpaces-human-defenses-as-71-of-us-companies-report-rise-in-at/",
+  "status": 403,
+  "date": null,
+  "date_basis": null,
+  "title": null
+ },
+ {
+  "url": "https://www.corpay.com/resources/blog/business-email-compromise-ap",
+  "status": 200,
+  "date": "2026-07-28",
+  "date_basis": "page json-ld",
+  "title": "Business Email Compromise: How AP Automation Stops Vendor Fraud"
+ },
+ {
+  "url": "https://fintech.global/2026/10/28/false-positives-threaten-to-overwhelm-aml-compliance/",
+  "status": 200,
+  "date": "2026-10-28",
+  "date_basis": "page meta",
+  "title": "False positives threaten to overwhelm AML compliance"
+ },
+ {
+  "url": "https://liminal.co/articles/insights/the-state-of-aml-compliance-in-2026/",
+  "status": 200,
+  "date": "2026-07-21",
+  "date_basis": "page meta",
+  "title": "The State of AML Compliance in 2026 | Liminal"
+ },
+ {
+  "url": "https://sayari.com/wp-content/uploads/2026/05/Sayari_Alert_Adjudication_AMLA_Intelligence_Brief.pdf",
+  "status": 200,
+  "date": null,
+  "date_basis": null,
+  "title": null
+ },
+ {
+  "url": "https://www.financemagnates.com/forex/iosco-warns-brokers-to-brace-for-ai-driven-account-takeovers/",
+  "status": 200,
+  "date": "2026-11-16",
+  "date_basis": "page json-ld",
+  "title": "IOSCO Warns Brokers to Brace for AI-Driven Account Takeovers"
+ },
+ {
+  "url": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD831.pdf",
+  "status": 200,
+  "date": null,
+  "date_basis": null,
+  "title": null
+ },
+ {
+  "url": "https://www.financemagnates.com/forex/regulation/who-can-shut-down-a-broker-during-an-ai-attack-asic-wants-an-answer-now/",
+  "status": 200,
+  "date": "2026-08-27",
+  "date_basis": "page json-ld",
+  "title": "Who Can Shut Down a Broker During an AI Attack? ASIC Wants an Answer Now"
+ }
+]

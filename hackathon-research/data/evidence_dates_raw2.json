@@ -1,0 +1,72 @@
+[
+ {
+  "url": "https://www.techtarget.com/cybersecurity/news/366651907/Beyond-Arup-CISOs-combat-escalating-deepfake-fraud",
+  "status": 200,
+  "date": "2026-10-12",
+  "date_basis": "page meta",
+  "title": "Beyond Arup: CISOs combat escalating deepfake fraud"
+ },
+ {
+  "url": "https://www.financialprofessionals.org/interactive/paymentsguides/combating-ai-enabled-payments-fraud/the-new-face-of-fraud",
+  "status": 200,
+  "date": null,
+  "date_basis": null,
+  "title": "Introduction and Contents - Optimizing DPO: A Strategic Approach to Working Capital "
+ },
+ {
+  "url": "https://eftsure.com/en-au/statistics/deepfake-statistics/",
+  "status": 200,
+  "date": "2025-09-12",
+  "date_basis": "page <time>",
+  "title": "Deepfake statistics 2026: key facts for CFOs | Eftsure | Eftsure US"
+ },
+ {
+  "url": "https://www.bankofengland.co.uk/speech/2026/november/jon-hall-speech-at-cf-imperial-workshop",
+  "status": 200,
+  "date": "2026-12-01",
+  "date_basis": "page <time>",
+  "title": "Principals and Agents \u2013 speech by Jonathan Hall"
+ },
+ {
+  "url": "https://www.bankofengland.co.uk/speech/2026/june/sarah-breeden-panel-at-the-european-central-bank-forum-on-central-banking-2026",
+  "status": 200,
+  "date": "2026-12-01",
+  "date_basis": "page <time>",
+  "title": "Agents of change \u2212 speech by Sarah Breeden"
+ },
+ {
+  "url": "https://thenextweb.com/news/boe-breeden-ai-agents-market-risk",
+  "status": 200,
+  "date": "2026-06-30",
+  "date_basis": "page meta",
+  "title": "Bank of England\u2019s Breeden warns AI agents could trigger market meltdowns"
+ },
+ {
+  "url": "https://oecd.ai/en/incidents/2026-04-16-e45e",
+  "status": 200,
+  "date": null,
+  "date_basis": null,
+  "title": "Bank of England Stress-Tests AI Risks to UK Financial Stability - OECD.AI"
+ },
+ {
+  "url": "https://www.concur.com/blog/article/2026-ap-automation-trends-report-case-for-embedded-ai",
+  "status": 200,
+  "date": null,
+  "date_basis": null,
+  "title": "2026 AP Automation Trends Report: The case for embedded AI"
+ },
+ {
+  "url": "https://chainstoreage.com/survey-only-4-finance-teams-fully-automate-accounts-payable",
+  "status": 403,
+  "date": null,
+  "date_basis": null,
+  "title": null
+ },
+ {
+  "url": "https://www.corpay.com/en-AU/resources/blog/ap-exceptions",
+  "status": 403,
+  "date": null,
+  "date_basis": null,
+  "title": null
+ }
+]

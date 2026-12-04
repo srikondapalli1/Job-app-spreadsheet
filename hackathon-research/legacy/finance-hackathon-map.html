@@ -1,0 +1,138 @@
+<title>Finance Hackathon Map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research brief for a team choosing a hackathon idea
+   IDEA a newspaper graphics-desk spread: crowd map, what wins, where the gaps are
+   PICTURE the cluster map: crowd size per idea family, with how often each family wins
+   COLOUR white ground, ink #0b0b10, signal green for "wins more", muted red for crowded/weak
+   TYPE Space Grotesk 500/700 display + Inter text
+   LAYOUT title + key figures across the top, cluster map full width beneath; then stacked bands */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07130d);--ink:light-dark(#0b0b10,#eef4f0);--mute:light-dark(#5b6168,#9fb0a6);--rule:light-dark(#e3e6e8,#1d2e25);--green:light-dark(#00a862,#2fd08a);--mist:light-dark(#eafaf2,#0e2a1c);--red:light-dark(#c8423b,#ff7a70);--redmist:light-dark(#fbeceb,#2e1513);--bar:light-dark(#c9d1d6,#33473c);--bar2:light-dark(#8c979e,#5d7568)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(30px,4.6vw,50px);font-weight:700;max-width:22ch}
+h2{font-size:clamp(22px,2.6vw,30px);font-weight:700;margin-bottom:6px}
+h3{font-size:18px;font-weight:700}
+p{margin:.4em 0;max-width:68ch}
+.lede{font-size:17px;color:var(--mute);margin-top:12px}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8em,1fr));gap:0;border-top:2px solid var(--ink)}
+.fig1{padding:12px 12px 8px 0;border-bottom:1px solid var(--rule)}
+.fig1 b{display:block;font:700 clamp(28px,3.4vw,40px)/1 "Space Grotesk",sans-serif;white-space:nowrap}
+.fig1 span{font-size:13px;color:var(--mute)}
+.map{margin-top:28px;border-top:1px solid var(--rule)}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 6.5em;gap:14px;align-items:center;padding:7px 0;border-bottom:1px solid var(--rule)}
+.row .nm{font-size:14.5px;font-weight:500}
+.row .nm small{display:block;color:var(--mute);font-size:13px;font-weight:400}
+.track{position:relative;height:18px;display:flex}
+.seg{height:100%}
+.seg.a{background:var(--bar)}.seg.b{background:var(--bar2)}
+.track em{position:absolute;left:calc(var(--w) + 6px);top:0;font-style:normal;font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--mute)}
+.lift{font:600 14px/1 Inter,sans-serif;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.up{color:var(--green)}.dn{color:var(--red)}.na{color:var(--mute);font-weight:400}
+.key{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--mute);margin-top:10px}
+.key i{display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:middle}
+.mist{background:var(--mist)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.lr{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 4.2em;gap:12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--rule);font-size:14.5px}
+.div{position:relative;height:14px}
+.div::before{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid var(--ink)}
+.div span{position:absolute;top:0;height:100%}
+.pat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 36px}
+.pat div{padding:14px 0;border-top:1px solid var(--rule)}
+.pat p{font-size:15px}
+.pat .ex{font-size:13.5px;color:var(--mute)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:500;padding:8px 10px 8px 0;border-bottom:2px solid var(--ink)}
+td{padding:10px 10px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:3px;white-space:nowrap}
+.open{background:var(--mist);color:var(--green)}.thin{background:light-dark(#f3f4f5,#18261f);color:var(--ink)}.full{background:var(--redmist);color:var(--red)}
+.cov{display:inline-block;height:8px;background:var(--bar2);vertical-align:middle;margin-right:6px}
+.note{font-size:13.5px;color:var(--mute)}
+details{margin-top:10px}summary{cursor:pointer;font-weight:600}
+.src a{color:inherit;overflow-wrap:anywhere}
+.src li{font-size:13.5px;margin:3px 0}
+@media(max-width:860px){.top,.two,.pat{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) 4.5em;row-gap:4px}.row .track{grid-column:1/-1;grid-row:2}.lr{grid-template-columns:minmax(0,1fr) 3.6em}.lr .div{grid-column:1/-1;grid-row:2}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-size:12.5px;flex:none}}
+</style>
+
+<section class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Agent-payment clones fill the room. Specific projects that fit the judges win.</h1>
+      <p class="lede">3,128 projects from 25 finance hackathons on Devpost (2025–2026), grouped by what they build, with how often each group won compared with chance at its own events. Below: the traits that win, and pain points from recent news that almost nobody builds for.</p>
+    </div>
+    <div class="figs">
+      <div class="fig1"><b>3,128</b><span>projects mapped</span></div>
+      <div class="fig1"><b>93</b><span>winners at 13 judged events</span></div>
+      <div class="fig1"><b>49%</b><span>are agent-payment variations</span></div>
+      <div class="fig1"><b>11%</b><span>base win rate where judged</span></div>
+    </div>
+  </div>
+
+  <div class="map" id="map" aria-label="Cluster map"></div>
+  <div class="key"><span><i style="background:var(--bar2)"></i>projects from judged events</span><span><i style="background:var(--bar)"></i>PayPal AI Hackathon (1,920 entries, winners due Dec 21: crowd signal only)</span><span><b class="up">1.4×</b> wins more than chance · <b class="dn">0.4×</b> wins less · <span class="na">n/a</span> too few judged</span></div>
+</div></section>
+
+<section class="band mist"><div class="wrap two">
+  <div>
+    <h2>Memory and payments win more; "fraud guard" and "autonomous" pitches win less</h2>
+    <p class="note">Win rate of projects whose title or tagline shows each trait, compared with what their events' base rates predict (1.0× = chance). 853 judged projects.</p>
+    <div id="traits" style="margin-top:14px"></div>
+  </div>
+  <div>
+    <h2>Six patterns in the winners</h2>
+    <div class="pat" id="pats" style="grid-template-columns:minmax(0,1fr)"></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Pain points that hackathon teams barely touch</h2>
+  <p class="note">Each pain is backed by recent reporting. "Projects" counts entries among the 3,128 whose title or tagline addresses it (keyword match, so treat as approximate).</p>
+  <div class="scroll" style="margin-top:14px"><table class="stack" id="pains">
+    <thead><tr><th>Pain point</th><th>Evidence (2026)</th><th>Track</th><th>Projects</th><th>Status</th></tr></thead><tbody></tbody>
+  </table></div>
+</div></section>
+
+<section class="band mist"><div class="wrap">
+  <h2>Where your shortlisted ideas land</h2>
+  <div class="scroll" style="margin-top:12px"><table class="stack" id="ideas">
+    <thead><tr><th>Idea</th><th>Nearest crowd</th><th>Signal from the data</th><th>Read</th></tr></thead><tbody></tbody>
+  </table></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>How this was made, and its limits</h2>
+  <p>Project lists and winner ribbons were collected from each event's public Devpost gallery; prize names come from the winners' project pages. Projects were embedded and clustered (k-means, 28 clusters merged into 20 named groups). "Lift" compares observed winners with each event's own base rate, so an event that gave many prizes doesn't skew the result.</p>
+  <p class="note">Limits: only 93 winners, 40 of them from one event (Syndicate by Maximor), so lifts are directional. Many events never mark winners on Devpost. Clustering and keyword tagging read titles and taglines only. Pain evidence comes from news and vendor surveys, some second-hand.</p>
+  <details><summary>Sources</summary><ul class="src" id="src"></ul></details>
+</div></section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const C=[["Agent shopping & checkout",576,546,0.39,"1 win in 26 judged"],["Generic AI payment assistants",424,419,null,"PayPal-style assistants"],["Payment guards & firewalls",271,261,0.87,"“PayGuard” appears 100+ times"],["Loan markets & covenants",227,3,1.09,"LMA EDGE: Syndicate Ledger won"],["Self-improving agents",192,66,0.96,"Skeptic, Loop, Unwritten"],["Consumer banking & personal finance",173,33,0.99,"bunq, FidHacks winners"],["Conditional payments & bookkeeping",114,106,3.33,"$nap, Tickmark, ShortPay"],["AI investment assistants",114,16,0.65,"generic ‘AI for investing’"],["Treasury, fraud & audit evidence",109,31,0.52,"LedgerGuard, War Room"],["Payment trust & verification",107,66,1.75,"Reckon, Silkpay, ScamShield"],["Disputes & chargebacks",95,95,null,"all PayPal, unjudged"],["Stablecoins & programmable money",94,4,1.27,"Flowpay (x402 streaming)"],["Invoicing & payment follow-ups",89,86,null,"Monk's own turf"],["Quant research & trading signals",80,5,1.44,"Reading the Fine Print, PolyBridge"],["Agent mandates & spending limits",66,66,null,"all PayPal, unjudged"],["Bill & expense splitting",43,25,null,"0 wins in 17 judged"]];
+const mx=576;
+document.getElementById("map").innerHTML=C.map(([n,t,pp,l,ex])=>{const j=t-pp,wa=j/mx*82,wb=pp/mx*82;const cls=l==null?"na":l>=1.2?"up":l<0.8?"dn":"";return `<div class="row"><div class="nm">${esc(n)}<small>${esc(ex)}</small></div><div class="track" style="--w:${(wa+wb).toFixed(1)}%"><span class="seg b" style="width:${wa.toFixed(1)}%"></span><span class="seg a" style="width:${wb.toFixed(1)}%"></span><em>${t}</em></div><div class="lift ${cls}">${l==null?"n/a":l.toFixed(2)+"×"}</div></div>`}).join("");
+const T=[["Learns / memory",1.44,50],["Payments / checkout",1.43,147],["B2B finance ops (AP, AR, close)",1.13,92],["Agent infrastructure for builders",1.08,136],["Personal finance / students",0.99,65],["Human approval / escalation",0.98,67],["Crypto / stablecoin",0.89,115],["Trading / markets",0.85,135],["Hard number in tagline",0.75,146],["Voice / calls",0.67,37],["“Autonomous” in the pitch",0.66,78],["“Verified / deterministic / evidence”",0.53,105],["Fraud / scam / risk guard",0.51,138]];
+document.getElementById("traits").innerHTML=T.map(([n,l,c])=>{const d=Math.max(-1,Math.min(1,(l-1)/0.6));const w=Math.abs(d)*50;const st=d>=0?`left:50%;width:${w}%;background:var(--green)`:`left:${50-w}%;width:${w}%;background:var(--red)`;return `<div class="lr"><div>${esc(n)} <span class="note">n=${c}</span></div><div class="div"><span style="${st}"></span></div><div class="lift ${l>=1.1?"up":l<0.9?"dn":""}">${l.toFixed(2)}×</div></div>`}).join("");
+const PT=[["Winners live in the sponsor's world","bunq winners were bunq features; LMA winners fixed syndicated-loan ops; Maximor's were AP and month-end agents; Mastercard's XRP prize went to a project built on Agent Pay.","Here: Monk (receivables), Cognee (memory), Coder (agent security), You.com (search), Swipelux (payments)."],["One narrow workflow beats a platform","Syndicate Ledger (loan payment reconciliation), PPV Memory (one AP price-variance rule learned once), MRO Pilot (spare-parts procurement for factories).","The broad “autonomous CFO” entries mostly took consolation credits."],["Memory that improves the agent wins","“Learns from corrections” projects won 1.44× chance: Loop, Unwritten, Tacit, PPV Memory.","A Cognee judge is on this panel."],["Quant judges reward honest rigour","Reading the Fine Print: out-of-sample +61%, Sharpe 2.1. Low Taper Fade: pre-registered, net of costs. Quant Crucible: “we report every test we ran.”","Prediction-market projects: 9 entries, 3 winners."],["Consumer events reward fun and social","bunq 1st place: $nap, where friends guess what you spent from a photo. 2nd: Flashdrop, snap an item and it becomes a live store.","Delight beats dashboards when the judges are a consumer bank."],["The crowd's default pitch underperforms","Fraud guards (0.51×), “verified/deterministic” (0.53×) and “autonomous” (0.66×) are what most teams say. Judges have heard it.","Small events can still go the other way: DataFirst, a voice-scam shield, won a 11-entry cyber event."]];
+document.getElementById("pats").innerHTML=PT.map(([h,p,e])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p><p class="ex">${esc(e)}</p></div>`).join("");
+const PN=[["Prediction-market insider trading","Federal probes and congressional pressure on Kalshi and Polymarket; a Polymarket bet on Maduro's ouster paid $436,760","Markets · Compliance",0,"open"],["Prediction-market resolution disputes","WSJ: top 10 UMA holders control over 50% of dispute votes; Kalshi users protested a Super Bowl resolution","Markets",0,"open"],["Record of what AI told investors","ESMA launching a supervisory check on AI in investment services; FCA published good and poor practice for consumer AI agents (Nov 30)","Compliance",0,"open"],["Broker API-key takeover for bot traders","IOSCO warns AI is scaling retail account takeovers; Robinhood disclaims agent-caused losses","Markets · Payments",0,"open"],["Banks can't see the customer's agent","JPMorgan, Wells Fargo add clauses making customers liable for their AI agents; MAS announced a know-your-agent protocol; 80% of US adults want banks to know","Payments",4,"open"],["Agent herding / correlated trading","Regulators warn wider AI use could increase correlated behaviour and speed of market moves","Markets",2,"open"],["Deepfake executive approvals","BEC emails now followed by a cloned-voice ‘CEO’ note to make bank changes feel verified","Compliance · Ops",2,"open"],["Vendor bank-detail change fraud","Vendor email compromise is about 61% of BEC in one dataset; only 21% of finance teams feel very confident they'd catch it","Ops · Compliance",5,"thin"],["AML false positives & SAR backlog","53% of banks run false-positive rates above 20%; industry estimates put 85–95% of alerts as false","Compliance",11,"thin"],["AP exceptions (non-PO invoices)","Exception handling reported at 68% of AP staff time","Ops",22,"thin"],["AI scams on older adults","$7.75B reported losses by people 60+ in 2025 (FBI), up 59%; $352M in complaints citing AI","Compliance",63,"full"],["SMB late payments & collections","59% of small businesses have overdue invoices; 29.3-day average wait","Ops",230,"full"],["Agent spending limits & mandates","Every agent-payment demo has one","Payments",156,"full"],["Agent-purchase disputes","No liability shift yet for agent purchases; merchants absorb losses","Payments",175,"full"]];
+const lab={open:"Open",thin:"Thin",full:"Crowded"};
+document.querySelector("#pains tbody").innerHTML=PN.map(([n,e,t,c,s])=>`<tr><td data-l="Pain"><b>${esc(n)}</b></td><td data-l="Evidence">${esc(e)}</td><td data-l="Track">${esc(t)}</td><td class="n" data-l="Projects"><span class="cov" style="width:${Math.max(2,Math.sqrt(c)*5)}px"></span>${c}</td><td data-l="Status"><span class="chip ${s}">${lab[s]}</span></td></tr>`).join("");
+const ID=[["Room Economy","None close (nearest match 0.71)","‘Agent authority policy’ is a real gap: fewer than a third of firms have a written policy for what an AP model may decide","Most novel; harder build"],["Scam Grandma","Scams on people: 63 projects (Kin-bill, Foni, GranGuard)","Fraud/scam trait 0.51×, voice 0.67×; a voice-scam shield did win one small event","Crowded core, best live moment"],["Rubber Stamp / Fraud or Not?","Payment trust & verification","That group wins 1.75× chance; AP exceptions: 22 projects, 6 winners","Proven category"],["Flash Crash Arena","Agent herding: 2 projects","Quant/markets judges reward rigour; regulators flagged herding","Open gap, weaker judge fit"],["Agent Insurance","Consumer liability for agents: 8 projects","Fresh: bank liability clauses landed in late 2026","Open, needs others' agents"],["New: prediction-market insider-trading detector","Prediction markets: 9 projects, 3 winners; insider detection: 0","Hot news, public trade data, testable against known cases","Open gap worth a look"]];
+document.querySelector("#ideas tbody").innerHTML=ID.map(r=>`<tr>${r.map((x,i)=>`<td data-l="${["Idea","Nearest crowd","Signal","Read"][i]}">${i==0?"<b>"+esc(x)+"</b>":esc(x)}</td>`).join("")}</tr>`).join("");
+const S=[["Devpost: Syndicate by Maximor gallery","https://syndicate-by-maximor.devpost.com/project-gallery"],["Devpost: PayPal AI Hackathon gallery","https://paypalaihackathon.devpost.com/project-gallery"],["Devpost: bunq Hackathon 7.0","https://bunq-hackathon-7-0.devpost.com/project-gallery"],["Devpost: LMA EDGE Hackathon","https://lmaedgehackathon.devpost.com/project-gallery"],["Devpost: Gator Quant Hacks","https://gqhacks.devpost.com/project-gallery"],["Devpost: Paris Fintech Hackathon 2026","https://paris-fintech-hackathon-2026.devpost.com/project-gallery"],["Devpost: Money Talks 2 NYC","https://money-talks-2-nyc.devpost.com/project-gallery"],["Mastercard: 36 hours to build trust in machine-driven commerce","https://www.mastercard.com/us/en/news-and-trends/stories/2026/36-hours-to-build-trust-in-machine-driven-commerce.html"],["C:>DIR Hackathon 2026 winners","https://www.cdir.global/cdir-hackathon-2026-winners"],["SF Agentic Commerce x402 Hackathon winners","https://www.skale.space/blog/san-francisco-agentic-commerce-x402-hackathon-recap-winners"],["CNBC: Kalshi, Polymarket and insider trading","https://www.cnbc.com/2026/04/15/kalshi-and-polymarket-congress-regulation-washington-influence.html"],["Bloomberg: prediction markets","https://www.bloomberg.com/features/2026-prediction-markets-polymarket-kalshi/"],["Yahoo Finance: banks and AI agents","https://finance.yahoo.com/technology/ai/articles/banks-plan-move-blocking-ai-195519642.html"],["Liminal: State of AML compliance 2026","https://liminal.co/articles/insights/the-state-of-aml-compliance-in-2026/"],["Chargeflow: AI agent chargeback liability","https://www.chargeflow.io/blog/ai-agent-chargeback-liability"],["Deepstrike: BEC statistics 2026","https://deepstrike.io/blog/business-email-compromise-statistics"],["AARP: FBI and FTC 2025 losses","https://www.aarp.org/money/scams-fraud/fbi-ftc-report-2025-losses.html"],["QuickBooks: 2026 late payments report","https://quickbooks.intuit.com/r/small-business-data/small-business-late-payments-report-2026/"],["ProcureDesk: agentic AI in AP","https://www.procuredesk.com/agentic-ai-accounts-payable/"],["EU regulators to check what AI told retail investors","https://coinspectator.com/mainstream/2026/12/01/eu-regulators-to-check-what-ai-told-retail-investors"],["Tickeron: IOSCO on account takeovers","https://tickeron.com/blogs/iosco-warns-ai-is-scaling-retail-broker-account-takeovers-a-security-checklist-for-api-and-bot-traders-48127/"]];
+document.getElementById("src").innerHTML=S.map(([t,u])=>`<li><a href="${esc(u)}">${esc(t)}</a></li>`).join("");
+}
+</script>

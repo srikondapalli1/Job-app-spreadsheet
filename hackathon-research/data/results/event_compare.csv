@@ -1,0 +1,1361 @@
+event,title,group,feature,win_prev,nonwin_prev,n_win,n_non_est,n_non_sampled,log_or
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,scope_narrow,0.16666666666666666,0.21568627450980393,6,51.0,51,-0.040328045386971774
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,scope_broad,0.3333333333333333,0.27450980392156865,6,51.0,51,0.36240561864771736
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,specific_problem,0.0,0.058823529411764705,6,51.0,51,0.06385147198653297
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,agentic_impl,0.8333333333333334,0.37254901960784315,6,51.0,51,1.8101086078962518
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,agent_washing,0.0,0.13725490196078433,6,51.0,51,-0.7843631888316069
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,persistent_memory,0.6666666666666666,0.45098039215686275,6,51.0,51,0.7806903310266107
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,human_in_loop,0.16666666666666666,0.0196078431372549,6,51.0,51,2.217225244042889
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,real_api,1.0,0.7450980392156863,6,51.0,51,1.5169808016121822
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,uses_sponsor_tech,1.0,0.7843137254901961,6,51.0,51,1.3059944187182477
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,multimodal,0.5,0.45098039215686275,6,51.0,51,0.19290366612449164
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,has_numeric_claims,0.16666666666666666,0.19607843137254902,6,51.0,51,0.0750351859429141
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,has_live_demo,0.6666666666666666,0.803921568627451,6,51.0,51,-0.786531505171056
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,has_video,1.0,0.9411764705882353,6,51.0,51,-0.06385147198653254
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,user_facing_ui,0.8333333333333334,0.7843137254901961,6,51.0,51,0.040328045386972024
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,hi_n_built_with,0.0,0.17647058823529413,6,51.0,51,-1.0667370801376606
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,hi_tech_rarity,0.16666666666666666,0.19607843137254902,6,51.0,51,0.0750351859429141
+100agents,100 Agents Hackathon - Pushing The Limits of Agentic AI,agent,hi_desc_words,0.16666666666666666,0.11764705882352941,6,51.0,51,0.6466271649250523
+1t-agents,One Trillion Agents Hackathon,agent,scope_narrow,0.08,0.13999999999999999,25,109.00000000000001,100,-0.4523400538024145
+1t-agents,One Trillion Agents Hackathon,agent,scope_broad,0.36,0.22,25,109.00000000000001,100,0.6988252267726246
+1t-agents,One Trillion Agents Hackathon,agent,specific_problem,0.0,0.0,25,109.00000000000001,100,1.457246097092175
+1t-agents,One Trillion Agents Hackathon,agent,agentic_impl,0.24,0.06999999999999999,25,109.00000000000001,100,1.4295242783741464
+1t-agents,One Trillion Agents Hackathon,agent,agent_washing,0.28,0.32999999999999996,25,109.00000000000001,100,-0.20166423015447196
+1t-agents,One Trillion Agents Hackathon,agent,persistent_memory,0.12,0.1,25,109.00000000000001,100,0.2967055654931334
+1t-agents,One Trillion Agents Hackathon,agent,human_in_loop,0.0,0.0,25,109.00000000000001,100,1.457246097092175
+1t-agents,One Trillion Agents Hackathon,agent,real_api,0.4,0.37,25,109.00000000000001,100,0.13768537051928567
+1t-agents,One Trillion Agents Hackathon,agent,uses_sponsor_tech,0.68,0.5,25,109.00000000000001,100,0.7221347174331975
+1t-agents,One Trillion Agents Hackathon,agent,multimodal,0.12,0.22,25,109.00000000000001,100,-0.6098585316423419
+1t-agents,One Trillion Agents Hackathon,agent,has_numeric_claims,0.12,0.06999999999999999,25,109.00000000000001,100,0.6673842263272497
+1t-agents,One Trillion Agents Hackathon,agent,has_live_demo,0.84,0.64,25,109.00000000000001,100,0.9941311286433326
+1t-agents,One Trillion Agents Hackathon,agent,has_video,1.0,0.96,25,109.00000000000001,100,0.8575712752454271
+1t-agents,One Trillion Agents Hackathon,agent,user_facing_ui,0.44,0.67,25,109.00000000000001,100,-0.9330050954448667
+1t-agents,One Trillion Agents Hackathon,agent,hi_n_built_with,0.08,0.20999999999999996,25,109.00000000000001,100,-0.9316029875290923
+1t-agents,One Trillion Agents Hackathon,agent,hi_tech_rarity,0.24,0.27999999999999997,25,109.00000000000001,100,-0.1640497905579991
+1t-agents,One Trillion Agents Hackathon,agent,hi_desc_words,0.2,0.13,25,109.00000000000001,100,0.5558631704446593
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,scope_narrow,0.45454545454545453,0.05714285714285714,11,35.0,35,2.4282006222936996
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,scope_broad,0.0,0.05714285714285714,11,35.0,35,-0.5402395089722839
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,specific_problem,0.0,0.0,11,35.0,35,1.1271856611121658
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,agentic_impl,0.7272727272727273,0.42857142857142855,11,35.0,35,1.1668880572200642
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,agent_washing,0.0,0.05714285714285714,11,35.0,35,-0.5402395089722839
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,persistent_memory,0.2727272727272727,0.11428571428571428,11,35.0,35,1.0586069540544105
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,human_in_loop,0.09090909090909091,0.0,11,35.0,35,2.316769727986002
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,real_api,0.45454545454545453,0.5428571428571428,11,35.0,35,-0.3341081693263324
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,uses_sponsor_tech,1.0,0.8,11,35.0,35,1.8004931491968095
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,multimodal,0.6363636363636364,0.37142857142857144,11,35.0,35,1.0216512475319814
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,has_numeric_claims,0.2727272727272727,0.14285714285714285,11,35.0,35,0.8256753963740381
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,has_live_demo,0.09090909090909091,0.2571428571428571,11,35.0,35,-0.920057214669632
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,has_video,0.6363636363636364,0.4,11,35.0,35,0.9047299094730791
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,user_facing_ui,0.45454545454545453,0.37142857142857144,11,35.0,35,0.34377153910282454
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,hi_n_built_with,0.0,0.2571428571428571,11,35.0,35,-2.1096412815434684
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,hi_tech_rarity,0.36363636363636365,0.2,11,35.0,35,0.8241754429663495
+a2a-agents-hackathon,A2A - Agents Hackathon,agent,hi_desc_words,0.2727272727272727,0.11428571428571428,11,35.0,35,1.0586069540544105
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,scope_narrow,0.25,0.17857142857142858,8,28.0,28,0.4967408838842517
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,scope_broad,0.125,0.07142857142857142,8,28.0,28,0.7514160886839212
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,specific_problem,0.0,0.0,8,28.0,28,1.209837923778334
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,agentic_impl,0.125,0.32142857142857145,8,28.0,28,-0.8903152454708942
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,agent_washing,0.0,0.07142857142857142,8,28.0,28,-0.4723593429381948
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,persistent_memory,0.0,0.14285714285714285,8,28.0,28,-1.138617623281809
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,human_in_loop,0.0,0.03571428571428571,8,28.0,28,0.0755075525081451
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,real_api,0.625,0.6428571428571429,8,28.0,28,-0.11441035117774447
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,uses_sponsor_tech,0.75,0.14285714285714285,8,28.0,28,2.6501071658018436
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,multimodal,0.375,0.32142857142857145,8,28.0,28,0.26713754322014877
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,has_numeric_claims,0.25,0.25,8,28.0,28,0.09763846956391607
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,has_live_demo,0.125,0.25,8,28.0,28,-0.556287997842748
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,has_video,1.0,0.9642857142857143,8,28.0,28,-0.0755075525081454
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,user_facing_ui,0.75,0.5714285714285714,8,28.0,28,0.6778797084291569
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,hi_n_built_with,0.0,0.21428571428571427,8,28.0,28,-1.5915002117474328
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,hi_tech_rarity,0.0,0.17857142857142858,8,28.0,28,-1.380961015144528
+afore-agent-foundry,Afore x AI Valley: Agent Foundry,agent,hi_desc_words,0.125,0.14285714285714285,8,28.0,28,0.08515780834030677
+agent-verse,AgentVerse,agent,scope_narrow,0.2,0.047619047619047616,10,21.0,21,1.3911843464140825
+agent-verse,AgentVerse,agent,scope_broad,0.0,0.19047619047619047,10,21.0,21,-1.6863989535702286
+agent-verse,AgentVerse,agent,specific_problem,0.0,0.047619047619047616,10,21.0,21,-0.42956265968722485
+agent-verse,AgentVerse,agent,agentic_impl,0.6,0.23809523809523808,10,21.0,21,1.4663370687934272
+agent-verse,AgentVerse,agent,agent_washing,0.2,0.38095238095238093,10,21.0,21,-0.7611519096740027
+agent-verse,AgentVerse,agent,persistent_memory,0.1,0.0,10,21.0,21,1.9153734251952315
+agent-verse,AgentVerse,agent,human_in_loop,0.1,0.0,10,21.0,21,1.9153734251952315
+agent-verse,AgentVerse,agent,real_api,0.9,0.7619047619047619,10,21.0,21,0.7472144018302214
+agent-verse,AgentVerse,agent,uses_sponsor_tech,0.1,0.0,10,21.0,21,1.9153734251952315
+agent-verse,AgentVerse,agent,multimodal,0.2,0.23809523809523808,10,21.0,21,-0.1251631429540059
+agent-verse,AgentVerse,agent,has_numeric_claims,0.0,0.047619047619047616,10,21.0,21,-0.42956265968722485
+agent-verse,AgentVerse,agent,has_live_demo,0.0,0.09523809523809523,10,21.0,21,-0.9903987040278769
+agent-verse,AgentVerse,agent,has_video,1.0,1.0,10,21.0,21,-0.7166776779701395
+agent-verse,AgentVerse,agent,user_facing_ui,0.6,0.6666666666666666,10,21.0,21,-0.2915208487589465
+agent-verse,AgentVerse,agent,hi_n_built_with,0.3,0.19047619047619047,10,21.0,21,0.5959834321062977
+agent-verse,AgentVerse,agent,hi_tech_rarity,0.3,0.23809523809523808,10,21.0,21,0.336472236621213
+agent-verse,AgentVerse,agent,hi_desc_words,0.3,0.14285714285714285,10,21.0,21,0.9028677115420144
+agentforcehackathon,Agentforce Virtual Hackathon,agent,scope_narrow,0.0,0.13,3,218.00000000000003,100,-0.05980763842012314
+agentforcehackathon,Agentforce Virtual Hackathon,agent,scope_broad,0.0,0.09,3,218.00000000000003,100,0.34507713347554925
+agentforcehackathon,Agentforce Virtual Hackathon,agent,specific_problem,0.0,0.0,3,218.00000000000003,100,4.134023046040277
+agentforcehackathon,Agentforce Virtual Hackathon,agent,agentic_impl,0.0,0.13,3,218.00000000000003,100,-0.05980763842012314
+agentforcehackathon,Agentforce Virtual Hackathon,agent,agent_washing,0.6666666666666666,0.32999999999999996,3,218.00000000000003,100,1.2155018916765985
+agentforcehackathon,Agentforce Virtual Hackathon,agent,persistent_memory,0.0,0.06999999999999999,3,218.00000000000003,100,0.6110023132404848
+agentforcehackathon,Agentforce Virtual Hackathon,agent,human_in_loop,0.0,0.05,3,218.00000000000003,100,0.9560896468359703
+agentforcehackathon,Agentforce Virtual Hackathon,agent,real_api,0.6666666666666666,0.7100000000000001,3,218.00000000000003,100,-0.37990583005291656
+agentforcehackathon,Agentforce Virtual Hackathon,agent,uses_sponsor_tech,1.0,0.91,3,218.00000000000003,100,-0.34507713347554947
+agentforcehackathon,Agentforce Virtual Hackathon,agent,multimodal,0.0,0.23999999999999996,3,218.00000000000003,100,-0.7997285176874641
+agentforcehackathon,Agentforce Virtual Hackathon,agent,has_numeric_claims,0.0,0.09,3,218.00000000000003,100,0.34507713347554925
+agentforcehackathon,Agentforce Virtual Hackathon,agent,has_live_demo,0.6666666666666666,0.27999999999999997,3,218.00000000000003,100,1.4503097116284163
+agentforcehackathon,Agentforce Virtual Hackathon,agent,has_video,1.0,0.9800000000000001,3,218.00000000000003,100,-1.8396814197624127
+agentforcehackathon,Agentforce Virtual Hackathon,agent,user_facing_ui,0.0,0.26,3,218.00000000000003,100,-0.9056297295697854
+agentforcehackathon,Agentforce Virtual Hackathon,agent,hi_n_built_with,0.3333333333333333,0.17,3,218.00000000000003,100,1.0641597424333342
+agentforcehackathon,Agentforce Virtual Hackathon,agent,hi_tech_rarity,0.0,0.26,3,218.00000000000003,100,-0.9056297295697854
+agentforcehackathon,Agentforce Virtual Hackathon,agent,hi_desc_words,0.3333333333333333,0.15,3,218.00000000000003,100,1.2112953266913045
+agenthacks,AgentHacks 2025,agent,scope_narrow,0.13043478260869565,0.1875,23,32.0,32,-0.36231936155840927
+agenthacks,AgentHacks 2025,agent,scope_broad,0.043478260869565216,0.1875,23,32.0,32,-1.302707645011625
+agenthacks,AgentHacks 2025,agent,specific_problem,0.0,0.0625,23,32.0,32,-1.3487116499708478
+agenthacks,AgentHacks 2025,agent,agentic_impl,0.5217391304347826,0.15625,23,32.0,32,1.6928195213731514
+agenthacks,AgentHacks 2025,agent,agent_washing,0.0,0.09375,23,32.0,32,-1.7185203068596524
+agenthacks,AgentHacks 2025,agent,persistent_memory,0.43478260869565216,0.375,23,32.0,32,0.2433818135552008
+agenthacks,AgentHacks 2025,agent,human_in_loop,0.0,0.0,23,32.0,32,0.3242396681855784
+agenthacks,AgentHacks 2025,agent,real_api,0.782608695652174,0.59375,23,32.0,32,0.8452978597205367
+agenthacks,AgentHacks 2025,agent,uses_sponsor_tech,0.7391304347826086,0.28125,23,32.0,32,1.896107326571495
+agenthacks,AgentHacks 2025,agent,multimodal,0.43478260869565216,0.4375,23,32.0,32,-0.0076923456231557255
+agenthacks,AgentHacks 2025,agent,has_numeric_claims,0.08695652173913043,0.125,23,32.0,32,-0.3059355127611313
+agenthacks,AgentHacks 2025,agent,has_live_demo,0.21739130434782608,0.125,23,32.0,32,0.632804050652477
+agenthacks,AgentHacks 2025,agent,has_video,1.0,0.96875,23,32.0,32,0.8056251639866356
+agenthacks,AgentHacks 2025,agent,user_facing_ui,0.6521739130434783,0.90625,23,32.0,32,-1.5308534344214761
+agenthacks,AgentHacks 2025,agent,hi_n_built_with,0.21739130434782608,0.21875,23,32.0,32,0.010752791776261915
+agenthacks,AgentHacks 2025,agent,hi_tech_rarity,0.13043478260869565,0.28125,23,32.0,32,-0.8619532951053762
+agenthacks,AgentHacks 2025,agent,hi_desc_words,0.2608695652173913,0.1875,23,32.0,32,0.4149438520627081
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,scope_narrow,0.0,0.22033898305084745,3,59.0,59,-0.7091475219063866
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,scope_broad,0.6666666666666666,0.4067796610169492,3,59.0,59,0.8816852026966796
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,specific_problem,0.3333333333333333,0.03389830508474576,3,59.0,59,2.624668592163159
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,agentic_impl,0.6666666666666666,0.3389830508474576,3,59.0,59,1.1667014095287045
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,agent_washing,0.0,0.11864406779661017,3,59.0,59,0.0
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,persistent_memory,0.0,0.3389830508474576,3,59.0,59,-1.2900343632925995
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,human_in_loop,0.0,0.0847457627118644,3,59.0,59,0.34754246037545977
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,real_api,0.6666666666666666,0.6949152542372882,3,59.0,59,-0.2970970713863831
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,uses_sponsor_tech,0.6666666666666666,0.0847457627118644,3,59.0,59,2.8042782331967637
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,multimodal,0.3333333333333333,0.3220338983050847,3,59.0,59,0.22006188477680166
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,has_numeric_claims,0.0,0.11864406779661017,3,59.0,59,0.0
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,has_live_demo,0.6666666666666666,0.4915254237288136,3,59.0,59,0.5441620440335826
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,has_video,1.0,0.7288135593220338,3,59.0,59,0.9765095918672101
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,user_facing_ui,1.0,0.8813559322033898,3,59.0,59,2.2204460492503128e-16
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,hi_n_built_with,0.3333333333333333,0.2542372881355932,3,59.0,59,0.5438235414810029
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,hi_tech_rarity,0.3333333333333333,0.23728813559322035,3,59.0,59,0.6327380527643853
+agentic-ai-innovation-2026,Agentic AI Innovation Challenge 2026,agent,hi_desc_words,0.3333333333333333,0.0847457627118644,3,59.0,59,1.7826269856647825
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,scope_narrow,0.2,0.12999999999999998,15,876.0000000000001,100,0.6242679588482211
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,scope_broad,0.06666666666666667,0.04999999999999999,15,876.0000000000001,100,0.6650052148723196
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,specific_problem,0.0,0.009999999999999998,15,876.0000000000001,100,1.1062008774757912
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,agentic_impl,0.8666666666666667,0.7,15,876.0000000000001,100,0.8401868106774417
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,agent_washing,0.0,0.14999999999999997,15,876.0000000000001,100,-1.702512826648733
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,persistent_memory,0.3333333333333333,0.16999999999999998,15,876.0000000000001,100,0.9363356611629015
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,human_in_loop,0.06666666666666667,0.14999999999999997,15,876.0000000000001,100,-0.5372091634819511
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,real_api,0.8,0.84,15,876.0000000000001,100,-0.3823806618887907
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,uses_sponsor_tech,1.0,0.9199999999999999,15,876.0000000000001,100,0.9981293241354198
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,multimodal,0.8666666666666667,0.5499999999999999,15,876.0000000000001,100,1.4859586091641044
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,has_numeric_claims,0.5333333333333333,0.2799999999999999,15,876.0000000000001,100,1.0683807708053128
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,has_live_demo,0.9333333333333333,0.7,15,876.0000000000001,100,1.422471398425577
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,has_video,1.0,1.0,15,876.0000000000001,100,-4.035096680436088
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,user_facing_ui,0.3333333333333333,0.6799999999999998,15,876.0000000000001,100,-1.399455905129851
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,hi_n_built_with,0.13333333333333333,0.25999999999999995,15,876.0000000000001,100,-0.6418522635925737
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,hi_tech_rarity,0.26666666666666666,0.22999999999999995,15,876.0000000000001,100,0.2683039988718698
+agentic-cinema,Agentic Cinema: The Blockbuster Hackathon,agent,hi_desc_words,0.6,0.18,15,876.0000000000001,100,1.8933669752873155
+agentic-engineering-hack,Agentic Engineering Hack,agent,scope_narrow,0.125,0.1791044776119403,8,67.0,67,-0.11878353598996698
+agentic-engineering-hack,Agentic Engineering Hack,agent,scope_broad,0.0,0.1791044776119403,8,67.0,67,-1.3425589676120828
+agentic-engineering-hack,Agentic Engineering Hack,agent,specific_problem,0.0,0.014925373134328358,8,67.0,67,0.958523495497428
+agentic-engineering-hack,Agentic Engineering Hack,agent,agentic_impl,0.375,0.4925373134328358,8,67.0,67,-0.42257123853676387
+agentic-engineering-hack,Agentic Engineering Hack,agent,agent_washing,0.25,0.1791044776119403,8,67.0,67,0.5351429314166971
+agentic-engineering-hack,Agentic Engineering Hack,agent,persistent_memory,0.25,0.208955223880597,8,67.0,67,0.35002155944799596
+agentic-engineering-hack,Agentic Engineering Hack,agent,human_in_loop,0.25,0.1044776119402985,8,67.0,67,1.1322288994670946
+agentic-engineering-hack,Agentic Engineering Hack,agent,real_api,1.0,0.8656716417910447,8,67.0,67,1.0154783884249008
+agentic-engineering-hack,Agentic Engineering Hack,agent,uses_sponsor_tech,1.0,0.9253731343283582,8,67.0,67,0.4027948795522855
+agentic-engineering-hack,Agentic Engineering Hack,agent,multimodal,0.125,0.19402985074626866,8,67.0,67,-0.21392689620928568
+agentic-engineering-hack,Agentic Engineering Hack,agent,has_numeric_claims,0.75,0.3283582089552239,8,67.0,67,1.6597084617739666
+agentic-engineering-hack,Agentic Engineering Hack,agent,has_live_demo,0.25,0.22388059701492538,8,67.0,67,0.26446170064494073
+agentic-engineering-hack,Agentic Engineering Hack,agent,has_video,0.875,0.746268656716418,8,67.0,67,0.5496654570822544
+agentic-engineering-hack,Agentic Engineering Hack,agent,user_facing_ui,0.375,0.7014925373134329,8,67.0,67,-1.2922899486392903
+agentic-engineering-hack,Agentic Engineering Hack,agent,hi_n_built_with,0.125,0.16417910447761194,8,67.0,67,-0.017544309650909508
+agentic-engineering-hack,Agentic Engineering Hack,agent,hi_tech_rarity,0.0,0.23880597014925373,8,67.0,67,-1.6949919172930605
+agentic-engineering-hack,Agentic Engineering Hack,agent,hi_desc_words,0.25,0.19402985074626866,8,67.0,67,0.43999957119737826
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,scope_narrow,0.2857142857142857,0.11864406779661017,14,59.0,59,1.0986122886681098
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,scope_broad,0.14285714285714285,0.13559322033898305,14,59.0,59,0.19207773173931925
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,specific_problem,0.0,0.03389830508474576,14,59.0,59,-0.2318016140573243
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,agentic_impl,0.7142857142857143,0.4745762711864407,14,59.0,59,0.9473813189441862
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,agent_washing,0.07142857142857142,0.1864406779661017,14,59.0,59,-0.7580078147619863
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,persistent_memory,0.07142857142857142,0.23728813559322035,14,59.0,59,-1.0536609008058433
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,human_in_loop,0.0,0.1016949152542373,14,59.0,59,-1.2594163529861047
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,real_api,0.5,0.4406779661016949,14,59.0,59,0.23440070583884434
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,uses_sponsor_tech,0.8571428571428571,0.7796610169491526,14,59.0,59,0.3726752852851729
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,multimodal,0.42857142857142855,0.3389830508474576,14,59.0,59,0.3876117991680343
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,has_numeric_claims,0.0,0.2711864406779661,14,59.0,59,-2.3978952727983707
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,has_live_demo,0.14285714285714285,0.1864406779661017,14,59.0,59,-0.17022114985986708
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,has_video,0.7142857142857143,0.5932203389830508,14,59.0,59,0.4764382814565149
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,user_facing_ui,0.7142857142857143,0.5084745762711864,14,59.0,59,0.813961440119612
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,hi_n_built_with,0.2857142857142857,0.15254237288135594,14,59.0,59,0.8233836772876154
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,hi_tech_rarity,0.2857142857142857,0.2033898305084746,14,59.0,59,0.4877032063451365
+agentic-orchestration-hack,Agentic Orchestration Hack,agent,hi_desc_words,0.42857142857142855,0.13559322033898305,14,59.0,59,1.5332516575787403
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,scope_narrow,0.2857142857142857,0.1951219512195122,7,41.0,41,0.5830219149704797
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,scope_broad,0.14285714285714285,0.2682926829268293,7,41.0,41,-0.49095742054926544
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,specific_problem,0.0,0.024390243902439025,7,41.0,41,0.5877866649021191
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,agentic_impl,0.2857142857142857,0.21951219512195122,7,41.0,41,0.44149093036492637
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,agent_washing,0.0,0.21951219512195122,7,41.0,41,-1.4781019103730135
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,persistent_memory,0.0,0.1951219512195122,7,41.0,41,-1.33657092576746
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,human_in_loop,0.0,0.0,7,41.0,41,1.7107904066943878
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,real_api,0.2857142857142857,0.6097560975609756,7,41.0,41,-1.2237754316221157
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,uses_sponsor_tech,0.42857142857142855,0.4878048780487805,7,41.0,41,-0.20368637929165145
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,multimodal,0.42857142857142855,0.36585365853658536,7,41.0,41,0.2849902807860695
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,has_numeric_claims,0.2857142857142857,0.14634146341463414,7,41.0,41,0.9092731592155086
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,has_live_demo,0.8571428571428571,0.4878048780487805,7,41.0,41,1.5139651177826814
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,has_video,0.2857142857142857,0.2682926829268293,7,41.0,41,0.1869222878798915
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,user_facing_ui,0.7142857142857143,0.5609756097560976,7,41.0,41,0.5492276712984359
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,hi_n_built_with,0.2857142857142857,0.12195121951219512,7,41.0,41,1.1041068079857503
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,hi_tech_rarity,0.42857142857142855,0.17073170731707318,7,41.0,41,1.274741875214143
+agentic-rag-a-thon,Proving Ground: Agentic Startup RAG-a-thon,agent,hi_desc_words,0.14285714285714285,0.21951219512195122,7,41.0,41,-0.2363887780642304
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,scope_narrow,0.0,0.12000000000000005,3,301.99999999999994,100,0.03469704616147767
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,scope_broad,0.0,0.13000000000000003,3,301.99999999999994,100,-0.05570536725576854
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,specific_problem,0.0,0.010000000000000004,3,301.99999999999994,100,2.497676498697165
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,agentic_impl,1.0,0.8000000000000003,3,301.99999999999994,100,0.5657924598271502
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,agent_washing,0.0,0.05000000000000002,3,301.99999999999994,100,0.9676939103341196
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,persistent_memory,0.0,0.11000000000000004,3,301.99999999999994,100,0.1317504482535272
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,human_in_loop,0.6666666666666666,0.23000000000000007,3,301.99999999999994,100,1.714112086266768
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,real_api,1.0,0.6800000000000002,3,301.99999999999994,100,1.194867059874498
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,uses_sponsor_tech,1.0,0.8200000000000003,3,301.99999999999994,100,0.4367015315500431
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,multimodal,0.0,0.2500000000000001,3,301.99999999999994,100,-0.8516934718602425
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,has_numeric_claims,1.0,0.4700000000000002,3,301.99999999999994,100,2.065656995133818
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,has_live_demo,0.6666666666666666,0.6300000000000002,3,301.99999999999994,100,-0.01955103386982827
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,has_video,1.0,0.9899999999999999,3,301.99999999999994,100,-2.497676498697155
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,user_facing_ui,0.0,0.2400000000000001,3,301.99999999999994,100,-0.7979293183991801
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,hi_n_built_with,0.6666666666666666,0.20000000000000007,3,301.99999999999994,100,1.8909433129941517
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,hi_tech_rarity,0.0,0.25000000000000006,3,301.99999999999994,100,-0.851693471860242
+agents-assemble,Agents Assemble - The Healthcare AI Endgame,agent,hi_desc_words,1.0,0.15000000000000008,3,301.99999999999994,100,3.6714800502986376
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,scope_narrow,0.0,0.058823529411764705,6,34.0,34,0.0
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,scope_broad,0.3333333333333333,0.058823529411764705,6,34.0,34,1.9771626925594177
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,specific_problem,0.0,0.0,6,34.0,34,1.6691571471357227
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,agentic_impl,0.3333333333333333,0.29411764705882354,6,34.0,34,0.25951119548508444
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,agent_washing,0.5,0.14705882352941177,6,34.0,34,1.6796421711073488
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,persistent_memory,0.16666666666666666,0.029411764705882353,6,34.0,34,1.8067973465925955
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,human_in_loop,0.0,0.0,6,34.0,34,1.6691571471357227
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,real_api,0.6666666666666666,0.5294117647058824,6,34.0,34,0.47337631372437494
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,uses_sponsor_tech,1.0,0.7941176470588235,6,34.0,34,1.265666373331276
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,multimodal,0.6666666666666666,0.38235294117647056,6,34.0,34,1.0531499145913523
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,has_numeric_claims,0.3333333333333333,0.23529411764705882,6,34.0,34,0.5492919045937867
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,has_live_demo,0.16666666666666666,0.11764705882352941,6,34.0,34,0.614366302706831
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,has_video,0.8333333333333334,0.47058823529411764,6,34.0,34,1.4136933353080052
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,user_facing_ui,0.6666666666666666,0.47058823529411764,6,34.0,34,0.7021970160798632
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,hi_n_built_with,0.0,0.058823529411764705,6,34.0,34,0.0
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,hi_tech_rarity,0.3333333333333333,0.20588235294117646,6,34.0,34,0.7114963192281419
+agents-in-the-loop-2025,Agents In The Loop Hackathon - 2025,agent,hi_desc_words,0.0,0.23529411764705882,6,34.0,34,-1.427870787965631
+agentsforhumans,Agents for Humans Hackathon,agent,scope_narrow,0.3,0.2300000000000001,10,1029.0000000000005,100,0.44469158724122754
+agentsforhumans,Agents for Humans Hackathon,agent,scope_broad,0.1,0.11000000000000001,10,1029.0000000000005,100,0.2410525987285616
+agentsforhumans,Agents for Humans Hackathon,agent,specific_problem,0.0,0.020000000000000004,10,1029.0000000000005,100,0.8237885693914894
+agentsforhumans,Agents for Humans Hackathon,agent,agentic_impl,0.8,0.62,10,1029.0000000000005,100,0.734721679748724
+agentsforhumans,Agents for Humans Hackathon,agent,agent_washing,0.1,0.18000000000000005,10,1029.0000000000005,100,-0.3315826605176352
+agentsforhumans,Agents for Humans Hackathon,agent,persistent_memory,0.6,0.27,10,1029.0000000000005,100,1.3612147179108256
+agentsforhumans,Agents for Humans Hackathon,agent,human_in_loop,0.5,0.3900000000000001,10,1029.0000000000005,100,0.4468633284054364
+agentsforhumans,Agents for Humans Hackathon,agent,real_api,1.0,0.82,10,1029.0000000000005,100,1.5302784077427274
+agentsforhumans,Agents for Humans Hackathon,agent,uses_sponsor_tech,0.9,0.6299999999999999,10,1029.0000000000005,100,1.3141512955062498
+agentsforhumans,Agents for Humans Hackathon,agent,multimodal,0.7,0.23000000000000004,10,1029.0000000000005,100,1.9689716913350213
+agentsforhumans,Agents for Humans Hackathon,agent,has_numeric_claims,0.3,0.21000000000000005,10,1029.0000000000005,100,0.5610890699755071
+agentsforhumans,Agents for Humans Hackathon,agent,has_live_demo,1.0,0.4800000000000001,10,1029.0000000000005,100,3.1244873511440483
+agentsforhumans,Agents for Humans Hackathon,agent,has_video,1.0,0.99,10,1029.0000000000005,100,-1.5036408793932527
+agentsforhumans,Agents for Humans Hackathon,agent,user_facing_ui,0.5,0.5599999999999999,10,1029.0000000000005,100,-0.24092564609787046
+agentsforhumans,Agents for Humans Hackathon,agent,hi_n_built_with,0.4,0.24000000000000005,10,1029.0000000000005,100,0.7835713064075326
+agentsforhumans,Agents for Humans Hackathon,agent,hi_tech_rarity,0.0,0.18000000000000005,10,1029.0000000000005,100,-1.5302784077427274
+agentsforhumans,Agents for Humans Hackathon,agent,hi_desc_words,0.9,0.20000000000000004,10,1029.0000000000005,100,3.2303016563683276
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,scope_narrow,0.0,0.20689655172413793,6,29.0,29,-1.279751113213015
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,scope_broad,0.16666666666666666,0.13793103448275862,6,29.0,29,0.4353180712578454
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,specific_problem,0.0,0.0,6,29.0,29,1.5125880864441827
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,agentic_impl,0.5,0.3793103448275862,6,29.0,29,0.4754236967150748
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,agent_washing,0.3333333333333333,0.1724137931034483,6,29.0,29,0.9061383604101372
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,persistent_memory,0.3333333333333333,0.10344827586206896,6,29.0,29,1.4365950995946895
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,human_in_loop,0.3333333333333333,0.034482758620689655,6,29.0,29,2.3566523142643216
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,real_api,0.5,0.5862068965517241,6,29.0,29,-0.3364722366212129
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,uses_sponsor_tech,1.0,0.9310344827586207,6,29.0,29,0.16705408466316643
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,multimodal,0.6666666666666666,0.5517241379310345,6,29.0,29,0.3871159694399678
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,has_numeric_claims,0.0,0.20689655172413793,6,29.0,29,-1.279751113213015
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,has_live_demo,0.16666666666666666,0.41379310344827586,6,29.0,29,-0.962810747509048
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,has_video,0.6666666666666666,0.7241379310344828,6,29.0,29,-0.3402001067352272
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,user_facing_ui,0.5,0.6206896551724138,6,29.0,29,-0.4754236967150748
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,hi_n_built_with,0.3333333333333333,0.20689655172413793,6,29.0,29,0.6974115793464029
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,hi_tech_rarity,0.5,0.2413793103448276,6,29.0,29,1.0986122886681098
+agi-real,"AGI, Inc. x OpenAI x Lovable REAL Agent Challenge",agent,hi_desc_words,0.3333333333333333,0.10344827586206896,6,29.0,29,1.4365950995946895
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,scope_narrow,0.25,0.21428571428571427,4,42.0,42,0.41295577983732196
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,scope_broad,0.25,0.047619047619047616,4,42.0,42,1.9377133818511347
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,specific_problem,0.0,0.023809523809523808,4,42.0,42,1.123003741792269
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,agentic_impl,0.25,0.3333333333333333,4,42.0,42,-0.17154242253912738
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,agent_washing,0.25,0.023809523809523808,4,42.0,42,2.472930458741285
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,persistent_memory,0.25,0.23809523809523808,4,42.0,42,0.28256697178501045
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,human_in_loop,0.0,0.19047619047619047,4,42.0,42,-0.7963314167951762
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,real_api,0.0,0.5,4,42.0,42,-2.1972245773362196
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,uses_sponsor_tech,0.75,0.7857142857142857,4,42.0,42,-0.41295577983732185
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,multimodal,0.75,0.7619047619047619,4,42.0,42,-0.2825669717850104
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,has_numeric_claims,0.0,0.2857142857142857,4,42.0,42,-1.305226538031109
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,has_live_demo,0.25,0.5952380952380952,4,42.0,42,-1.2237754316221157
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,has_video,0.5,0.21428571428571427,4,42.0,42,1.2602536402245257
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,user_facing_ui,0.75,0.8095238095238095,4,42.0,42,-0.5535953001538395
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,hi_n_built_with,0.0,0.23809523809523808,4,42.0,42,-1.0673597451640053
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,hi_tech_rarity,0.5,0.21428571428571427,4,42.0,42,1.2602536402245257
+ahh-legion-health-atlas,Autonomous Healthcare Hackathon | Legion Health x Atlas,agent,hi_desc_words,0.0,0.21428571428571427,4,42.0,42,-0.9369709371116939
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,scope_narrow,0.6666666666666666,0.2,3,35.0,35,1.845826690498331
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,scope_broad,0.0,0.05714285714285714,3,35.0,35,0.6493445579015524
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,specific_problem,0.0,0.0,3,35.0,35,2.316769727986002
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,agentic_impl,0.0,0.02857142857142857,3,35.0,35,1.1895840668738364
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,agent_washing,0.0,0.02857142857142857,3,35.0,35,1.1895840668738364
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,persistent_memory,1.0,0.22857142857142856,3,35.0,35,3.120029990231568
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,human_in_loop,0.0,0.0,3,35.0,35,2.316769727986002
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,real_api,0.6666666666666666,0.4857142857142857,3,35.0,35,0.5663954749208016
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,uses_sponsor_tech,0.0,0.0,3,35.0,35,2.316769727986002
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,multimodal,0.6666666666666666,0.34285714285714286,3,35.0,35,1.1420974006078486
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,has_numeric_claims,0.0,0.05714285714285714,3,35.0,35,0.6493445579015524
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,has_live_demo,1.0,0.37142857142857144,3,35.0,35,2.456735772821304
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,has_video,1.0,1.0,3,35.0,35,-2.316769727986002
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,user_facing_ui,1.0,0.7428571428571429,3,35.0,35,0.920057214669632
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,hi_n_built_with,0.3333333333333333,0.2,3,35.0,35,0.8241754429663495
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,hi_tech_rarity,0.0,0.2857142857142857,3,35.0,35,-1.0586069540544105
+ai-agent-beginners-hackathon,AI Agent beginners Hackathon,agent,hi_desc_words,0.0,0.08571428571428572,3,35.0,35,0.28256697178501045
+ai-agent-infra,AI Agent & Infra Hackathon,agent,scope_narrow,0.14285714285714285,0.043478260869565216,7,23.0,23,1.241713132308783
+ai-agent-infra,AI Agent & Infra Hackathon,agent,scope_broad,0.2857142857142857,0.2608695652173913,7,23.0,23,0.20194134366360675
+ai-agent-infra,AI Agent & Infra Hackathon,agent,specific_problem,0.0,0.0,7,23.0,23,1.1420974006078486
+ai-agent-infra,AI Agent & Infra Hackathon,agent,agentic_impl,0.0,0.2608695652173913,7,23.0,23,-1.717651497074333
+ai-agent-infra,AI Agent & Infra Hackathon,agent,agent_washing,0.14285714285714285,0.21739130434782608,7,23.0,23,-0.2533144289475731
+ai-agent-infra,AI Agent & Infra Hackathon,agent,persistent_memory,0.2857142857142857,0.13043478260869565,7,23.0,23,0.9792045572847242
+ai-agent-infra,AI Agent & Infra Hackathon,agent,human_in_loop,0.0,0.043478260869565216,7,23.0,23,0.0
+ai-agent-infra,AI Agent & Infra Hackathon,agent,real_api,0.8571428571428571,0.7391304347826086,7,23.0,23,0.47593836476554985
+ai-agent-infra,AI Agent & Infra Hackathon,agent,uses_sponsor_tech,0.5714285714285714,0.6521739130434783,7,23.0,23,-0.349459432148024
+ai-agent-infra,AI Agent & Infra Hackathon,agent,multimodal,0.14285714285714285,0.30434782608695654,7,23.0,23,-0.6778797084291567
+ai-agent-infra,AI Agent & Infra Hackathon,agent,has_numeric_claims,0.14285714285714285,0.08695652173913043,7,23.0,23,0.685425134466035
+ai-agent-infra,AI Agent & Infra Hackathon,agent,has_live_demo,0.2857142857142857,0.2608695652173913,7,23.0,23,0.20194134366360675
+ai-agent-infra,AI Agent & Infra Hackathon,agent,has_video,1.0,1.0,7,23.0,23,-1.1420974006078484
+ai-agent-infra,AI Agent & Infra Hackathon,agent,user_facing_ui,0.7142857142857143,0.6086956521739131,7,23.0,23,0.3656005095442366
+ai-agent-infra,AI Agent & Infra Hackathon,agent,hi_n_built_with,0.42857142857142855,0.2608695652173913,7,23.0,23,0.7390842757469709
+ai-agent-infra,AI Agent & Infra Hackathon,agent,hi_tech_rarity,0.14285714285714285,0.2608695652173913,7,23.0,23,-0.47593836476555
+ai-agent-infra,AI Agent & Infra Hackathon,agent,hi_desc_words,0.2857142857142857,0.17391304347826086,7,23.0,23,0.6778797084291568
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,scope_narrow,0.35714285714285715,0.2,14,25.0,25,0.7691330875378674
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,scope_broad,0.0,0.24,14,25.0,25,-2.268683541318364
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,specific_problem,0.0,0.0,14,25.0,25,0.5645298027378517
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,agentic_impl,0.0,0.28,14,25.0,25,-2.46442811844446
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,agent_washing,0.42857142857142855,0.2,14,25.0,25,1.0474128073112579
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,persistent_memory,0.14285714285714285,0.2,14,25.0,25,-0.29376111852816306
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,human_in_loop,0.07142857142857142,0.0,14,25.0,25,1.7346010553881064
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,real_api,0.8571428571428571,0.76,14,25.0,25,0.5108256237659903
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,uses_sponsor_tech,0.9285714285714286,0.84,14,25.0,25,0.633249038978877
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,multimodal,0.5714285714285714,0.6,14,25.0,25,-0.121200780167044
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,has_numeric_claims,0.07142857142857142,0.12,14,25.0,25,-0.33647223662121306
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,has_live_demo,0.35714285714285715,0.36,14,25.0,25,0.005524875931969807
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,has_video,0.35714285714285715,0.32,14,25.0,25,0.17559101106512767
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,user_facing_ui,0.42857142857142855,0.44,14,25.0,25,-0.03646237253735496
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,hi_n_built_with,0.35714285714285715,0.28,14,25.0,25,0.35632400517394447
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,hi_tech_rarity,0.14285714285714285,0.24,14,25.0,25,-0.5108256237659905
+ai-agents-hackathon-gtc,AI Agents Hackathon,agent,hi_desc_words,0.14285714285714285,0.12,14,25.0,25,0.25131442828090617
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,scope_narrow,0.0,0.043478260869565216,3,23.0,23,0.7621400520468967
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,scope_broad,0.0,0.30434782608695654,3,23.0,23,-1.157452788691043
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,specific_problem,0.0,0.043478260869565216,3,23.0,23,0.7621400520468967
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,agentic_impl,0.0,0.13043478260869565,3,23.0,23,-0.1782482314063189
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,agent_washing,0.0,0.0,3,23.0,23,1.9042374526547452
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,persistent_memory,0.0,0.0,3,23.0,23,1.9042374526547452
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,human_in_loop,0.0,0.043478260869565216,3,23.0,23,0.7621400520468967
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,real_api,1.0,0.6956521739130435,3,23.0,23,1.157452788691043
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,uses_sponsor_tech,0.6666666666666666,0.6521739130434783,3,23.0,23,-0.0899482366629394
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,multimodal,0.6666666666666666,0.391304347826087,3,23.0,23,0.9336824745860244
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,has_numeric_claims,0.6666666666666666,0.2608695652173913,3,23.0,23,1.5012243277938677
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,has_live_demo,1.0,0.43478260869565216,3,23.0,23,2.1972245773362196
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,has_video,1.0,0.9565217391304348,3,23.0,23,-0.7621400520468973
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,user_facing_ui,0.6666666666666666,0.8260869565217391,3,23.0,23,-0.9555114450274363
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,hi_n_built_with,0.3333333333333333,0.2608695652173913,3,23.0,23,0.47957308026188616
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,hi_tech_rarity,0.6666666666666666,0.2608695652173913,3,23.0,23,1.5012243277938677
+ai-smart-city-hackathon-2026,AI Autonomous Smart City Hackathon 2026,agent,hi_desc_words,0.6666666666666666,0.21739130434782608,3,23.0,23,1.7238482636118446
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,scope_narrow,0.0,0.391304347826087,3,23.0,23,-1.5230532982352798
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,scope_broad,0.0,0.2608695652173913,3,23.0,23,-0.9555114450274365
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,specific_problem,0.0,0.13043478260869565,3,23.0,23,-0.1782482314063189
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,agentic_impl,0.3333333333333333,0.34782608695652173,3,23.0,23,0.08994823666293958
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,agent_washing,0.3333333333333333,0.17391304347826086,3,23.0,23,0.9555114450274362
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,persistent_memory,0.6666666666666666,0.391304347826087,3,23.0,23,0.9336824745860244
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,human_in_loop,0.3333333333333333,0.13043478260869565,3,23.0,23,1.2568362938830038
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,real_api,1.0,0.782608695652174,3,23.0,23,0.7328875092094592
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,uses_sponsor_tech,0.0,0.043478260869565216,3,23.0,23,0.7621400520468967
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,multimodal,0.3333333333333333,0.21739130434782608,3,23.0,23,0.7021970160798632
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,has_numeric_claims,0.3333333333333333,0.08695652173913043,3,23.0,23,1.6409365794934714
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,has_live_demo,0.6666666666666666,0.6086956521739131,3,23.0,23,0.08796877294595701
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,has_video,1.0,1.0,3,23.0,23,-1.9042374526547454
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,user_facing_ui,0.6666666666666666,0.6956521739130435,3,23.0,23,-0.2776317365982795
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,hi_n_built_with,0.0,0.30434782608695654,3,23.0,23,-1.157452788691043
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,hi_tech_rarity,0.0,0.13043478260869565,3,23.0,23,-0.1782482314063189
+aic-ic-2026,AIC Internal Competition -2026 (Agentic AI) ,agent,hi_desc_words,0.6666666666666666,0.17391304347826086,3,23.0,23,1.9771626925594177
+airia-hackathon,Airia AI Agents Hackathon,agent,scope_narrow,0.5,0.18556701030927839,6,139.67999999999998,97,1.4643552542021367
+airia-hackathon,Airia AI Agents Hackathon,agent,scope_broad,0.0,0.10309278350515466,6,139.67999999999998,97,-0.4317762212975931
+airia-hackathon,Airia AI Agents Hackathon,agent,specific_problem,0.16666666666666666,0.010309278350515465,6,139.67999999999998,97,2.9706307207516573
+airia-hackathon,Airia AI Agents Hackathon,agent,agentic_impl,0.6666666666666666,0.5463917525773196,6,139.67999999999998,97,0.403014829270996
+airia-hackathon,Airia AI Agents Hackathon,agent,agent_washing,0.16666666666666666,0.05154639175257733,6,139.67999999999998,97,1.5496954279844095
+airia-hackathon,Airia AI Agents Hackathon,agent,persistent_memory,0.3333333333333333,0.19587628865979384,6,139.67999999999998,97,0.8108149950580515
+airia-hackathon,Airia AI Agents Hackathon,agent,human_in_loop,0.5,0.2577319587628866,6,139.67999999999998,97,1.0488079117285996
+airia-hackathon,Airia AI Agents Hackathon,agent,real_api,0.8333333333333334,0.6494845360824743,6,139.67999999999998,97,0.6871730749399768
+airia-hackathon,Airia AI Agents Hackathon,agent,uses_sponsor_tech,1.0,0.5154639175257733,6,139.67999999999998,97,2.503514062310664
+airia-hackathon,Airia AI Agents Hackathon,agent,multimodal,0.16666666666666666,0.3195876288659794,6,139.67999999999998,97,-0.5495067475578349
+airia-hackathon,Airia AI Agents Hackathon,agent,has_numeric_claims,0.6666666666666666,0.2577319587628866,6,139.67999999999998,97,1.6365945766307186
+airia-hackathon,Airia AI Agents Hackathon,agent,has_live_demo,0.8333333333333334,0.5257731958762887,6,139.67999999999998,97,1.196833503945003
+airia-hackathon,Airia AI Agents Hackathon,agent,has_video,1.0,0.9896907216494844,6,139.67999999999998,97,-1.7049643474203682
+airia-hackathon,Airia AI Agents Hackathon,agent,user_facing_ui,0.5,0.6494845360824741,6,139.67999999999998,97,-0.6121099091902839
+airia-hackathon,Airia AI Agents Hackathon,agent,hi_n_built_with,0.16666666666666666,0.2474226804123712,6,139.67999999999998,97,-0.19649611634456265
+airia-hackathon,Airia AI Agents Hackathon,agent,hi_tech_rarity,0.3333333333333333,0.21649484536082478,6,139.67999999999998,97,0.6865833594199454
+airia-hackathon,Airia AI Agents Hackathon,agent,hi_desc_words,0.5,0.154639175257732,6,139.67999999999998,97,1.6800102297555144
+allthingsagentichackathon,All Things Agentic Hackathon,agent,scope_narrow,0.2727272727272727,0.18000000000000002,11,1811.0000000000002,100,0.627848272193887
+allthingsagentichackathon,All Things Agentic Hackathon,agent,scope_broad,0.09090909090909091,0.16999999999999998,11,1811.0000000000002,100,-0.36157304614234703
+allthingsagentichackathon,All Things Agentic Hackathon,agent,specific_problem,0.0,0.04,11,1811.0000000000002,100,0.03596861503709264
+allthingsagentichackathon,All Things Agentic Hackathon,agent,agentic_impl,1.0,0.7,11,1811.0000000000002,100,2.2887218968615892
+allthingsagentichackathon,All Things Agentic Hackathon,agent,agent_washing,0.0,0.11,11,1811.0000000000002,100,-1.0469497225790796
+allthingsagentichackathon,All Things Agentic Hackathon,agent,persistent_memory,0.7272727272727273,0.42999999999999994,11,1811.0000000000002,100,1.1689967342473886
+allthingsagentichackathon,All Things Agentic Hackathon,agent,human_in_loop,0.36363636363636365,0.25,11,1811.0000000000002,100,0.5870509650344681
+allthingsagentichackathon,All Things Agentic Hackathon,agent,real_api,0.7272727272727273,0.7299999999999998,11,1811.0000000000002,100,-0.10667547971942506
+allthingsagentichackathon,All Things Agentic Hackathon,agent,uses_sponsor_tech,0.7272727272727273,0.5799999999999998,11,1811.0000000000002,100,0.5647110403009207
+allthingsagentichackathon,All Things Agentic Hackathon,agent,multimodal,1.0,0.6399999999999999,11,1811.0000000000002,100,2.5604653968360753
+allthingsagentichackathon,All Things Agentic Hackathon,agent,has_numeric_claims,0.36363636363636365,0.28,11,1811.0000000000002,100,0.43303381879089486
+allthingsagentichackathon,All Things Agentic Hackathon,agent,has_live_demo,0.7272727272727273,0.6799999999999998,11,1811.0000000000002,100,0.1339878705100105
+allthingsagentichackathon,All Things Agentic Hackathon,agent,has_video,1.0,0.9900000000000001,11,1811.0000000000002,100,-1.43266967591821
+allthingsagentichackathon,All Things Agentic Hackathon,agent,user_facing_ui,0.36363636363636365,0.6099999999999998,11,1811.0000000000002,100,-0.9578826728388582
+allthingsagentichackathon,All Things Agentic Hackathon,agent,hi_n_built_with,0.5454545454545454,0.28,11,1811.0000000000002,100,1.1109135272200519
+allthingsagentichackathon,All Things Agentic Hackathon,agent,hi_tech_rarity,0.36363636363636365,0.21000000000000002,11,1811.0000000000002,100,0.8131353581838419
+allthingsagentichackathon,All Things Agentic Hackathon,agent,hi_desc_words,0.45454545454545453,0.17,11,1811.0000000000002,100,1.4172830182497997
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,scope_narrow,0.25,0.12121212121212122,4,99.0,99,1.0986122886681098
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,scope_broad,0.25,0.0707070707070707,4,99.0,99,1.665007763588911
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,specific_problem,0.0,0.010101010101010102,4,99.0,99,1.9873668627336594
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,agentic_impl,0.5,0.29292929292929293,4,99.0,99,0.8712224464724487
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,agent_washing,0.0,0.18181818181818182,4,99.0,99,-0.7143922891736816
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,persistent_memory,0.25,0.23232323232323232,4,99.0,99,0.3329924592951731
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,human_in_loop,0.0,0.0,4,99.0,99,3.096080247388273
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,real_api,0.5,0.8282828282828283,4,99.0,99,-1.550597412411167
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,uses_sponsor_tech,0.75,0.8686868686868687,4,99.0,99,-1.0101568681062465
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,multimodal,0.25,0.20202020202020202,4,99.0,99,0.50803427512872
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,has_numeric_claims,0.0,0.0707070707070707,4,99.0,99,0.3150810466398953
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,has_live_demo,0.0,0.2222222222222222,4,99.0,99,-0.9604619501872925
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,has_video,1.0,1.0,4,99.0,99,-3.096080247388273
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,user_facing_ui,0.75,0.5252525252525253,4,99.0,99,0.7472144018302209
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,hi_n_built_with,0.25,0.13131313131313133,4,99.0,99,1.0101568681062458
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,hi_tech_rarity,0.25,0.21212121212121213,4,99.0,99,0.447747829267542
+arangodbhackathon,Building the Next-Gen Agentic App with GraphRAG & NVIDIA cuGraph,agent,hi_desc_words,0.25,0.08080808080808081,4,99.0,99,1.528974948398001
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,scope_narrow,0.6666666666666666,0.17,3,307.0,100,2.0888784326295124
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,scope_broad,0.0,0.23000000000000004,3,307.0,100,-0.7425422245807046
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,specific_problem,0.0,0.05,3,307.0,100,0.968187719621843
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,agentic_impl,1.0,0.5300000000000001,3,307.0,100,1.8261568506860386
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,agent_washing,0.0,0.22999999999999995,3,307.0,100,-0.7425422245807043
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,persistent_memory,0.0,0.18000000000000002,3,307.0,100,-0.4365859002707765
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,human_in_loop,0.3333333333333333,0.33999999999999997,3,307.0,100,0.15015447417498792
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,real_api,1.0,0.9299999999999999,3,307.0,100,-0.6195288216215711
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,uses_sponsor_tech,1.0,0.8999999999999998,3,307.0,100,-0.2369669798727623
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,multimodal,0.3333333333333333,0.24000000000000002,3,307.0,100,0.6372313927512372
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,has_numeric_claims,0.6666666666666666,0.18000000000000002,3,307.0,100,2.0201498725505274
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,has_live_demo,0.3333333333333333,0.64,3,307.0,100,-1.084217459245532
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,has_video,1.0,0.99,3,307.0,100,-2.4999654308179986
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,user_facing_ui,0.6666666666666666,0.81,3,307.0,100,-0.9326578417913145
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,hi_n_built_with,0.3333333333333333,0.12000000000000001,3,307.0,100,1.4699726587687922
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,hi_tech_rarity,0.3333333333333333,0.22999999999999995,3,307.0,100,0.6925423007086183
+authorizedtoact,Authorized to Act: Auth0 for AI Agents,agent,hi_desc_words,0.6666666666666666,0.15000000000000002,3,307.0,100,2.236541680677054
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,scope_narrow,0.3333333333333333,0.13953488372093023,18,86.0,86,1.1311440136705941
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,scope_broad,0.05555555555555555,0.06976744186046512,18,86.0,86,0.05971923470162228
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,specific_problem,0.0,0.011627906976744186,18,86.0,86,0.43213335519032586
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,agentic_impl,0.6111111111111112,0.47674418604651164,18,86.0,86,0.5194629135471918
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,agent_washing,0.05555555555555555,0.13953488372093023,18,86.0,86,-0.6716652917440458
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,persistent_memory,0.6111111111111112,0.32558139534883723,18,86.0,86,1.1465666817901456
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,human_in_loop,0.05555555555555555,0.05813953488372093,18,86.0,86,0.23911915518708787
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,real_api,0.8333333333333334,0.7906976744186046,18,86.0,86,0.17901404224593281
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,uses_sponsor_tech,0.9444444444444444,0.8837209302325582,18,86.0,86,0.4708202891522909
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,multimodal,0.7222222222222222,0.5348837209302325,18,86.0,86,0.7597912547251418
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,has_numeric_claims,0.3333333333333333,0.26744186046511625,18,86.0,86,0.34011301734186866
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,has_live_demo,0.16666666666666666,0.19767441860465115,18,86.0,86,-0.10895118378855478
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,has_video,0.8888888888888888,0.6511627906976745,18,86.0,86,1.27055569449335
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,user_facing_ui,0.5555555555555556,0.4418604651162791,18,86.0,86,0.44221465031690604
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,hi_n_built_with,0.3333333333333333,0.16279069767441862,18,86.0,86,0.955511445027436
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,hi_tech_rarity,0.2222222222222222,0.22093023255813954,18,86.0,86,0.0716418796585286
+autonomous-agents-hackathon,Autonomous Agents Hackathon,agent,hi_desc_words,0.2222222222222222,0.16279069767441862,18,86.0,86,0.4393666597838457
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,scope_narrow,0.0,0.24000000000000002,7,602.0,100,-1.557733151691911
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,scope_broad,0.14285714285714285,0.16,7,602.0,100,0.18770168395043568
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,specific_problem,0.14285714285714285,0.01,7,602.0,100,3.049834267325183
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,agentic_impl,0.8571428571428571,0.52,7,602.0,100,1.3864272433625002
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,agent_washing,0.0,0.14,7,602.0,100,-0.8977100045064519
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,persistent_memory,0.2857142857142857,0.29000000000000004,7,602.0,100,0.10523588953602983
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,human_in_loop,0.2857142857142857,0.05,7,602.0,100,2.1403806783596906
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,real_api,0.7142857142857143,0.69,7,602.0,100,-0.01018927446957553
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,uses_sponsor_tech,1.0,0.8100000000000002,7,602.0,100,1.2613770291384843
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,multimodal,0.5714285714285714,0.26,7,602.0,100,1.2952153504760537
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,has_numeric_claims,0.7142857142857143,0.22,7,602.0,100,2.051419807881617
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,has_live_demo,0.42857142857142855,0.46,7,602.0,100,-0.09123882443568619
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,has_video,1.0,0.99,7,602.0,100,-1.8081211350163995
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,user_facing_ui,0.2857142857142857,0.51,7,602.0,100,-0.8283963334856607
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,hi_n_built_with,0.0,0.16,7,602.0,100,-1.0540114483583474
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,hi_tech_rarity,0.14285714285714285,0.23,7,602.0,100,-0.26055243531907035
+aws-agent-hackathon,AWS AI Agent Global Hackathon,agent,hi_desc_words,0.42857142857142855,0.18,7,602.0,100,1.2614417965602553
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,scope_narrow,0.2,0.20833333333333334,5,48.0,48,0.20067069546215124
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,scope_broad,0.2,0.20833333333333334,5,48.0,48,0.20067069546215124
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,specific_problem,0.2,0.041666666666666664,5,48.0,48,1.8245492920510458
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,agentic_impl,0.4,0.375,5,48.0,48,0.16348371490787394
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,agent_washing,0.0,0.1875,5,48.0,48,-0.9728863994977894
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,persistent_memory,0.4,0.08333333333333333,5,48.0,48,1.9549395557747076
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,human_in_loop,0.0,0.020833333333333332,5,48.0,48,1.0573693301340605
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,real_api,0.4,0.6666666666666666,5,48.0,48,-1.0143519450503697
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,uses_sponsor_tech,1.0,0.6875,5,48.0,48,1.6271898578925508
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,multimodal,0.4,0.25,5,48.0,48,0.7351113796589775
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,has_numeric_claims,0.4,0.1875,5,48.0,48,1.0885366366793683
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,has_live_demo,0.2,0.2708333333333333,5,48.0,48,-0.13176927763112334
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,has_video,1.0,0.4583333333333333,5,48.0,48,2.5615246965801726
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,user_facing_ui,0.6,0.4583333333333333,5,48.0,48,0.500101660403015
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,hi_n_built_with,0.2,0.14583333333333334,5,48.0,48,0.6121781180262781
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,hi_tech_rarity,0.4,0.22916666666666666,5,48.0,48,0.8455216609859478
+aws-agentic-ai-hackathon,AWS AI Agents Hackathon,agent,hi_desc_words,0.2,0.20833333333333334,5,48.0,48,0.20067069546215124
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,scope_narrow,0.5,0.20999999999999994,4,137.00000000000006,100,1.3123046443058641
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,scope_broad,0.0,0.17999999999999997,4,137.00000000000006,100,-0.6965091230346635
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,specific_problem,0.0,0.02999999999999999,4,137.00000000000006,100,1.1678247338081764
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,agentic_impl,0.5,0.5999999999999999,4,137.00000000000006,100,-0.40244669350135603
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,agent_washing,0.0,0.13999999999999993,4,137.00000000000006,100,-0.4034346505577818
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,persistent_memory,0.25,0.3499999999999998,4,137.00000000000006,100,-0.2330330702172574
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,human_in_loop,0.5,0.2899999999999999,4,137.00000000000006,100,0.8880047955558834
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,real_api,0.5,0.6699999999999998,4,137.00000000000006,100,-0.7026187009338315
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,uses_sponsor_tech,1.0,0.9699999999999999,4,137.00000000000006,100,-1.167824733808172
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,multimodal,0.75,0.5699999999999998,4,137.00000000000006,100,0.5675159578767709
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,has_numeric_claims,0.0,0.37999999999999984,4,137.00000000000006,100,-1.7113655763006894
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,has_live_demo,0.75,0.6399999999999999,4,137.00000000000006,100,0.27633419029144696
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,has_video,1.0,1.0,4,137.00000000000006,100,-3.419546520330352
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,user_facing_ui,1.0,0.5299999999999999,4,137.00000000000006,100,2.0779529496640725
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,hi_n_built_with,1.0,0.2999999999999999,4,137.00000000000006,100,3.0376306116855023
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,hi_tech_rarity,0.25,0.2499999999999999,4,137.00000000000006,100,0.24167579944313797
+aws-cds-partner,AWS Communication Developer Services (CDS) Agentic AI Partner Hackathon,agent,hi_desc_words,0.25,0.22999999999999993,4,137.00000000000006,100,0.3499985356701884
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,scope_narrow,0.15,0.058823529411764705,20,34.0,34,0.9555114450274363
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,scope_broad,0.1,0.14705882352941177,20,34.0,34,-0.3218378291027751
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,specific_problem,0.0,0.029411764705882353,20,34.0,34,-0.6074917359814513
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,agentic_impl,0.35,0.4411764705882353,20,34.0,34,-0.35821222325761876
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,agent_washing,0.1,0.17647058823529413,20,34.0,34,-0.5233780898371105
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,persistent_memory,0.05,0.058823529411764705,20,34.0,34,0.0
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,human_in_loop,0.05,0.0,20,34.0,34,1.6691571471357227
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,real_api,0.75,0.6764705882352942,20,34.0,34,0.32143854590586685
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,uses_sponsor_tech,0.95,0.9117647058823529,20,34.0,34,0.367724780125317
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,multimodal,0.5,0.47058823529411764,20,34.0,34,0.11441035117774431
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,has_numeric_claims,0.05,0.058823529411764705,20,34.0,34,0.0
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,has_live_demo,0.15,0.29411764705882354,20,34.0,34,-0.7621400520468968
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,has_video,0.75,0.5882352941176471,20,34.0,34,0.689815694968942
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,user_facing_ui,0.5,0.38235294117647056,20,34.0,34,0.4653632496892333
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,hi_n_built_with,0.15,0.11764705882352941,20,34.0,34,0.30421137440299156
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,hi_tech_rarity,0.35,0.2647058823529412,20,34.0,34,0.3995999886557663
+aws-mcp-agents-hackathon,AWS MCP Agents Hackathon,agent,hi_desc_words,0.25,0.20588235294117646,20,34.0,34,0.2631910524434853
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,scope_narrow,0.0,0.07407407407407407,4,54.0,54,0.22067136216882066
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,scope_broad,0.25,0.1111111111111111,4,54.0,54,1.1624637606546424
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,specific_problem,0.0,0.0,4,54.0,54,2.4941233048929243
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,agentic_impl,0.25,0.2777777777777778,4,54.0,54,0.08816278759467168
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,agent_washing,0.25,0.037037037037037035,4,54.0,54,2.1972245773362196
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,persistent_memory,0.0,0.07407407407407407,4,54.0,54,0.22067136216882066
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,human_in_loop,0.0,0.0,4,54.0,54,2.4941233048929243
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,real_api,1.0,0.8148148148148148,4,54.0,54,0.7531106453275028
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,uses_sponsor_tech,1.0,0.9444444444444444,4,54.0,54,-0.4915942618381026
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,multimodal,0.25,0.16666666666666666,4,54.0,54,0.7191226669632058
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,has_numeric_claims,0.0,0.05555555555555555,4,54.0,54,0.49159426183810306
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,has_live_demo,0.0,0.25925925925925924,4,54.0,54,-1.1700712526502546
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,has_video,1.0,0.9814814814814815,4,54.0,54,-1.3769919684575782
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,user_facing_ui,1.0,0.6481481481481481,4,54.0,54,1.5981063464245504
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,hi_n_built_with,0.0,0.25925925925925924,4,54.0,54,-1.1700712526502546
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,hi_tech_rarity,0.0,0.18518518518518517,4,54.0,54,-0.7531106453275026
+bunq-hackathon,Hackthon 6.0 bunq AI Agents,finance,hi_desc_words,0.5,0.14814814814814814,4,54.0,54,1.6993861490970399
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,scope_narrow,0.0,0.16666666666666666,3,108.0,108,-0.3583310304337121
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,scope_broad,0.0,0.12037037037037036,3,108.0,108,0.010526412986987383
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,specific_problem,0.0,0.046296296296296294,3,108.0,108,0.9889133714116852
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,agentic_impl,0.0,0.25925925925925924,3,108.0,108,-0.9075570519054005
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,agent_washing,0.0,0.027777777777777776,3,108.0,108,1.4600378353654397
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,persistent_memory,0.3333333333333333,0.18518518518518517,3,108.0,108,0.9517520421035307
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,human_in_loop,0.0,0.05555555555555555,3,108.0,108,0.8121504726215582
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,real_api,1.0,0.9074074074074074,3,108.0,108,-0.29277114195925263
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,uses_sponsor_tech,1.0,0.9444444444444444,3,108.0,108,-0.8121504726215577
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,multimodal,1.0,0.8055555555555556,3,108.0,108,0.5423242908253614
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,has_numeric_claims,0.0,0.26851851851851855,3,108.0,108,-0.9545433907408014
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,has_live_demo,0.0,0.25925925925925924,3,108.0,108,-0.9075570519054005
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,has_video,1.0,0.9907407407407407,3,108.0,108,-2.3261155904042368
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,user_facing_ui,1.0,0.7129629629629629,3,108.0,108,1.0456197585275997
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,hi_n_built_with,0.3333333333333333,0.2222222222222222,3,108.0,108,0.7272527930464562
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,hi_tech_rarity,0.0,0.23148148148148148,3,108.0,108,-0.7597419693628841
+bunq-hackathon-7-0,bunq Hackathon 7.0 - Multimodal AI,finance,hi_desc_words,0.3333333333333333,0.21296296296296297,3,108.0,108,0.7806903310266107
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,scope_narrow,0.3333333333333333,0.17000000000000004,3,439.99999999999994,100,1.0695075665834965
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,scope_broad,0.0,0.16000000000000006,3,439.99999999999994,100,-0.29340734320128525
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,specific_problem,0.0,0.020000000000000007,3,439.99999999999994,100,1.8918063533469078
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,agentic_impl,0.3333333333333333,0.7100000000000002,3,439.99999999999994,100,-1.4038980655381395
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,agent_washing,0.6666666666666666,0.13000000000000006,3,439.99999999999994,100,2.4043864226384457
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,persistent_memory,0.6666666666666666,0.9000000000000001,3,439.99999999999994,100,-1.6763612281367188
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,human_in_loop,0.3333333333333333,0.12000000000000004,3,439.99999999999994,100,1.4734698897390934
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,real_api,0.3333333333333333,0.6900000000000002,3,439.99999999999994,100,-1.3089314861549073
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,uses_sponsor_tech,1.0,0.9300000000000003,3,439.99999999999994,100,-0.6258969379514085
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,multimodal,0.0,0.13000000000000003,3,439.99999999999994,100,-0.05234935018285806
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,has_numeric_claims,0.6666666666666666,0.30000000000000016,3,439.99999999999994,100,1.3559648216851554
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,has_live_demo,1.0,0.5900000000000003,3,439.99999999999994,100,1.5827883690019557
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,has_video,1.0,0.9899999999999999,3,439.99999999999994,100,-2.5427262206768155
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,user_facing_ui,0.6666666666666666,0.5400000000000004,3,439.99999999999994,100,0.35084811710494107
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,hi_n_built_with,1.0,0.2300000000000001,3,439.99999999999994,100,3.1507675177909826
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,hi_tech_rarity,0.3333333333333333,0.30000000000000016,3,439.99999999999994,100,0.334313574153174
+cockroachdb-ai,CockroachDB × AWS Hackathon - Build with Agentic Memory,agent,hi_desc_words,0.6666666666666666,0.15000000000000005,3,439.99999999999994,100,2.239215479061456
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,scope_narrow,0.3333333333333333,0.2100000000000001,3,118.99999999999996,100,0.7995938068529496
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,scope_broad,0.0,0.09000000000000002,3,118.99999999999996,100,0.32670303229360903
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,specific_problem,0.0,0.010000000000000004,3,118.99999999999996,100,2.302669620275276
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,agentic_impl,0.0,0.24000000000000005,3,118.99999999999996,100,-0.8050728588005858
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,agent_washing,0.0,0.020000000000000007,3,118.99999999999996,100,1.7594986070098333
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,persistent_memory,0.0,0.05000000000000001,3,118.99999999999996,100,0.9222529886885728
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,human_in_loop,0.3333333333333333,0.19000000000000006,3,118.99999999999996,100,0.9224852663446322
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,real_api,1.0,0.9299999999999999,3,118.99999999999996,100,-0.586995397574341
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,uses_sponsor_tech,1.0,0.96,3,118.99999999999996,100,-1.1366275233687924
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,multimodal,0.0,0.11000000000000004,3,118.99999999999996,100,0.11205518023527394
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,has_numeric_claims,0.0,0.31000000000000005,3,118.99999999999996,100,-1.153182699469922
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,has_live_demo,0.3333333333333333,0.77,3,118.99999999999996,100,-1.7064754053929747
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,has_video,0.3333333333333333,0.2300000000000001,3,118.99999999999996,100,0.6848241578609925
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,user_facing_ui,1.0,0.67,3,118.99999999999996,100,1.2441254985093477
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,hi_n_built_with,0.6666666666666666,0.16000000000000006,3,118.99999999999996,100,2.1481216154732525
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,hi_tech_rarity,0.3333333333333333,0.2200000000000001,3,118.99999999999996,100,0.7412946023398148
+dais-for-good-2026,Databricks Apps & Agents for Good Hackathon 2026,agent,hi_desc_words,0.0,0.18000000000000005,3,118.99999999999996,100,-0.44752613894722715
+datahub,Build with DataHub: The Agent Hackathon,agent,scope_narrow,0.6,0.13999999999999996,5,594.0000000000002,100,2.146746001590909
+datahub,Build with DataHub: The Agent Hackathon,agent,scope_broad,0.0,0.04999999999999999,5,594.0000000000002,100,0.530734488999838
+datahub,Build with DataHub: The Agent Hackathon,agent,specific_problem,0.0,0.019999999999999997,5,594.0000000000002,100,1.4535576327518718
+datahub,Build with DataHub: The Agent Hackathon,agent,agentic_impl,1.0,0.6699999999999998,5,594.0000000000002,100,1.691002171333791
+datahub,Build with DataHub: The Agent Hackathon,agent,agent_washing,0.0,0.09999999999999998,5,594.0000000000002,100,-0.20811813260251497
+datahub,Build with DataHub: The Agent Hackathon,agent,persistent_memory,0.4,0.21999999999999997,5,594.0000000000002,100,0.926453883440261
+datahub,Build with DataHub: The Agent Hackathon,agent,human_in_loop,0.0,0.14999999999999997,5,594.0000000000002,100,-0.667900397825161
+datahub,Build with DataHub: The Agent Hackathon,agent,real_api,1.0,0.8799999999999999,5,594.0000000000002,100,0.41149913280575595
+datahub,Build with DataHub: The Agent Hackathon,agent,uses_sponsor_tech,1.0,0.9600000000000001,5,594.0000000000002,100,-0.7602095881361841
+datahub,Build with DataHub: The Agent Hackathon,agent,multimodal,0.0,0.08999999999999998,5,594.0000000000002,100,-0.09264509087124088
+datahub,Build with DataHub: The Agent Hackathon,agent,has_numeric_claims,0.4,0.19999999999999996,5,594.0000000000002,100,1.0466738377131526
+datahub,Build with DataHub: The Agent Hackathon,agent,has_live_demo,0.2,0.3,5,594.0000000000002,100,-0.2529145566325624
+datahub,Build with DataHub: The Agent Hackathon,agent,has_video,1.0,0.9899999999999999,5,594.0000000000002,100,-2.117255062709365
+datahub,Build with DataHub: The Agent Hackathon,agent,user_facing_ui,0.8,0.5099999999999999,5,594.0000000000002,100,1.0586742078014788
+datahub,Build with DataHub: The Agent Hackathon,agent,hi_n_built_with,0.4,0.24999999999999994,5,594.0000000000002,100,0.7599004094533923
+datahub,Build with DataHub: The Agent Hackathon,agent,hi_tech_rarity,0.0,0.25999999999999995,5,594.0000000000002,100,-1.3540221367501317
+datahub,Build with DataHub: The Agent Hackathon,agent,hi_desc_words,0.6,0.13999999999999999,5,594.0000000000002,100,2.1467460015909086
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,scope_narrow,0.4,0.5,5,18.0,18,-0.3364722366212129
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,scope_broad,0.2,0.05555555555555555,5,18.0,18,1.3581234841531944
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,specific_problem,0.4,0.2777777777777778,5,18.0,18,0.5614693565847456
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,agentic_impl,0.2,0.1111111111111111,5,18.0,18,0.78845736036427
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,agent_washing,0.0,0.0,5,18.0,18,1.213022639845854
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,persistent_memory,0.0,0.05555555555555555,5,18.0,18,0.058840500022933395
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,human_in_loop,0.0,0.0,5,18.0,18,1.213022639845854
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,real_api,1.0,0.7777777777777778,5,18.0,18,1.2278240201481159
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,uses_sponsor_tech,0.4,0.2222222222222222,5,18.0,18,0.8335990160290416
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,multimodal,0.0,0.0,5,18.0,18,1.213022639845854
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,has_numeric_claims,0.0,0.05555555555555555,5,18.0,18,0.058840500022933395
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,has_live_demo,0.8,0.3333333333333333,5,18.0,18,1.752538756074774
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,has_video,0.0,0.1111111111111111,5,18.0,18,-0.5108256237659907
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,user_facing_ui,0.8,0.4444444444444444,5,18.0,18,1.3099213823353169
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,hi_n_built_with,0.6,0.1111111111111111,5,18.0,18,2.2235418856535927
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,hi_tech_rarity,0.6,0.3333333333333333,5,18.0,18,0.990398704027877
+datathon-polyfinances-2025,Datathon PolyFinances 2025,finance,hi_desc_words,0.4,0.05555555555555555,5,18.0,18,2.120263536200091
+deep-agents-hackathon,Deep Agents Hackathon,agent,scope_narrow,0.21052631578947367,0.2702702702702703,19,37.0,37,-0.2739518796398789
+deep-agents-hackathon,Deep Agents Hackathon,agent,scope_broad,0.2631578947368421,0.10810810810810811,19,37.0,37,1.0380674848666431
+deep-agents-hackathon,Deep Agents Hackathon,agent,specific_problem,0.0,0.02702702702702703,19,37.0,37,-0.47171449364936496
+deep-agents-hackathon,Deep Agents Hackathon,agent,agentic_impl,0.7368421052631579,0.6756756756756757,19,37.0,37,0.2564507493319782
+deep-agents-hackathon,Deep Agents Hackathon,agent,agent_washing,0.10526315789473684,0.1891891891891892,19,37.0,37,-0.5430864859842123
+deep-agents-hackathon,Deep Agents Hackathon,agent,persistent_memory,0.3157894736842105,0.43243243243243246,19,37.0,37,-0.4661949543157103
+deep-agents-hackathon,Deep Agents Hackathon,agent,human_in_loop,0.15789473684210525,0.08108108108108109,19,37.0,37,0.7375989431307791
+deep-agents-hackathon,Deep Agents Hackathon,agent,real_api,0.9473684210526315,0.8648648648648649,19,37.0,37,0.7358136268788474
+deep-agents-hackathon,Deep Agents Hackathon,agent,uses_sponsor_tech,0.9473684210526315,0.9459459459459459,19,37.0,37,-0.1409363406311008
+deep-agents-hackathon,Deep Agents Hackathon,agent,multimodal,0.3684210526315789,0.4594594594594595,19,37.0,37,-0.35260161855109656
+deep-agents-hackathon,Deep Agents Hackathon,agent,has_numeric_claims,0.3684210526315789,0.40540540540540543,19,37.0,37,-0.13815033848081743
+deep-agents-hackathon,Deep Agents Hackathon,agent,has_live_demo,0.3684210526315789,0.16216216216216217,19,37.0,37,1.0673597451640053
+deep-agents-hackathon,Deep Agents Hackathon,agent,has_video,0.7894736842105263,0.8108108108108109,19,37.0,37,-0.1660610359221744
+deep-agents-hackathon,Deep Agents Hackathon,agent,user_facing_ui,0.6842105263157895,0.6486486486486487,19,37.0,37,0.13490407643649466
+deep-agents-hackathon,Deep Agents Hackathon,agent,hi_n_built_with,0.2631578947368421,0.21621621621621623,19,37.0,37,0.27492354266139984
+deep-agents-hackathon,Deep Agents Hackathon,agent,hi_tech_rarity,0.2631578947368421,0.21621621621621623,19,37.0,37,0.27492354266139984
+deep-agents-hackathon,Deep Agents Hackathon,agent,hi_desc_words,0.21052631578947367,0.21621621621621623,19,37.0,37,0.007561472700576488
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,scope_narrow,0.6666666666666666,0.38999999999999996,3,202.00000000000003,100,0.9558606815611274
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,scope_broad,0.0,0.12,3,202.00000000000003,100,0.028911642682916124
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,specific_problem,0.0,0.1,3,202.00000000000003,100,0.22960983235798071
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,agentic_impl,1.0,0.6799999999999999,3,202.00000000000003,100,1.1962102714458953
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,agent_washing,0.0,0.19000000000000003,3,202.00000000000003,100,-0.5057922610735666
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,persistent_memory,0.3333333333333333,0.2,3,202.00000000000003,100,0.8662577419268834
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,human_in_loop,0.0,0.16999999999999998,3,202.00000000000003,100,-0.3717603939109744
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,real_api,1.0,0.7000000000000001,3,202.00000000000003,100,1.1032994310668656
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,uses_sponsor_tech,1.0,0.96,3,202.00000000000003,100,-1.1746767048377378
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,multimodal,0.0,0.16,3,202.00000000000003,100,-0.300091534295847
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,has_numeric_claims,0.3333333333333333,0.37,3,202.00000000000003,100,0.01864487570793663
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,has_live_demo,0.3333333333333333,0.33,3,202.00000000000003,100,0.19357426658770624
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,has_video,1.0,0.97,3,202.00000000000003,100,-1.4534562891597322
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,user_facing_ui,0.3333333333333333,0.5299999999999999,3,202.00000000000003,100,-0.6303766773769937
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,hi_n_built_with,0.6666666666666666,0.22000000000000003,3,202.00000000000003,100,1.768472064785637
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,hi_tech_rarity,0.3333333333333333,0.23000000000000004,3,202.00000000000003,100,0.6899905853526239
+elasticsearch,Elasticsearch Agent Builder Hackathon,agent,hi_desc_words,0.6666666666666666,0.15000000000000002,3,202.00000000000003,100,2.231967525780092
+fetch-ai-hackathon,Global AI Agents League,finance,scope_narrow,0.3333333333333333,0.10606060606060606,3,66.0,66,1.5602476682433286
+fetch-ai-hackathon,Global AI Agents League,finance,scope_broad,0.3333333333333333,0.13636363636363635,3,66.0,66,1.289667525430819
+fetch-ai-hackathon,Global AI Agents League,finance,specific_problem,0.0,0.0,3,66.0,66,2.9444389791664403
+fetch-ai-hackathon,Global AI Agents League,finance,agentic_impl,0.6666666666666666,0.16666666666666666,3,66.0,66,2.084861609149175
+fetch-ai-hackathon,Global AI Agents League,finance,agent_washing,0.3333333333333333,0.18181818181818182,3,66.0,66,0.9616464335949522
+fetch-ai-hackathon,Global AI Agents League,finance,persistent_memory,0.6666666666666666,0.15151515151515152,3,66.0,66,2.1936910047549083
+fetch-ai-hackathon,Global AI Agents League,finance,human_in_loop,0.0,0.0,3,66.0,66,2.9444389791664403
+fetch-ai-hackathon,Global AI Agents League,finance,real_api,1.0,0.6818181818181818,3,66.0,66,1.1962507582320259
+fetch-ai-hackathon,Global AI Agents League,finance,uses_sponsor_tech,0.0,0.0,3,66.0,66,2.9444389791664403
+fetch-ai-hackathon,Global AI Agents League,finance,multimodal,1.0,0.2727272727272727,3,66.0,66,2.9097032149144715
+fetch-ai-hackathon,Global AI Agents League,finance,has_numeric_claims,0.3333333333333333,0.06060606060606061,3,66.0,66,2.120263536200091
+fetch-ai-hackathon,Global AI Agents League,finance,has_live_demo,0.3333333333333333,0.3181818181818182,3,66.0,66,0.238833767057297
+fetch-ai-hackathon,Global AI Agents League,finance,has_video,0.6666666666666666,0.9696969696969697,3,66.0,66,-2.739548868161582
+fetch-ai-hackathon,Global AI Agents League,finance,user_facing_ui,1.0,0.4393939393939394,3,66.0,66,2.1858608186859043
+fetch-ai-hackathon,Global AI Agents League,finance,hi_n_built_with,0.6666666666666666,0.12121212121212122,3,66.0,66,2.4397862145075306
+fetch-ai-hackathon,Global AI Agents League,finance,hi_tech_rarity,0.0,0.21212121212121213,3,66.0,66,-0.6592456288842641
+fetch-ai-hackathon,Global AI Agents League,finance,hi_desc_words,1.0,0.15151515151515152,3,66.0,66,3.628775530044231
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,scope_narrow,0.3333333333333333,0.125,3,8.0,8,1.0986122886681096
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,scope_broad,0.3333333333333333,0.0,3,8.0,8,2.322387720290225
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,specific_problem,0.0,0.0,3,8.0,8,0.8873031950009027
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,agentic_impl,0.0,0.0,3,8.0,8,0.8873031950009027
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,agent_washing,0.0,0.0,3,8.0,8,0.8873031950009027
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,persistent_memory,0.0,0.0,3,8.0,8,0.8873031950009027
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,human_in_loop,0.0,0.0,3,8.0,8,0.8873031950009027
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,real_api,0.6666666666666666,0.375,3,8.0,8,0.9628107475090479
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,uses_sponsor_tech,0.6666666666666666,0.5,3,8.0,8,0.5108256237659907
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,multimodal,0.6666666666666666,0.5,3,8.0,8,0.5108256237659907
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,has_numeric_claims,0.0,0.125,3,8.0,8,-0.33647223662121306
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,has_live_demo,1.0,0.5,3,8.0,8,1.9459101490553132
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,has_video,1.0,0.375,3,8.0,8,2.3978952727983707
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,user_facing_ui,0.6666666666666666,0.5,3,8.0,8,0.5108256237659907
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,hi_n_built_with,0.3333333333333333,0.25,3,8.0,8,0.44468582126144557
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,hi_tech_rarity,0.0,0.25,3,8.0,8,-0.9903987040278771
+finance-cybersecurity2026,Financial Cybersecurity Challenge 2026,finance,hi_desc_words,0.0,0.375,3,8.0,8,-1.493925025312256
+finhacks-2025,FinHacks 2025,finance,scope_narrow,0.2857142857142857,0.19230769230769232,7,26.0,26,0.5748474825309217
+finhacks-2025,FinHacks 2025,finance,scope_broad,0.2857142857142857,0.15384615384615385,7,26.0,26,0.8209805520698301
+finhacks-2025,FinHacks 2025,finance,specific_problem,0.0,0.07692307692307693,7,26.0,26,-0.4256678154256838
+finhacks-2025,FinHacks 2025,finance,agentic_impl,0.0,0.0,7,26.0,26,1.2622417124499117
+finhacks-2025,FinHacks 2025,finance,agent_washing,0.14285714285714285,0.0,7,26.0,26,2.503954844758695
+finhacks-2025,FinHacks 2025,finance,persistent_memory,0.0,0.11538461538461539,7,26.0,26,-0.8038127484474648
+finhacks-2025,FinHacks 2025,finance,human_in_loop,0.0,0.0,7,26.0,26,1.2622417124499117
+finhacks-2025,FinHacks 2025,finance,real_api,0.42857142857142855,0.6538461538461539,7,26.0,26,-0.8622235106038793
+finhacks-2025,FinHacks 2025,finance,uses_sponsor_tech,0.0,0.038461538461538464,7,26.0,26,0.125163142954006
+finhacks-2025,FinHacks 2025,finance,multimodal,0.14285714285714285,0.15384615384615385,7,26.0,26,0.14310084364067324
+finhacks-2025,FinHacks 2025,finance,has_numeric_claims,0.14285714285714285,0.15384615384615385,7,26.0,26,0.14310084364067324
+finhacks-2025,FinHacks 2025,finance,has_live_demo,0.0,0.23076923076923078,7,26.0,26,-1.559427491859439
+finhacks-2025,FinHacks 2025,finance,has_video,0.7142857142857143,0.15384615384615385,7,26.0,26,2.3978952727983707
+finhacks-2025,FinHacks 2025,finance,user_facing_ui,0.8571428571428571,0.8076923076923077,7,26.0,26,0.10303222589823494
+finhacks-2025,FinHacks 2025,finance,hi_n_built_with,0.2857142857142857,0.07692307692307693,7,26.0,26,1.493925025312256
+finhacks-2025,FinHacks 2025,finance,hi_tech_rarity,0.2857142857142857,0.2692307692307692,7,26.0,26,0.16705408466316607
+finhacks-2025,FinHacks 2025,finance,hi_desc_words,0.42857142857142855,0.15384615384615385,7,26.0,26,1.3581234841531944
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,scope_narrow,0.14285714285714285,0.22000000000000003,7,1519.000000000001,100,-0.20174386091233107
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,scope_broad,0.14285714285714285,0.12000000000000002,7,1519.000000000001,100,0.5237277984223966
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,specific_problem,0.0,0.020000000000000004,7,1519.000000000001,100,1.1677816941786145
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,agentic_impl,0.8571428571428571,0.6100000000000002,7,1519.000000000001,100,1.0193290373833255
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,agent_washing,0.14285714285714285,0.10000000000000002,7,1519.000000000001,100,0.727966945719173
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,persistent_memory,0.8571428571428571,0.37000000000000016,7,1519.000000000001,100,1.9981869917749564
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,human_in_loop,0.14285714285714285,0.020000000000000004,7,1519.000000000001,100,2.4094948264873977
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,real_api,0.8571428571428571,0.68,7,1519.000000000001,100,0.713109427521505
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,uses_sponsor_tech,1.0,0.95,7,1519.000000000001,100,-0.23017350305838444
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,multimodal,1.0,0.9400000000000002,7,1519.000000000001,100,-0.03836415328028679
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,has_numeric_claims,0.5714285714285714,0.24000000000000005,7,1519.000000000001,100,1.403056378200867
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,has_live_demo,0.7142857142857143,0.5000000000000001,7,1519.000000000001,100,0.78845736036427
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,has_video,1.0,0.98,7,1519.000000000001,100,-1.1677816941786139
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,user_facing_ui,0.8571428571428571,0.8000000000000002,7,1519.000000000001,100,0.08127580413460299
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,hi_n_built_with,0.14285714285714285,0.20000000000000004,7,1519.000000000001,100,-0.08127580413460431
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,hi_tech_rarity,0.0,0.23,7,1519.000000000001,100,-1.500741725287033
+geminiliveagentchallenge,Gemini Live Agent Challenge,agent,hi_desc_words,0.8571428571428571,0.15,7,1519.000000000001,100,3.1991332789727025
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,scope_narrow,0.2,0.15000000000000002,5,468.00000000000006,100,0.6301476286169614
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,scope_broad,0.2,0.13000000000000003,5,468.00000000000006,100,0.7953890463013688
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,specific_problem,0.0,0.0,5,468.00000000000006,100,4.444788009440052
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,agentic_impl,1.0,0.88,5,468.00000000000006,100,0.4131155154583189
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,agent_washing,0.0,0.05,5,468.00000000000006,100,0.5265252442859729
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,persistent_memory,0.4,0.2,5,468.00000000000006,100,1.0458290405293196
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,human_in_loop,0.2,0.05,5,468.00000000000006,100,1.8258082284162338
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,real_api,1.0,0.8500000000000001,5,468.00000000000006,100,0.6691353555132984
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,uses_sponsor_tech,1.0,0.9600000000000001,5,468.00000000000006,100,-0.7549118979898242
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,multimodal,0.6,0.4600000000000001,5,468.00000000000006,100,0.4964715425901257
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,has_numeric_claims,0.0,0.14,5,468.00000000000006,100,-0.5889660662997975
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,has_live_demo,0.8,0.6200000000000001,5,468.00000000000006,100,0.6101499301768185
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,has_video,1.0,0.9800000000000001,5,468.00000000000006,100,-1.4429737330345154
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,user_facing_ui,0.6,0.4300000000000001,5,468.00000000000006,100,0.6177144643474378
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,hi_n_built_with,0.0,0.17000000000000004,5,468.00000000000006,100,-0.817246536286062
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,hi_tech_rarity,0.2,0.26000000000000006,5,468.00000000000006,100,-0.055301742519327686
+googlecloudmultiagents,Agent Development Kit Hackathon with Google Cloud,agent,hi_desc_words,0.2,0.14000000000000004,5,468.00000000000006,100,0.7103169178304631
+gqhacks,Gator Quant Hacks,finance,scope_narrow,0.0,0.12195121951219512,13,41.0,41,-1.4032726976543086
+gqhacks,Gator Quant Hacks,finance,scope_broad,0.3076923076923077,0.14634146341463414,13,41.0,41,0.9505161177495576
+gqhacks,Gator Quant Hacks,finance,specific_problem,0.0,0.0,13,41.0,41,1.123003741792269
+gqhacks,Gator Quant Hacks,finance,agentic_impl,0.0,0.0,13,41.0,41,1.123003741792269
+gqhacks,Gator Quant Hacks,finance,agent_washing,0.0,0.0,13,41.0,41,1.123003741792269
+gqhacks,Gator Quant Hacks,finance,persistent_memory,0.07692307692307693,0.04878048780487805,13,41.0,41,0.63974640383283
+gqhacks,Gator Quant Hacks,finance,human_in_loop,0.0,0.0,13,41.0,41,1.123003741792269
+gqhacks,Gator Quant Hacks,finance,real_api,1.0,0.8048780487804879,13,41.0,41,1.924357590669579
+gqhacks,Gator Quant Hacks,finance,uses_sponsor_tech,0.7692307692307693,0.7073170731707317,13,41.0,41,0.2399506696305911
+gqhacks,Gator Quant Hacks,finance,multimodal,0.0,0.07317073170731707,13,41.0,41,-0.8979415932059586
+gqhacks,Gator Quant Hacks,finance,has_numeric_claims,0.6153846153846154,0.6341463414634146,13,41.0,41,-0.10098663780913006
+gqhacks,Gator Quant Hacks,finance,has_live_demo,0.15384615384615385,0.04878048780487805,13,41.0,41,1.2339536365378718
+gqhacks,Gator Quant Hacks,finance,has_video,0.15384615384615385,0.04878048780487805,13,41.0,41,1.2339536365378718
+gqhacks,Gator Quant Hacks,finance,user_facing_ui,0.46153846153846156,0.14634146341463414,13,41.0,41,1.5546296759391054
+gqhacks,Gator Quant Hacks,finance,hi_n_built_with,0.5384615384615384,0.12195121951219512,13,41.0,41,2.035665011990694
+gqhacks,Gator Quant Hacks,finance,hi_tech_rarity,0.07692307692307693,0.2926829268292683,13,41.0,41,-1.2616019171625723
+gqhacks,Gator Quant Hacks,finance,hi_desc_words,0.46153846153846156,0.17073170731707318,13,41.0,41,1.3829554598543758
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,scope_narrow,0.3333333333333333,0.19230769230769232,3,26.0,26,0.8524792191292011
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,scope_broad,0.0,0.15384615384615385,3,26.0,26,-0.33647223662121306
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,specific_problem,0.0,0.07692307692307693,3,26.0,26,0.3364722366212129
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,agentic_impl,0.0,0.23076923076923078,3,26.0,26,-0.7972874398125424
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,agent_washing,0.3333333333333333,0.07692307692307693,3,26.0,26,1.7715567619105355
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,persistent_memory,0.0,0.07692307692307693,3,26.0,26,0.3364722366212129
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,human_in_loop,0.0,0.07692307692307693,3,26.0,26,0.3364722366212129
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,real_api,0.3333333333333333,0.6923076923076923,3,26.0,26,-1.288530192353999
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,uses_sponsor_tech,0.3333333333333333,0.8076923076923077,3,26.0,26,-1.8741304666611827
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,multimodal,0.3333333333333333,0.3076923076923077,3,26.0,26,0.2668789448220175
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,has_numeric_claims,0.3333333333333333,0.11538461538461539,3,26.0,26,1.3934118288887545
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,has_live_demo,0.6666666666666666,0.07692307692307693,3,26.0,26,2.793208009442517
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,has_video,0.3333333333333333,0.07692307692307693,3,26.0,26,1.7715567619105355
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,user_facing_ui,0.6666666666666666,0.5384615384615384,3,26.0,26,0.3624056186477175
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,hi_n_built_with,0.0,0.19230769230769232,3,26.0,26,-0.5826053061601215
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,hi_tech_rarity,0.0,0.2692307692307692,3,26.0,26,-0.9903987040278771
+hackathon-elk-gcp,Hackathon New Delhi: Build AI Agents,agent,hi_desc_words,0.3333333333333333,0.23076923076923078,3,26.0,26,0.6377970854767804
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,scope_narrow,0.16666666666666666,0.05,6,20.0,20,1.2656663733312759
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,scope_broad,0.3333333333333333,0.15,6,20.0,20,1.0216512475319812
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,specific_problem,0.0,0.0,6,20.0,20,1.148622709242771
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,agentic_impl,0.0,0.35,6,20.0,20,-1.9771626925594177
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,agent_washing,0.16666666666666666,0.1,6,20.0,20,0.7021970160798632
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,persistent_memory,0.0,0.05,6,20.0,20,0.0
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,human_in_loop,0.16666666666666666,0.0,6,20.0,20,2.414289082574047
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,real_api,0.3333333333333333,0.8,6,20.0,20,-1.88706964903238
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,uses_sponsor_tech,0.6666666666666666,0.7,6,20.0,20,-0.21455980762281807
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,multimodal,0.3333333333333333,0.15,6,20.0,20,1.0216512475319812
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,has_numeric_claims,0.0,0.1,6,20.0,20,-0.5634693572514127
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,has_live_demo,0.3333333333333333,0.0,6,20.0,20,3.125785401802189
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,has_video,0.16666666666666666,0.0,6,20.0,20,2.414289082574047
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,user_facing_ui,0.5,0.3,6,20.0,20,0.8023464725249373
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,hi_n_built_with,0.3333333333333333,0.05,6,20.0,20,1.9771626925594177
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,hi_tech_rarity,0.16666666666666666,0.2,6,20.0,20,0.0
+hacknight-elk-aws,Hacknight Bengaluru: Build AI Agents,agent,hi_desc_words,0.3333333333333333,0.2,6,20.0,20,0.7114963192281419
+irlrobots,Robotic Agents Hackathon,agent,scope_narrow,0.0,0.2222222222222222,8,18.0,18,-1.6631420914059614
+irlrobots,Robotic Agents Hackathon,agent,scope_broad,0.125,0.0,8,18.0,18,2.0014800002101243
+irlrobots,Robotic Agents Hackathon,agent,specific_problem,0.0,0.0,8,18.0,18,0.7777045685880083
+irlrobots,Robotic Agents Hackathon,agent,agentic_impl,0.25,0.2222222222222222,8,18.0,18,0.21455980762281832
+irlrobots,Robotic Agents Hackathon,agent,agent_washing,0.0,0.16666666666666666,8,18.0,18,-1.3451362886263831
+irlrobots,Robotic Agents Hackathon,agent,persistent_memory,0.0,0.05555555555555555,8,18.0,18,-0.3764775712349121
+irlrobots,Robotic Agents Hackathon,agent,human_in_loop,0.0,0.0,8,18.0,18,0.7777045685880083
+irlrobots,Robotic Agents Hackathon,agent,real_api,0.875,0.8333333333333334,8,18.0,18,0.12136085700426713
+irlrobots,Robotic Agents Hackathon,agent,uses_sponsor_tech,0.25,0.4444444444444444,8,18.0,18,-0.7442023513602294
+irlrobots,Robotic Agents Hackathon,agent,multimodal,0.875,0.6666666666666666,8,18.0,18,0.9555114450274363
+irlrobots,Robotic Agents Hackathon,agent,has_numeric_claims,0.375,0.16666666666666666,8,18.0,18,1.0360919316867758
+irlrobots,Robotic Agents Hackathon,agent,has_live_demo,0.375,0.16666666666666666,8,18.0,18,1.0360919316867758
+irlrobots,Robotic Agents Hackathon,agent,has_video,0.875,1.0,8,18.0,18,-2.001480000210124
+irlrobots,Robotic Agents Hackathon,agent,user_facing_ui,0.5,0.2222222222222222,8,18.0,18,1.1700712526502546
+irlrobots,Robotic Agents Hackathon,agent,hi_n_built_with,0.5,0.1111111111111111,8,18.0,18,1.8870696490323797
+irlrobots,Robotic Agents Hackathon,agent,hi_tech_rarity,0.25,0.2222222222222222,8,18.0,18,0.21455980762281832
+irlrobots,Robotic Agents Hackathon,agent,hi_desc_words,0.25,0.2222222222222222,8,18.0,18,0.21455980762281832
+lmaedgehackathon,LMA EDGE Hackathon,finance,scope_narrow,0.3333333333333333,0.2791666666666667,3,240.0,240,0.433224377742439
+lmaedgehackathon,LMA EDGE Hackathon,finance,scope_broad,0.3333333333333333,0.45,3,240.0,240,-0.3109931513202281
+lmaedgehackathon,LMA EDGE Hackathon,finance,specific_problem,1.0,0.43333333333333335,3,240.0,240,2.2130476922754623
+lmaedgehackathon,LMA EDGE Hackathon,finance,agentic_impl,0.3333333333333333,0.05,3,240.0,240,2.394981942260013
+lmaedgehackathon,LMA EDGE Hackathon,finance,agent_washing,0.0,0.05,3,240.0,240,0.9598974169706905
+lmaedgehackathon,LMA EDGE Hackathon,finance,persistent_memory,0.3333333333333333,0.075,3,240.0,240,1.976330745756025
+lmaedgehackathon,LMA EDGE Hackathon,finance,human_in_loop,0.0,0.0375,3,240.0,240,1.2473779258644804
+lmaedgehackathon,LMA EDGE Hackathon,finance,real_api,0.6666666666666666,0.5083333333333333,3,240.0,240,0.47762755435639487
+lmaedgehackathon,LMA EDGE Hackathon,finance,uses_sponsor_tech,1.0,0.5083333333333333,3,240.0,240,1.9127120796457175
+lmaedgehackathon,LMA EDGE Hackathon,finance,multimodal,0.6666666666666666,0.21666666666666667,3,240.0,240,1.7891104610564783
+lmaedgehackathon,LMA EDGE Hackathon,finance,has_numeric_claims,0.3333333333333333,0.32083333333333336,3,240.0,240,0.23570943021201596
+lmaedgehackathon,LMA EDGE Hackathon,finance,has_live_demo,1.0,0.6291666666666667,3,240.0,240,1.4195631493866994
+lmaedgehackathon,LMA EDGE Hackathon,finance,has_video,1.0,0.9875,3,240.0,240,-2.2714945059240175
+lmaedgehackathon,LMA EDGE Hackathon,finance,user_facing_ui,1.0,0.8291666666666667,3,240.0,240,0.3757893399620474
+lmaedgehackathon,LMA EDGE Hackathon,finance,hi_n_built_with,0.6666666666666666,0.15833333333333333,3,240.0,240,2.170907269018846
+lmaedgehackathon,LMA EDGE Hackathon,finance,hi_tech_rarity,0.3333333333333333,0.2125,3,240.0,240,0.7919815930867999
+lmaedgehackathon,LMA EDGE Hackathon,finance,hi_desc_words,0.3333333333333333,0.15416666666666667,3,240.0,240,1.1804994481402937
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,scope_narrow,0.09090909090909091,0.09090909090909091,22,33.0,33,0.06082956084779045
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,scope_broad,0.22727272727272727,0.12121212121212122,22,33.0,33,0.7228600778784569
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,specific_problem,0.0,0.0,22,33.0,33,0.3980301296206463
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,agentic_impl,0.5,0.21212121212121213,22,33.0,33,1.2622417124499117
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,agent_washing,0.09090909090909091,0.15151515151515152,22,33.0,33,-0.4589781592340278
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,persistent_memory,0.045454545454545456,0.18181818181818182,22,33.0,33,-1.2202039992545186
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,human_in_loop,0.0,0.0,22,33.0,33,0.3980301296206463
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,real_api,0.8181818181818182,0.6363636363636364,22,33.0,33,0.8713690444826436
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,uses_sponsor_tech,0.8636363636363636,0.6666666666666666,22,33.0,33,1.0464832232331631
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,multimodal,0.4090909090909091,0.3333333333333333,22,33.0,33,0.3197703870032817
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,has_numeric_claims,0.22727272727272727,0.09090909090909091,22,33.0,33,1.0075109264269548
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,has_live_demo,0.0,0.2727272727272727,22,33.0,33,-2.8592811708261334
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,has_video,0.8636363636363636,0.6363636363636364,22,33.0,33,1.1753272062489715
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,user_facing_ui,0.45454545454545453,0.36363636363636365,22,33.0,33,0.3679709036805838
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,hi_n_built_with,0.3181818181818182,0.12121212121212122,22,33.0,33,1.1543758631865637
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,hi_tech_rarity,0.2727272727272727,0.30303030303030304,22,33.0,33,-0.12593304001830785
+mcp-ai-agents-hackathon,MCP - AI Agents Hackathon,agent,hi_desc_words,0.18181818181818182,0.06060606060606061,22,33.0,33,1.1200034786494273
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,scope_narrow,0.14285714285714285,0.12121212121212122,14,33.0,33,0.2708749541353997
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,scope_broad,0.07142857142857142,0.09090909090909091,14,33.0,33,-0.03226086221822155
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,specific_problem,0.0,0.0,14,33.0,33,0.837396789404492
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,agentic_impl,0.5714285714285714,0.36363636363636365,14,33.0,33,0.810588277420041
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,agent_washing,0.14285714285714285,0.15151515151515152,14,33.0,33,0.035718082602079246
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,persistent_memory,0.2857142857142857,0.12121212121212122,14,33.0,33,1.0330150061822965
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,human_in_loop,0.0,0.030303030303030304,14,33.0,33,-0.2915208487589466
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,real_api,0.8571428571428571,0.696969696969697,14,33.0,33,0.8038127484474643
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,uses_sponsor_tech,0.9285714285714286,0.8181818181818182,14,33.0,33,0.7548407495652852
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,multimodal,0.5,0.48484848484848486,14,33.0,33,0.058840500022933395
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,has_numeric_claims,0.14285714285714285,0.12121212121212122,14,33.0,33,0.2708749541353997
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,has_live_demo,0.0,0.09090909090909091,14,33.0,33,-1.2023321148684762
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,has_video,0.8571428571428571,0.42424242424242425,14,33.0,33,1.9057037285772722
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,user_facing_ui,0.42857142857142855,0.2727272727272727,14,33.0,33,0.6791173323495068
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,hi_n_built_with,0.14285714285714285,0.18181818181818182,14,33.0,33,-0.1670540846631662
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,hi_tech_rarity,0.2857142857142857,0.24242424242424243,14,33.0,33,0.25131442828090617
+mcp-and-a2a-hackathon,MCP and A2A Hackathon - AWS Edition,agent,hi_desc_words,0.14285714285714285,0.18181818181818182,14,33.0,33,-0.1670540846631662
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,scope_narrow,0.2,0.07407407407407407,20,27.0,27,1.0231047361599646
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,scope_broad,0.2,0.1111111111111111,20,27.0,27,0.6466271649250523
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,specific_problem,0.05,0.0,20,27.0,27,1.4423838277709342
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,agentic_impl,0.55,0.25925925925925924,20,27.0,27,1.196577102364807
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,agent_washing,0.15,0.18518518518518517,20,27.0,27,-0.2006706954621511
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,persistent_memory,0.15,0.0,20,27.0,27,2.3978952727983707
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,human_in_loop,0.1,0.0,20,27.0,27,2.005853185022347
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,real_api,0.8,0.8518518518518519,20,27.0,27,-0.35364004024357815
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,uses_sponsor_tech,1.0,0.9629629629629629,20,27.0,27,0.8418924418202967
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,multimodal,0.4,0.18518518518518517,20,27.0,27,1.0231047361599648
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,has_numeric_claims,0.1,0.1111111111111111,20,27.0,27,-0.055569851154810654
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,has_live_demo,0.05,0.18518518518518517,20,27.0,27,-1.1561821404895876
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,has_video,0.65,0.4444444444444444,20,27.0,27,0.8028980445190645
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,user_facing_ui,0.3,0.37037037037037035,20,27.0,27,-0.2915208487589465
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,hi_n_built_with,0.15,0.1111111111111111,20,27.0,27,0.336472236621213
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,hi_tech_rarity,0.2,0.18518518518518517,20,27.0,27,0.10948423284168841
+mcp-aws-enterprise-agents,MCP - AWS - Enterprise Agents Challenge,agent,hi_desc_words,0.3,0.07407407407407407,20,27.0,27,1.5200412477652883
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,scope_narrow,0.0,0.42857142857142855,3,7.0,7,-1.6945957207744073
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,scope_broad,0.0,0.0,3,7.0,7,0.7621400520468967
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,specific_problem,0.0,0.0,3,7.0,7,0.7621400520468967
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,agentic_impl,0.0,0.0,3,7.0,7,0.7621400520468967
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,agent_washing,0.0,0.0,3,7.0,7,0.7621400520468967
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,persistent_memory,0.6666666666666666,0.2857142857142857,3,7.0,7,1.2992829841302609
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,human_in_loop,0.0,0.0,3,7.0,7,0.7621400520468967
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,real_api,0.6666666666666666,0.2857142857142857,3,7.0,7,1.2992829841302609
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,uses_sponsor_tech,0.3333333333333333,0.0,3,7.0,7,2.1972245773362196
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,multimodal,0.0,0.0,3,7.0,7,0.7621400520468967
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,has_numeric_claims,0.0,0.0,3,7.0,7,0.7621400520468967
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,has_live_demo,0.0,0.2857142857142857,3,7.0,7,-1.157452788691043
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,has_video,0.6666666666666666,1.0,3,7.0,7,-2.197224577336219
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,user_facing_ui,1.0,0.8571428571428571,3,7.0,7,0.47957308026188655
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,hi_n_built_with,0.0,0.14285714285714285,3,7.0,7,-0.4795730802618864
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,hi_tech_rarity,0.3333333333333333,0.14285714285714285,3,7.0,7,0.9555114450274362
+merrimack-fidhacks-2026,Merrimack FidHacks 2026,finance,hi_desc_words,0.3333333333333333,0.2857142857142857,3,7.0,7,0.27763173659827955
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,scope_narrow,0.0,0.17687074829931973,4,147.0,147,-0.6744550475477927
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,scope_broad,0.5,0.4217687074829932,4,147.0,147,0.31334981920035865
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,specific_problem,0.0,0.061224489795918366,4,147.0,147,0.48235394968467854
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,agentic_impl,0.0,0.19047619047619047,4,147.0,147,-0.7638122932392589
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,agent_washing,0.25,0.1836734693877551,4,147.0,147,0.6301658878709804
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,persistent_memory,0.0,0.06802721088435375,4,147.0,147,0.3750240826069288
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,human_in_loop,0.0,0.08163265306122448,4,147.0,147,0.18601841867528093
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,real_api,0.25,0.3945578231292517,4,147.0,147,-0.4220859893442049
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,uses_sponsor_tech,1.0,0.8843537414965986,4,147.0,147,0.18805223150293982
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,multimodal,0.0,0.1836734693877551,4,147.0,147,-0.7197608290780354
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,has_numeric_claims,0.75,0.3401360544217687,4,147.0,147,1.505176902109691
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,has_live_demo,1.0,0.5850340136054422,4,147.0,147,1.856117338210858
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,has_video,1.0,0.9795918367346939,4,147.0,147,-1.5232919617208984
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,user_facing_ui,1.0,0.7687074829931972,4,147.0,147,1.0063810644520763
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,hi_n_built_with,0.0,0.20408163265306123,4,147.0,147,-0.8485129273653716
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,hi_tech_rarity,0.0,0.23809523809523808,4,147.0,147,-1.0438040521731147
+mnee-eth,"MNEE Hackathon: Programmable Money for Agents, Commerce, and Automated Finance",finance,hi_desc_words,0.0,0.1836734693877551,4,147.0,147,-0.7197608290780354
+multiagents-hackathon,Multiagents Hackathon,agent,scope_narrow,0.23076923076923078,0.24242424242424243,13,33.0,33,0.0
+multiagents-hackathon,Multiagents Hackathon,agent,scope_broad,0.0,0.12121212121212122,13,33.0,33,-1.4155239994348292
+multiagents-hackathon,Multiagents Hackathon,agent,specific_problem,0.0,0.030303030303030304,13,33.0,33,-0.22006188477680177
+multiagents-hackathon,Multiagents Hackathon,agent,agentic_impl,0.5384615384615384,0.3939393939393939,13,33.0,33,0.5608360443406519
+multiagents-hackathon,Multiagents Hackathon,agent,agent_washing,0.07692307692307693,0.18181818181818182,13,33.0,33,-0.6778797084291569
+multiagents-hackathon,Multiagents Hackathon,agent,persistent_memory,0.23076923076923078,0.15151515151515152,13,33.0,33,0.5465437063680699
+multiagents-hackathon,Multiagents Hackathon,agent,human_in_loop,0.0,0.030303030303030304,13,33.0,33,-0.22006188477680177
+multiagents-hackathon,Multiagents Hackathon,agent,real_api,0.8461538461538461,0.7878787878787878,13,33.0,33,0.26381459104513766
+multiagents-hackathon,Multiagents Hackathon,agent,uses_sponsor_tech,0.7692307692307693,0.6363636363636364,13,33.0,33,0.5562879978427482
+multiagents-hackathon,Multiagents Hackathon,agent,multimodal,0.15384615384615385,0.24242424242424243,13,33.0,33,-0.4274440148269396
+multiagents-hackathon,Multiagents Hackathon,agent,has_numeric_claims,0.07692307692307693,0.15151515151515152,13,33.0,33,-0.47510754116391146
+multiagents-hackathon,Multiagents Hackathon,agent,has_live_demo,0.15384615384615385,0.30303030303030304,13,33.0,33,-0.7204311395084138
+multiagents-hackathon,Multiagents Hackathon,agent,has_video,0.6923076923076923,0.6060606060606061,13,33.0,33,0.32947920113024226
+multiagents-hackathon,Multiagents Hackathon,agent,user_facing_ui,0.6153846153846154,0.5757575757575758,13,33.0,33,0.13905225511467298
+multiagents-hackathon,Multiagents Hackathon,agent,hi_n_built_with,0.3076923076923077,0.15151515151515152,13,33.0,33,0.8979415932059586
+multiagents-hackathon,Multiagents Hackathon,agent,hi_tech_rarity,0.3076923076923077,0.18181818181818182,13,33.0,33,0.695169425940713
+multiagents-hackathon,Multiagents Hackathon,agent,hi_desc_words,0.38461538461538464,0.18181818181818182,13,33.0,33,1.0070657565130887
+multimodal-ai-agents,Multimodal AI Agents,agent,scope_narrow,0.21428571428571427,0.1,14,40.0,40,0.9036507969383355
+multimodal-ai-agents,Multimodal AI Agents,agent,scope_broad,0.2857142857142857,0.05,14,40.0,40,1.88706964903238
+multimodal-ai-agents,Multimodal AI Agents,agent,specific_problem,0.07142857142857142,0.025,14,40.0,40,1.0736109864626924
+multimodal-ai-agents,Multimodal AI Agents,agent,agentic_impl,0.0,0.1,14,40.0,40,-1.274060966174302
+multimodal-ai-agents,Multimodal AI Agents,agent,agent_washing,0.21428571428571427,0.3,14,40.0,40,-0.3654086239074868
+multimodal-ai-agents,Multimodal AI Agents,agent,persistent_memory,0.0,0.1,14,40.0,40,-1.274060966174302
+multimodal-ai-agents,Multimodal AI Agents,agent,human_in_loop,0.0,0.025,14,40.0,40,-0.09646026618756222
+multimodal-ai-agents,Multimodal AI Agents,agent,real_api,0.6428571428571429,0.775,14,40.0,40,-0.6521520408570222
+multimodal-ai-agents,Multimodal AI Agents,agent,uses_sponsor_tech,1.0,0.65,14,40.0,40,2.7642997464208263
+multimodal-ai-agents,Multimodal AI Agents,agent,multimodal,0.7142857142857143,0.55,14,40.0,40,0.6515532832611083
+multimodal-ai-agents,Multimodal AI Agents,agent,has_numeric_claims,0.14285714285714285,0.075,14,40.0,40,0.7621400520468967
+multimodal-ai-agents,Multimodal AI Agents,agent,has_live_demo,0.2857142857142857,0.225,14,40.0,40,0.3513978868378886
+multimodal-ai-agents,Multimodal AI Agents,agent,has_video,0.7142857142857143,0.55,14,40.0,40,0.6515532832611083
+multimodal-ai-agents,Multimodal AI Agents,agent,user_facing_ui,0.5714285714285714,0.375,14,40.0,40,0.766102414833859
+multimodal-ai-agents,Multimodal AI Agents,agent,hi_n_built_with,0.07142857142857142,0.025,14,40.0,40,1.0736109864626924
+multimodal-ai-agents,Multimodal AI Agents,agent,hi_tech_rarity,0.35714285714285715,0.2,14,40.0,40,0.794630219471351
+multimodal-ai-agents,Multimodal AI Agents,agent,hi_desc_words,0.21428571428571427,0.15,14,40.0,40,0.4795730802618863
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,scope_narrow,0.6666666666666666,0.8181818181818182,3,11.0,11,-0.8241754429663496
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,scope_broad,0.0,0.09090909090909091,3,11.0,11,0.0
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,specific_problem,0.0,0.18181818181818182,3,11.0,11,-0.6109090823229733
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,agentic_impl,0.0,0.0,3,11.0,11,1.1895840668738364
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,agent_washing,0.0,0.0,3,11.0,11,1.1895840668738364
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,persistent_memory,0.6666666666666666,0.2727272727272727,3,11.0,11,1.3981288187668937
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,human_in_loop,0.0,0.0,3,11.0,11,1.1895840668738364
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,real_api,0.3333333333333333,0.7272727272727273,3,11.0,11,-1.3981288187668934
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,uses_sponsor_tech,0.3333333333333333,0.0,3,11.0,11,2.624668592163159
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,multimodal,0.3333333333333333,0.18181818181818182,3,11.0,11,0.8241754429663495
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,has_numeric_claims,0.0,0.2727272727272727,3,11.0,11,-1.0586069540544105
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,has_live_demo,0.3333333333333333,0.5454545454545454,3,11.0,11,-0.6778797084291569
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,has_video,1.0,1.0,3,11.0,11,-1.1895840668738362
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,user_facing_ui,1.0,1.0,3,11.0,11,-1.1895840668738362
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,hi_n_built_with,0.0,0.18181818181818182,3,11.0,11,-0.6109090823229733
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,hi_tech_rarity,0.0,0.18181818181818182,3,11.0,11,-0.6109090823229733
+north-carolina-fidhacks-2026,North Carolina FidHacks 2026,finance,hi_desc_words,0.0,0.18181818181818182,3,11.0,11,-0.6109090823229733
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,scope_narrow,0.25,0.24,4,50.0,50,0.2776317365982794
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,scope_broad,0.5,0.44,4,50.0,50,0.23638877806423053
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,specific_problem,0.0,0.14,4,50.0,50,-0.4393666597838458
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,agentic_impl,0.0,0.0,4,50.0,50,2.41789593950504
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,agent_washing,0.25,0.04,4,50.0,50,2.117975205682079
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,persistent_memory,0.0,0.0,4,50.0,50,2.41789593950504
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,human_in_loop,0.0,0.0,4,50.0,50,2.41789593950504
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,real_api,0.75,0.52,4,50.0,50,0.7688262449457083
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,uses_sponsor_tech,0.0,0.1,4,50.0,50,-0.08426034361773997
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,multimodal,0.0,0.04,4,50.0,50,0.768048488733063
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,has_numeric_claims,0.0,0.22,4,50.0,50,-0.9632709407983476
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,has_live_demo,0.5,0.18,4,50.0,50,1.4744016286301573
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,has_video,0.75,0.68,4,50.0,50,0.10969891725642453
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,user_facing_ui,0.75,0.82,4,50.0,50,-0.6271037682429534
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,hi_n_built_with,0.0,0.24,4,50.0,50,-1.0722949803507362
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,hi_tech_rarity,0.0,0.2,4,50.0,50,-0.8472978603872037
+nus-fintech-summit-2026, NUS Fintech Summit 2026,finance,hi_desc_words,0.25,0.1,4,50.0,50,1.2656663733312759
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,scope_narrow,0.6666666666666666,0.125,3,64.0,64,2.405000098422115
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,scope_broad,0.3333333333333333,0.234375,3,64.0,64,0.6503070218834529
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,specific_problem,0.0,0.015625,3,64.0,64,1.7996646487351682
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,agentic_impl,0.6666666666666666,0.640625,3,64.0,64,-0.05786738232054857
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,agent_washing,0.0,0.125,3,64.0,64,-0.051735674399188976
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,persistent_memory,0.3333333333333333,0.359375,3,64.0,64,0.05786738232054853
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,human_in_loop,0.0,0.046875,3,64.0,64,0.9203640572617908
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,real_api,0.3333333333333333,0.734375,3,64.0,64,-1.509354453877118
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,uses_sponsor_tech,1.0,0.90625,3,64.0,64,-0.25131442828090605
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,multimodal,0.6666666666666666,0.40625,3,64.0,64,0.8843391320675528
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,has_numeric_claims,0.6666666666666666,0.328125,3,64.0,64,1.215533626727012
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,has_live_demo,0.0,0.34375,3,64.0,64,-1.3099213823353166
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,has_video,1.0,0.984375,3,64.0,64,-1.7996646487351684
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,user_facing_ui,0.6666666666666666,0.65625,3,64.0,64,-0.1251631429540059
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,hi_n_built_with,0.3333333333333333,0.1875,3,64.0,64,0.9242589015233319
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,hi_tech_rarity,0.6666666666666666,0.1875,3,64.0,64,1.9459101490553135
+nvidia-aws,Agentic AI Unleashed: AWS & NVIDIA Hackathon,agent,hi_desc_words,1.0,0.109375,3,64.0,64,3.9827920763163536
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,scope_narrow,0.23076923076923078,0.07894736842105263,13,38.0,38,1.2181574393178924
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,scope_broad,0.15384615384615385,0.07894736842105263,13,38.0,38,0.7907134244909529
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,specific_problem,0.0,0.0,13,38.0,38,1.0479685558493548
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,agentic_impl,0.6923076923076923,0.3684210526315789,13,38.0,38,1.2717388699543737
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,agent_washing,0.07692307692307693,0.13157894736842105,13,38.0,38,-0.3134661896074956
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,persistent_memory,0.07692307692307693,0.23684210526315788,13,38.0,38,-0.987165071460812
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,human_in_loop,0.0,0.0,13,38.0,38,1.0479685558493548
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,real_api,0.6153846153846154,0.5789473684210527,13,38.0,38,0.125163142954006
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,uses_sponsor_tech,0.8461538461538461,0.7105263157894737,13,38.0,38,0.6542173341917281
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,multimodal,0.38461538461538464,0.2631578947368421,13,38.0,38,0.5632107588532818
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,has_numeric_claims,0.15384615384615385,0.15789473684210525,13,38.0,38,0.083381608939051
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,has_live_demo,0.23076923076923078,0.21052631578947367,13,38.0,38,0.17904823144898546
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,has_video,0.38461538461538464,0.4473684210526316,13,38.0,38,-0.22946601705369685
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,user_facing_ui,0.38461538461538464,0.39473684210526316,13,38.0,38,-0.01915767403293303
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,hi_n_built_with,0.0,0.15789473684210525,13,38.0,38,-1.6863989535702288
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,hi_tech_rarity,0.23076923076923078,0.18421052631578946,13,38.0,38,0.3364722366212129
+nyc-ai-agents-hackathon,NYC - AI Agents Hackathon,agent,hi_desc_words,0.3076923076923077,0.18421052631578946,13,38.0,38,0.6878701234591015
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,scope_narrow,0.5,0.18181818181818182,4,55.0,55,1.466337068793427
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,scope_broad,0.25,0.12727272727272726,4,55.0,55,1.0193629170139695
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,specific_problem,0.0,0.01818181818181818,4,55.0,55,1.3955110162248145
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,agentic_impl,0.75,0.6,4,55.0,55,0.44926773076655735
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,agent_washing,0.0,0.2545454545454545,4,55.0,55,-1.1456797995260954
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,persistent_memory,0.0,0.3090909090909091,4,55.0,55,-1.4087672169719492
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,human_in_loop,0.0,0.10909090909090909,4,55.0,55,-0.16705408466316635
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,real_api,0.75,0.6363636363636364,4,55.0,55,0.2981900500501961
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,uses_sponsor_tech,0.5,0.5636363636363636,4,55.0,55,-0.2513144282809058
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,multimodal,0.25,0.32727272727272727,4,55.0,55,-0.1407276594951177
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,has_numeric_claims,0.5,0.2727272727272727,4,55.0,55,0.9604619501872926
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,has_live_demo,0.25,0.36363636363636365,4,55.0,55,-0.2981900500501961
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,has_video,1.0,0.9818181818181818,4,55.0,55,-1.3955110162248143
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,user_facing_ui,0.25,0.45454545454545453,4,55.0,55,-0.6682496289382185
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,hi_n_built_with,0.0,0.2545454545454545,4,55.0,55,-1.1456797995260954
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,hi_tech_rarity,0.25,0.23636363636363636,4,55.0,55,0.2995165300987838
+openclawagenthon,OpenClaw Agenthon Build Club x RISTEK Fasilkom UI,agent,hi_desc_words,0.0,0.2545454545454545,4,55.0,55,-1.1456797995260954
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,scope_narrow,0.0,0.1111111111111111,3,27.0,27,0.0
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,scope_broad,0.6666666666666666,0.37037037037037035,3,27.0,27,1.0216512475319814
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,specific_problem,0.3333333333333333,0.14814814814814814,3,27.0,27,1.1420974006078486
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,agentic_impl,0.0,0.2222222222222222,3,27.0,27,-0.7496593908232877
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,agent_washing,0.0,0.1111111111111111,3,27.0,27,0.0
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,persistent_memory,0.0,0.07407407407407407,3,27.0,27,0.37647757123491205
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,human_in_loop,0.0,0.0,3,27.0,27,2.0614230361771577
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,real_api,1.0,0.5925925925925926,3,27.0,27,1.5848968035179827
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,uses_sponsor_tech,0.3333333333333333,0.7407407407407407,3,27.0,27,-1.5163474893680884
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,multimodal,0.3333333333333333,0.18518518518518517,3,27.0,27,0.8979415932059586
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,has_numeric_claims,0.3333333333333333,0.3333333333333333,3,27.0,27,0.15565330971179356
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,has_live_demo,0.3333333333333333,0.3333333333333333,3,27.0,27,0.15565330971179356
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,has_video,0.0,0.14814814814814814,3,27.0,27,-0.2929871246814741
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,user_facing_ui,0.6666666666666666,0.5925925925925926,3,27.0,27,0.14981227822866028
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,hi_n_built_with,0.0,0.2222222222222222,3,27.0,27,-0.7496593908232877
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,hi_tech_rarity,0.0,0.18518518518518517,3,27.0,27,-0.5371429320833642
+paris-fintech-hackathon-2026,Paris Fintech Hackathon 2026,finance,hi_desc_words,0.0,0.2222222222222222,3,27.0,27,-0.7496593908232877
+production-agents-hackathon,Production Agents Hackathon,agent,scope_narrow,0.25,0.2037037037037037,12,54.0,54,0.3318850726143068
+production-agents-hackathon,Production Agents Hackathon,agent,scope_broad,0.16666666666666666,0.09259259259259259,12,54.0,54,0.7621400520468967
+production-agents-hackathon,Production Agents Hackathon,agent,specific_problem,0.08333333333333333,0.05555555555555555,12,54.0,54,0.6519369119132824
+production-agents-hackathon,Production Agents Hackathon,agent,agentic_impl,0.5833333333333334,0.4074074074074074,12,54.0,54,0.6778797084291568
+production-agents-hackathon,Production Agents Hackathon,agent,agent_washing,0.16666666666666666,0.2222222222222222,12,54.0,54,-0.21130909366720704
+production-agents-hackathon,Production Agents Hackathon,agent,persistent_memory,0.4166666666666667,0.42592592592592593,12,54.0,54,-0.01716780362236533
+production-agents-hackathon,Production Agents Hackathon,agent,human_in_loop,0.08333333333333333,0.037037037037037035,12,54.0,54,1.0076405104623831
+production-agents-hackathon,Production Agents Hackathon,agent,real_api,0.5,0.5,12,54.0,54,0.0
+production-agents-hackathon,Production Agents Hackathon,agent,uses_sponsor_tech,0.9166666666666666,0.8703703703703703,12,54.0,54,0.19105523676270902
+production-agents-hackathon,Production Agents Hackathon,agent,multimodal,0.5,0.2962962962962963,12,54.0,54,0.8472978603872037
+production-agents-hackathon,Production Agents Hackathon,agent,has_numeric_claims,0.25,0.35185185185185186,12,54.0,54,-0.3994105991994583
+production-agents-hackathon,Production Agents Hackathon,agent,has_live_demo,0.16666666666666666,0.16666666666666666,12,54.0,54,0.13133600206108695
+production-agents-hackathon,Production Agents Hackathon,agent,has_video,0.8333333333333334,0.6296296296296297,12,54.0,54,0.9145500873963713
+production-agents-hackathon,Production Agents Hackathon,agent,user_facing_ui,0.4166666666666667,0.46296296296296297,12,54.0,54,-0.16444311712244586
+production-agents-hackathon,Production Agents Hackathon,agent,hi_n_built_with,0.08333333333333333,0.14814814814814814,12,54.0,54,-0.3374957781640002
+production-agents-hackathon,Production Agents Hackathon,agent,hi_tech_rarity,0.16666666666666666,0.2222222222222222,12,54.0,54,-0.21130909366720704
+production-agents-hackathon,Production Agents Hackathon,agent,hi_desc_words,0.4166666666666667,0.09259259259259259,12,54.0,54,1.88706964903238
+qloo,Qloo Agentic Hackathon,agent,scope_narrow,0.3333333333333333,0.2900000000000001,3,1034.9999999999998,100,0.38357415509475384
+qloo,Qloo Agentic Hackathon,agent,scope_broad,0.0,0.04000000000000001,3,1034.9999999999998,100,1.2206418292346937
+qloo,Qloo Agentic Hackathon,agent,specific_problem,0.0,0.030000000000000002,3,1034.9999999999998,100,1.5147116689656226
+qloo,Qloo Agentic Hackathon,agent,agentic_impl,0.6666666666666666,0.47000000000000014,3,1034.9999999999998,100,0.6308536874025042
+qloo,Qloo Agentic Hackathon,agent,agent_washing,0.3333333333333333,0.18000000000000005,3,1034.9999999999998,100,1.0034305802683678
+qloo,Qloo Agentic Hackathon,agent,persistent_memory,0.0,0.14,3,1034.9999999999998,100,-0.13350332126713044
+qloo,Qloo Agentic Hackathon,agent,human_in_loop,0.0,0.030000000000000002,3,1034.9999999999998,100,1.5147116689656226
+qloo,Qloo Agentic Hackathon,agent,real_api,0.6666666666666666,0.46000000000000013,3,1034.9999999999998,100,0.6710128398692077
+qloo,Qloo Agentic Hackathon,agent,uses_sponsor_tech,1.0,0.96,3,1034.9999999999998,100,-1.2206418292346932
+qloo,Qloo Agentic Hackathon,agent,multimodal,0.6666666666666666,0.23000000000000007,3,1034.9999999999998,100,1.7176658285726374
+qloo,Qloo Agentic Hackathon,agent,has_numeric_claims,0.6666666666666666,0.3800000000000001,3,1034.9999999999998,100,0.9998822392163785
+qloo,Qloo Agentic Hackathon,agent,has_live_demo,1.0,0.8800000000000001,3,1034.9999999999998,100,-0.043051149760778264
+qloo,Qloo Agentic Hackathon,agent,has_video,1.0,0.5200000000000001,3,1034.9999999999998,100,1.8659447850895174
+qloo,Qloo Agentic Hackathon,agent,user_facing_ui,0.6666666666666666,0.8300000000000002,3,1034.9999999999998,100,-1.072545822600234
+qloo,Qloo Agentic Hackathon,agent,hi_n_built_with,0.3333333333333333,0.2900000000000001,3,1034.9999999999998,100,0.38357415509475384
+qloo,Qloo Agentic Hackathon,agent,hi_tech_rarity,0.3333333333333333,0.21000000000000002,3,1034.9999999999998,100,0.8124133175454628
+qloo,Qloo Agentic Hackathon,agent,hi_desc_words,0.0,0.14,3,1034.9999999999998,100,-0.13350332126713044
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,scope_narrow,0.4444444444444444,0.25999999999999984,18,1389.0000000000016,100,0.8337622437274672
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,scope_broad,0.16666666666666666,0.1999999999999999,18,1389.0000000000016,100,-0.10313106972210816
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,specific_problem,0.2222222222222222,0.09999999999999995,18,1389.0000000000016,100,1.02395996415652
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,agentic_impl,1.0,0.8099999999999998,18,1389.0000000000016,100,2.162356219779105
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,agent_washing,0.0,0.049999999999999975,18,1389.0000000000016,100,-0.6732737201048018
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,persistent_memory,0.2777777777777778,0.3799999999999998,18,1389.0000000000016,100,-0.408759781895206
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,human_in_loop,0.3333333333333333,0.1699999999999999,18,1389.0000000000016,100,0.9300191635921994
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,real_api,0.9444444444444444,0.8799999999999999,18,1389.0000000000016,100,0.4668919033049102
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,uses_sponsor_tech,1.0,0.96,18,1389.0000000000016,100,0.4414482104280616
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,multimodal,0.5,0.4299999999999998,18,1389.0000000000016,100,0.28164568911319054
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,has_numeric_claims,0.3888888888888889,0.28999999999999987,18,1389.0000000000016,100,0.467206395182521
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,has_live_demo,0.8888888888888888,0.5599999999999997,18,1389.0000000000016,100,1.6460827749022855
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,has_video,1.0,1.0,18,1389.0000000000016,100,-4.31892851709828
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,user_facing_ui,0.7777777777777778,0.6599999999999997,18,1389.0000000000016,100,0.5072899517715086
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,hi_n_built_with,0.2222222222222222,0.1799999999999999,18,1389.0000000000016,100,0.34471728666654167
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,hi_tech_rarity,0.05555555555555555,0.22999999999999987,18,1389.0000000000016,100,-1.2495210497741802
+rapid-agent,Google Cloud Rapid Agent Hackathon,agent,hi_desc_words,0.3333333333333333,0.13999999999999993,18,1389.0000000000016,100,1.1592140598851421
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,scope_narrow,0.3333333333333333,0.05,9,20.0,20,1.9459101490553132
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,scope_broad,0.1111111111111111,0.15,9,20.0,20,-0.12516314295400605
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,specific_problem,0.0,0.0,9,20.0,20,0.7691330875378671
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,agentic_impl,0.0,0.4,9,20.0,20,-2.558776498354456
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,agent_washing,0.2222222222222222,0.15,9,20.0,20,0.5108256237659906
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,persistent_memory,0.3333333333333333,0.15,9,20.0,20,0.9903987040278769
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,human_in_loop,0.0,0.0,9,20.0,20,0.7691330875378671
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,real_api,0.5555555555555556,0.55,9,20.0,20,0.009615458699441973
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,uses_sponsor_tech,0.4444444444444444,0.45,9,20.0,20,-0.00961545869944187
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,multimodal,0.1111111111111111,0.2,9,20.0,20,-0.43531807125784533
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,has_numeric_claims,0.2222222222222222,0.25,9,20.0,20,-0.06252035698133405
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,has_live_demo,0.2222222222222222,0.05,9,20.0,20,1.466337068793427
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,has_video,1.0,1.0,9,20.0,20,-0.7691330875378672
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,user_facing_ui,0.7777777777777778,0.65,9,20.0,20,0.5108256237659906
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,hi_n_built_with,0.1111111111111111,0.15,9,20.0,20,-0.12516314295400605
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,hi_tech_rarity,0.4444444444444444,0.25,9,20.0,20,0.8354212362246246
+sdxucsd-agent-hackathon,SDxUCSD Agent Hackathon,finance,hi_desc_words,0.1111111111111111,0.2,9,20.0,20,-0.43531807125784533
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,scope_narrow,0.1,0.12903225806451613,10,31.0,31,-0.03571808260207923
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,scope_broad,0.1,0.16129032258064516,10,31.0,31,-0.2734300497445795
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,specific_problem,0.0,0.0,10,31.0,31,1.0986122886681098
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,agentic_impl,0.7,0.3548387096774194,10,31.0,31,1.3402179028220547
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,agent_washing,0.0,0.1935483870967742,10,31.0,31,-1.677646162460634
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,persistent_memory,0.6,0.5806451612903226,10,31.0,31,0.05264373348542188
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,human_in_loop,0.0,0.03225806451612903,10,31.0,31,-0.032260862218221435
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,real_api,0.6,0.5806451612903226,10,31.0,31,0.05264373348542188
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,uses_sponsor_tech,0.9,0.6451612903225806,10,31.0,31,1.2677488397231726
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,multimodal,0.5,0.3225806451612903,10,31.0,31,0.7166776779701396
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,has_numeric_claims,0.5,0.16129032258064516,10,31.0,31,1.5723966407537513
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,has_live_demo,0.3,0.1935483870967742,10,31.0,31,0.6047362232158924
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,has_video,0.8,0.6129032258064516,10,31.0,31,0.7790896103606701
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,user_facing_ui,0.6,0.3870967741935484,10,31.0,31,0.8124106013867629
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,hi_n_built_with,0.1,0.16129032258064516,10,31.0,31,-0.2734300497445795
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,hi_tech_rarity,0.2,0.3225806451612903,10,31.0,31,-0.5070977536519762
+self-evolving-agents-hack,Self-Evolving Agents Hack,agent,hi_desc_words,0.0,0.16129032258064516,10,31.0,31,-1.4721257969696717
+self-improving-agents-hack,Self Improving Agents Hack,agent,scope_narrow,0.2222222222222222,0.1864406779661017,9,59.0,59,0.3406044739061235
+self-improving-agents-hack,Self Improving Agents Hack,agent,scope_broad,0.0,0.15254237288135594,9,59.0,59,-1.2737574414916215
+self-improving-agents-hack,Self Improving Agents Hack,agent,specific_problem,0.0,0.01694915254237288,9,59.0,59,0.719122666963206
+self-improving-agents-hack,Self Improving Agents Hack,agent,agentic_impl,0.2222222222222222,0.423728813559322,9,59.0,59,-0.796331416795176
+self-improving-agents-hack,Self Improving Agents Hack,agent,agent_washing,0.3333333333333333,0.2542372881355932,9,59.0,59,0.43560995684077003
+self-improving-agents-hack,Self Improving Agents Hack,agent,persistent_memory,0.5555555555555556,0.7627118644067796,9,59.0,59,-0.9428929810682247
+self-improving-agents-hack,Self Improving Agents Hack,agent,human_in_loop,0.0,0.0847457627118644,9,59.0,59,-0.6509863697356674
+self-improving-agents-hack,Self Improving Agents Hack,agent,real_api,0.6666666666666666,0.6949152542372882,9,59.0,59,-0.18888348674615038
+self-improving-agents-hack,Self Improving Agents Hack,agent,uses_sponsor_tech,1.0,0.8983050847457628,9,59.0,59,0.8365595021660707
+self-improving-agents-hack,Self Improving Agents Hack,agent,multimodal,1.0,0.6271186440677966,9,59.0,59,2.4336133554004498
+self-improving-agents-hack,Self Improving Agents Hack,agent,has_numeric_claims,0.3333333333333333,0.23728813559322035,9,59.0,59,0.5245244681241527
+self-improving-agents-hack,Self Improving Agents Hack,agent,has_live_demo,0.3333333333333333,0.3050847457627119,9,59.0,59,0.1888834867461497
+self-improving-agents-hack,Self Improving Agents Hack,agent,has_video,0.6666666666666666,0.559322033898305,9,59.0,59,0.38463850256737925
+self-improving-agents-hack,Self Improving Agents Hack,agent,user_facing_ui,0.5555555555555556,0.5932203389830508,9,59.0,59,-0.17018888346853756
+self-improving-agents-hack,Self Improving Agents Hack,agent,hi_n_built_with,0.2222222222222222,0.2033898305084746,9,59.0,59,0.23638877806423034
+self-improving-agents-hack,Self Improving Agents Hack,agent,hi_tech_rarity,0.0,0.2711864406779661,9,59.0,59,-1.975038421978337
+self-improving-agents-hack,Self Improving Agents Hack,agent,hi_desc_words,0.2222222222222222,0.1864406779661017,9,59.0,59,0.3406044739061235
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,scope_narrow,0.3157894736842105,0.23809523809523808,19,42.0,42,0.3989773236294217
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,scope_broad,0.05263157894736842,0.07142857142857142,19,42.0,42,-0.0887679205644065
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,specific_problem,0.0,0.0,19,42.0,42,0.7790896103606699
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,agentic_impl,0.7368421052631579,0.5714285714285714,19,42.0,42,0.688498171721701
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,agent_washing,0.15789473684210525,0.16666666666666666,19,42.0,42,0.004032263527938451
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,persistent_memory,0.3684210526315789,0.30952380952380953,19,42.0,42,0.2708749541353997
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,human_in_loop,0.10526315789473684,0.09523809523809523,19,42.0,42,0.20067069546215105
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,real_api,0.3684210526315789,0.3333333333333333,19,42.0,42,0.16492981408208557
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,uses_sponsor_tech,1.0,0.8809523809523809,19,42.0,42,1.7439688053917066
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,multimodal,0.631578947368421,0.4523809523809524,19,42.0,42,0.6974115793464029
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,has_numeric_claims,0.3157894736842105,0.30952380952380953,19,42.0,42,0.05081306935859795
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,has_live_demo,0.21052631578947367,0.30952380952380953,19,42.0,42,-0.4550620492475365
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,has_video,0.8421052631578947,0.6904761904761905,19,42.0,42,0.7688968345097764
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,user_facing_ui,0.47368421052631576,0.40476190476190477,19,42.0,42,0.2763941126779294
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,hi_n_built_with,0.2631578947368421,0.11904761904761904,19,42.0,42,0.9501922835498364
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,hi_tech_rarity,0.2631578947368421,0.19047619047619047,19,42.0,42,0.4314926033529397
+ship-to-prod,Ship to Prod - Agentic Engineering Hackathon,agent,hi_desc_words,0.10526315789473684,0.21428571428571427,19,42.0,42,-0.6856565088307877
+slackhack,Slack Agent Builder Challenge,agent,scope_narrow,0.4444444444444444,0.23000000000000004,9,505.0,100,1.004629988093405
+slackhack,Slack Agent Builder Challenge,agent,scope_broad,0.0,0.06000000000000001,9,505.0,100,-0.20821790109753427
+slackhack,Slack Agent Builder Challenge,agent,specific_problem,0.0,0.010000000000000002,9,505.0,100,1.557270786740244
+slackhack,Slack Agent Builder Challenge,agent,agentic_impl,0.8888888888888888,0.7300000000000002,9,505.0,100,0.7422834253696189
+slackhack,Slack Agent Builder Challenge,agent,agent_washing,0.0,0.09000000000000001,9,505.0,100,-0.6406576487397664
+slackhack,Slack Agent Builder Challenge,agent,persistent_memory,0.4444444444444444,0.2800000000000001,9,505.0,100,0.7416352755532394
+slackhack,Slack Agent Builder Challenge,agent,human_in_loop,0.2222222222222222,0.24000000000000005,9,505.0,100,0.05125220890920694
+slackhack,Slack Agent Builder Challenge,agent,real_api,0.8888888888888888,0.99,9,505.0,100,-2.7671087105185777
+slackhack,Slack Agent Builder Challenge,agent,uses_sponsor_tech,1.0,1.0,9,505.0,100,-3.974256239854031
+slackhack,Slack Agent Builder Challenge,agent,multimodal,0.3333333333333333,0.19,9,505.0,100,0.8269950482036496
+slackhack,Slack Agent Builder Challenge,agent,has_numeric_claims,0.5555555555555556,0.19,9,505.0,100,1.6467049520720243
+slackhack,Slack Agent Builder Challenge,agent,has_live_demo,0.5555555555555556,0.39000000000000007,9,505.0,100,0.6470692124965685
+slackhack,Slack Agent Builder Challenge,agent,has_video,1.0,0.98,9,505.0,100,-0.9000725367707963
+slackhack,Slack Agent Builder Challenge,agent,user_facing_ui,0.2222222222222222,0.3100000000000001,9,505.0,100,-0.3002478691896051
+slackhack,Slack Agent Builder Challenge,agent,hi_n_built_with,0.3333333333333333,0.25000000000000006,9,505.0,100,0.47693976735112537
+slackhack,Slack Agent Builder Challenge,agent,hi_tech_rarity,0.2222222222222222,0.25000000000000006,9,505.0,100,-0.00263331291076088
+slackhack,Slack Agent Builder Challenge,agent,hi_desc_words,0.5555555555555556,0.19000000000000003,9,505.0,100,1.6467049520720238
+splunk,Splunk Agentic Ops Hackathon,agent,scope_narrow,0.7142857142857143,0.41000000000000003,7,304.00000000000006,100,1.151203020280422
+splunk,Splunk Agentic Ops Hackathon,agent,scope_broad,0.2857142857142857,0.24000000000000002,7,304.00000000000006,100,0.3595542440217908
+splunk,Splunk Agentic Ops Hackathon,agent,specific_problem,0.2857142857142857,0.08,7,304.00000000000006,100,1.6353251136272366
+splunk,Splunk Agentic Ops Hackathon,agent,agentic_impl,1.0,0.7499999999999997,7,304.00000000000006,100,1.6138047316004425
+splunk,Splunk Agentic Ops Hackathon,agent,agent_washing,0.0,0.06,7,304.00000000000006,100,0.01819001084358438
+splunk,Splunk Agentic Ops Hackathon,agent,persistent_memory,0.0,0.35000000000000003,7,304.00000000000006,100,-2.0911720654287045
+splunk,Splunk Agentic Ops Hackathon,agent,human_in_loop,0.42857142857142855,0.27,7,304.00000000000006,100,0.7394855376518455
+splunk,Splunk Agentic Ops Hackathon,agent,real_api,0.7142857142857143,0.8099999999999997,7,304.00000000000006,100,-0.6549620387477578
+splunk,Splunk Agentic Ops Hackathon,agent,uses_sponsor_tech,1.0,0.92,7,304.00000000000006,100,0.28426772711070286
+splunk,Splunk Agentic Ops Hackathon,agent,multimodal,0.0,0.16,7,304.00000000000006,100,-1.0580931483063543
+splunk,Splunk Agentic Ops Hackathon,agent,has_numeric_claims,0.5714285714285714,0.38,7,304.00000000000006,100,0.7391930275974679
+splunk,Splunk Agentic Ops Hackathon,agent,has_live_demo,0.2857142857142857,0.32000000000000006,7,304.00000000000006,100,-0.0373963866911643
+splunk,Splunk Agentic Ops Hackathon,agent,has_video,1.0,1.0,7,304.00000000000006,100,-3.703768066607687
+splunk,Splunk Agentic Ops Hackathon,agent,user_facing_ui,0.42857142857142855,0.6999999999999997,7,304.00000000000006,100,-1.0954916744957903
+splunk,Splunk Agentic Ops Hackathon,agent,hi_n_built_with,0.14285714285714285,0.16,7,304.00000000000006,100,0.18361998400242885
+splunk,Splunk Agentic Ops Hackathon,agent,hi_tech_rarity,0.42857142857142855,0.24,7,304.00000000000006,100,0.8966971761051552
+splunk,Splunk Agentic Ops Hackathon,agent,hi_desc_words,0.2857142857142857,0.19,7,304.00000000000006,100,0.6549620387477598
+syndicate-by-maximor,Syndicate by Maximor,finance,scope_narrow,0.25,0.3770491803278688,4,61.0,61,-0.3536400402435783
+syndicate-by-maximor,Syndicate by Maximor,finance,scope_broad,0.0,0.26229508196721313,4,61.0,61,-1.1828726322858498
+syndicate-by-maximor,Syndicate by Maximor,finance,specific_problem,0.25,0.19672131147540983,4,61.0,61,0.5289461648791853
+syndicate-by-maximor,Syndicate by Maximor,finance,agentic_impl,1.0,0.7868852459016393,4,61.0,61,0.9183504648371656
+syndicate-by-maximor,Syndicate by Maximor,finance,agent_washing,0.0,0.08196721311475409,4,61.0,61,0.13226796857775067
+syndicate-by-maximor,Syndicate by Maximor,finance,persistent_memory,0.75,0.4098360655737705,4,61.0,61,1.2059316688112691
+syndicate-by-maximor,Syndicate by Maximor,finance,human_in_loop,0.25,0.4426229508196721,4,61.0,61,-0.6205245410224153
+syndicate-by-maximor,Syndicate by Maximor,finance,real_api,0.75,0.639344262295082,4,61.0,61,0.28451249769050185
+syndicate-by-maximor,Syndicate by Maximor,finance,uses_sponsor_tech,0.75,0.4918032786885246,4,61.0,61,0.8795587226054251
+syndicate-by-maximor,Syndicate by Maximor,finance,multimodal,0.0,0.14754098360655737,4,61.0,61,-0.4877032063451364
+syndicate-by-maximor,Syndicate by Maximor,finance,has_numeric_claims,0.75,0.29508196721311475,4,61.0,61,1.702288066397563
+syndicate-by-maximor,Syndicate by Maximor,finance,has_live_demo,0.25,0.45901639344262296,4,61.0,61,-0.6856565088307881
+syndicate-by-maximor,Syndicate by Maximor,finance,has_video,1.0,0.6065573770491803,4,61.0,61,1.7715567619105355
+syndicate-by-maximor,Syndicate by Maximor,finance,user_facing_ui,0.75,0.7213114754098361,4,61.0,61,-0.0859904478555224
+syndicate-by-maximor,Syndicate by Maximor,finance,hi_n_built_with,0.25,0.2786885245901639,4,61.0,61,0.08599044785552251
+syndicate-by-maximor,Syndicate by Maximor,finance,hi_tech_rarity,0.0,0.22950819672131148,4,61.0,61,-1.0106435157221527
+syndicate-by-maximor,Syndicate by Maximor,finance,hi_desc_words,0.5,0.13114754098360656,4,61.0,61,1.8396154904056903
+the-fintech-hackathon,The FinTech Hackathon,finance,scope_narrow,0.0,0.21428571428571427,4,28.0,28,-0.9555114450274363
+the-fintech-hackathon,The FinTech Hackathon,finance,scope_broad,0.0,0.21428571428571427,4,28.0,28,-0.9555114450274363
+the-fintech-hackathon,The FinTech Hackathon,finance,specific_problem,0.0,0.03571428571428571,4,28.0,28,0.7114963192281419
+the-fintech-hackathon,The FinTech Hackathon,finance,agentic_impl,0.25,0.03571428571428571,4,28.0,28,2.0614230361771577
+the-fintech-hackathon,The FinTech Hackathon,finance,agent_washing,0.0,0.0,4,28.0,28,1.8458266904983307
+the-fintech-hackathon,The FinTech Hackathon,finance,persistent_memory,0.5,0.14285714285714285,4,28.0,28,1.6945957207744071
+the-fintech-hackathon,The FinTech Hackathon,finance,human_in_loop,0.0,0.03571428571428571,4,28.0,28,0.7114963192281419
+the-fintech-hackathon,The FinTech Hackathon,finance,real_api,0.75,0.6785714285714286,4,28.0,28,0.1281751934239976
+the-fintech-hackathon,The FinTech Hackathon,finance,uses_sponsor_tech,0.0,0.03571428571428571,4,28.0,28,0.7114963192281419
+the-fintech-hackathon,The FinTech Hackathon,finance,multimodal,0.0,0.21428571428571427,4,28.0,28,-0.9555114450274363
+the-fintech-hackathon,The FinTech Hackathon,finance,has_numeric_claims,0.0,0.2857142857142857,4,28.0,28,-1.3168658546881278
+the-fintech-hackathon,The FinTech Hackathon,finance,has_live_demo,0.0,0.03571428571428571,4,28.0,28,0.7114963192281419
+the-fintech-hackathon,The FinTech Hackathon,finance,has_video,1.0,1.0,4,28.0,28,-1.845826690498331
+the-fintech-hackathon,The FinTech Hackathon,finance,user_facing_ui,0.5,0.6785714285714286,4,28.0,28,-0.7191226669632061
+the-fintech-hackathon,The FinTech Hackathon,finance,hi_n_built_with,0.0,0.17857142857142858,4,28.0,28,-0.7449722484245315
+the-fintech-hackathon,The FinTech Hackathon,finance,hi_tech_rarity,0.25,0.32142857142857145,4,28.0,28,-0.12817519342399764
+the-fintech-hackathon,The FinTech Hackathon,finance,hi_desc_words,0.0,0.14285714285714285,4,28.0,28,-0.5026288565618123
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,scope_narrow,0.29411764705882354,0.16,17,25.0,25,0.7429949862875128
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,scope_broad,0.058823529411764705,0.16,17,25.0,25,-0.8339197344410276
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,specific_problem,0.058823529411764705,0.0,17,25.0,25,1.5339303599259553
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,agentic_impl,0.5882352941176471,0.2,17,25.0,25,1.65214903052715
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,agent_washing,0.17647058823529413,0.12,17,25.0,25,0.4393666597838457
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,persistent_memory,0.35294117647058826,0.16,17,25.0,25,0.9934306798897301
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,human_in_loop,0.11764705882352941,0.04,17,25.0,25,0.968658717391471
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,real_api,0.9411764705882353,0.84,17,25.0,25,0.8339197344410275
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,uses_sponsor_tech,1.0,0.72,17,25.0,25,2.6524803499473992
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,multimodal,0.47058823529411764,0.4,17,25.0,25,0.27823913165149905
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,has_numeric_claims,0.23529411764705882,0.24,17,25.0,25,0.0
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,has_live_demo,0.23529411764705882,0.24,17,25.0,25,0.0
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,has_video,0.47058823529411764,0.36,17,25.0,25,0.44084294718981526
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,user_facing_ui,0.47058823529411764,0.4,17,25.0,25,0.27823913165149905
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,hi_n_built_with,0.29411764705882354,0.16,17,25.0,25,0.7429949862875128
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,hi_tech_rarity,0.17647058823529413,0.28,17,25.0,25,-0.5185179693891463
+the-future-of-agents-hackathon,The Future of Agents Hackathon,agent,hi_desc_words,0.23529411764705882,0.12,17,25.0,25,0.7621400520468967
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,scope_narrow,0.2857142857142857,0.22000000000000006,7,205.99999999999997,100,0.4693437155067451
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,scope_broad,0.14285714285714285,0.13000000000000003,7,205.99999999999997,100,0.4189091824332705
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,specific_problem,0.0,0.0,7,205.99999999999997,100,3.3153973918588227
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,agentic_impl,0.5714285714285714,0.37000000000000005,7,205.99999999999997,100,0.780837978113756
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,agent_washing,0.14285714285714285,0.09000000000000001,7,205.99999999999997,100,0.8233500760779686
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,persistent_memory,0.2857142857142857,0.18000000000000002,7,205.99999999999997,100,0.7174514846538153
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,human_in_loop,0.14285714285714285,0.010000000000000002,7,205.99999999999997,100,2.9139302066151807
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,real_api,0.14285714285714285,0.65,7,205.99999999999997,100,-2.082192575051726
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,uses_sponsor_tech,1.0,0.8300000000000001,7,205.99999999999997,100,1.1336794774964025
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,multimodal,0.7142857142857143,0.3400000000000001,7,205.99999999999997,100,1.4483089669436413
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,has_numeric_claims,0.14285714285714285,0.16000000000000003,7,205.99999999999997,100,0.17972035601323863
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,has_live_demo,0.7142857142857143,0.4500000000000001,7,205.99999999999997,100,0.9881521603649546
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,has_video,1.0,0.7800000000000001,7,205.99999999999997,100,1.4502491252311935
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,user_facing_ui,0.5714285714285714,0.68,7,205.99999999999997,100,-0.49846407751825283
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,hi_n_built_with,0.0,0.16000000000000003,7,205.99999999999997,100,-1.0619927762955446
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,hi_tech_rarity,0.42857142857142855,0.21000000000000002,7,205.99999999999997,100,1.065186924142973
+tidb-2025-hackathon,TiDB AgentX Hackathon 2025,agent,hi_desc_words,0.42857142857142855,0.17000000000000004,7,205.99999999999997,100,1.3230562953249008
+uipath-agenthack,UiPath AgentHack,agent,scope_narrow,0.25,0.21000000000000002,12,188.99999999999997,100,0.31722078595705355
+uipath-agenthack,UiPath AgentHack,agent,scope_broad,0.3333333333333333,0.2700000000000001,12,188.99999999999997,100,0.3525007666064925
+uipath-agenthack,UiPath AgentHack,agent,specific_problem,0.25,0.08000000000000002,12,188.99999999999997,100,1.4141558514770016
+uipath-agenthack,UiPath AgentHack,agent,agentic_impl,1.0,0.89,12,188.99999999999997,100,1.1489320391557052
+uipath-agenthack,UiPath AgentHack,agent,agent_washing,0.0,0.030000000000000006,12,188.99999999999997,100,0.17543675470928288
+uipath-agenthack,UiPath AgentHack,agent,persistent_memory,0.16666666666666666,0.11000000000000001,12,188.99999999999997,100,0.6348592604231725
+uipath-agenthack,UiPath AgentHack,agent,human_in_loop,0.5833333333333334,0.79,12,188.99999999999997,100,-1.0055946877643414
+uipath-agenthack,UiPath AgentHack,agent,real_api,0.8333333333333334,0.77,12,188.99999999999997,100,0.2347800284296616
+uipath-agenthack,UiPath AgentHack,agent,uses_sponsor_tech,1.0,0.9899999999999999,12,188.99999999999997,100,-1.1441961492438901
+uipath-agenthack,UiPath AgentHack,agent,multimodal,0.16666666666666666,0.28,12,188.99999999999997,100,-0.4963592094381943
+uipath-agenthack,UiPath AgentHack,agent,has_numeric_claims,0.5,0.25000000000000006,12,188.99999999999997,100,1.0916070060797007
+uipath-agenthack,UiPath AgentHack,agent,has_live_demo,0.16666666666666666,0.26000000000000006,12,188.99999999999997,100,-0.39567093491071503
+uipath-agenthack,UiPath AgentHack,agent,has_video,1.0,0.9899999999999999,12,188.99999999999997,100,-1.1441961492438901
+uipath-agenthack,UiPath AgentHack,agent,user_facing_ui,0.4166666666666667,0.4200000000000001,12,188.99999999999997,100,0.010890243422952223
+uipath-agenthack,UiPath AgentHack,agent,hi_n_built_with,0.25,0.18,12,188.99999999999997,100,0.5064494096576682
+uipath-agenthack,UiPath AgentHack,agent,hi_tech_rarity,0.4166666666666667,0.25000000000000006,12,188.99999999999997,100,0.7814520777758613
+uipath-agenthack,UiPath AgentHack,agent,hi_desc_words,0.3333333333333333,0.17,12,188.99999999999997,100,0.9373788432875472
+webmcp,The WebMCP Challenge,agent,scope_narrow,0.2,0.09999999999999999,10,2459.0000000000064,100,0.971643765191236
+webmcp,The WebMCP Challenge,agent,scope_broad,0.0,0.11,10,2459.0000000000064,100,-0.955399691744831
+webmcp,The WebMCP Challenge,agent,specific_problem,0.0,0.0,10,2459.0000000000064,100,5.456338099071919
+webmcp,The WebMCP Challenge,agent,agentic_impl,1.0,0.9300000000000002,10,2459.0000000000064,100,0.4605150486182143
+webmcp,The WebMCP Challenge,agent,agent_washing,0.0,0.009999999999999998,10,2459.0000000000064,100,1.530673275746236
+webmcp,The WebMCP Challenge,agent,persistent_memory,0.0,0.17999999999999997,10,2459.0000000000064,100,-1.5290560095623786
+webmcp,The WebMCP Challenge,agent,human_in_loop,0.1,0.20999999999999996,10,2459.0000000000064,100,-0.5216117151521656
+webmcp,The WebMCP Challenge,agent,real_api,0.2,0.22999999999999993,10,2459.0000000000064,100,-0.01608386284413596
+webmcp,The WebMCP Challenge,agent,uses_sponsor_tech,1.0,0.9699999999999999,10,2459.0000000000064,100,-0.42503089674955474
+webmcp,The WebMCP Challenge,agent,multimodal,0.4,0.18999999999999997,10,2459.0000000000064,100,1.081466784021917
+webmcp,The WebMCP Challenge,agent,has_numeric_claims,0.1,0.19999999999999998,10,2459.0000000000064,100,-0.4602943502946859
+webmcp,The WebMCP Challenge,agent,has_live_demo,0.9,0.8600000000000001,10,2459.0000000000064,100,0.03175165305766617
+webmcp,The WebMCP Challenge,agent,has_video,1.0,0.99,10,2459.0000000000064,100,-1.5306732757462351
+webmcp,The WebMCP Challenge,agent,user_facing_ui,1.0,0.89,10,2459.0000000000064,100,0.955399691744831
+webmcp,The WebMCP Challenge,agent,hi_n_built_with,0.4,0.24999999999999994,10,2459.0000000000064,100,0.7303455765419935
+webmcp,The WebMCP Challenge,agent,hi_tech_rarity,0.2,0.22999999999999998,10,2459.0000000000064,100,-0.016083862844136185
+webmcp,The WebMCP Challenge,agent,hi_desc_words,0.5,0.22,10,2459.0000000000064,100,1.265003203126134
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,scope_narrow,0.3333333333333333,0.5,3,8.0,8,-0.5108256237659907
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,scope_broad,0.3333333333333333,0.25,3,8.0,8,0.44468582126144557
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,specific_problem,0.0,0.125,3,8.0,8,-0.33647223662121306
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,agentic_impl,0.0,0.0,3,8.0,8,0.8873031950009027
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,agent_washing,0.0,0.0,3,8.0,8,0.8873031950009027
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,persistent_memory,0.3333333333333333,0.375,3,8.0,8,-0.058840500022933465
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,human_in_loop,0.0,0.0,3,8.0,8,0.8873031950009027
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,real_api,0.3333333333333333,0.5,3,8.0,8,-0.5108256237659907
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,uses_sponsor_tech,0.0,0.0,3,8.0,8,0.8873031950009027
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,multimodal,0.3333333333333333,0.125,3,8.0,8,1.0986122886681096
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,has_numeric_claims,0.3333333333333333,0.25,3,8.0,8,0.44468582126144557
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,has_live_demo,0.3333333333333333,0.5,3,8.0,8,-0.5108256237659907
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,has_video,1.0,1.0,3,8.0,8,-0.8873031950009028
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,user_facing_ui,1.0,1.0,3,8.0,8,-0.8873031950009028
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,hi_n_built_with,0.3333333333333333,0.375,3,8.0,8,-0.058840500022933465
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,hi_tech_rarity,0.6666666666666666,0.125,3,8.0,8,2.120263536200091
+westlake-fidhacks-2026,Westlake FidHacks 2026,finance,hi_desc_words,0.0,0.25,3,8.0,8,-0.9903987040278771
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,scope_narrow,0.25,0.46153846153846156,4,13.0,13,-0.7041970167465303
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,scope_broad,0.25,0.0,4,13.0,13,2.4485390056171252
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,specific_problem,0.0,0.0,4,13.0,13,1.0986122886681098
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,agentic_impl,0.25,0.0,4,13.0,13,2.4485390056171252
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,agent_washing,0.0,0.0,4,13.0,13,1.0986122886681098
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,persistent_memory,0.0,0.07692307692307693,4,13.0,13,-0.07696104113612832
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,human_in_loop,0.0,0.0,4,13.0,13,1.0986122886681098
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,real_api,0.25,0.23076923076923078,4,13.0,13,0.25131442828090617
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,uses_sponsor_tech,0.0,0.07692307692307693,4,13.0,13,-0.07696104113612832
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,multimodal,0.25,0.23076923076923078,4,13.0,13,0.25131442828090617
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,has_numeric_claims,0.0,0.23076923076923078,4,13.0,13,-1.0986122886681098
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,has_live_demo,0.5,0.5384615384615384,4,13.0,13,-0.1431008436406733
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,has_video,0.5,0.9230769230769231,4,13.0,13,-2.1202635362000914
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,user_facing_ui,0.75,0.8461538461538461,4,13.0,13,-0.6787584431078456
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,hi_n_built_with,0.25,0.23076923076923078,4,13.0,13,0.25131442828090617
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,hi_tech_rarity,0.25,0.23076923076923078,4,13.0,13,0.25131442828090617
+wisestart-2026-tll,WiseStart 2026 Hackathon: Tallinn,finance,hi_desc_words,0.5,0.23076923076923078,4,13.0,13,1.0986122886681098
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,scope_narrow,0.0,0.16666666666666666,6,12.0,12,-1.129864832172214
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,scope_broad,0.8333333333333334,0.3333333333333333,6,12.0,12,1.9352717508502577
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,specific_problem,0.0,0.08333333333333333,6,12.0,12,-0.5280674302004967
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,agentic_impl,0.0,0.08333333333333333,6,12.0,12,-0.5280674302004967
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,agent_washing,0.0,0.08333333333333333,6,12.0,12,-0.5280674302004967
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,persistent_memory,0.0,0.08333333333333333,6,12.0,12,-0.5280674302004967
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,human_in_loop,0.0,0.0,6,12.0,12,0.653926467406664
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,real_api,0.3333333333333333,0.3333333333333333,6,12.0,12,0.048202101817877686
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,uses_sponsor_tech,1.0,0.75,6,12.0,12,1.5664205273504095
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,multimodal,0.0,0.08333333333333333,6,12.0,12,-0.5280674302004967
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,has_numeric_claims,0.5,0.3333333333333333,6,12.0,12,0.6359887667199967
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,has_live_demo,0.8333333333333334,0.75,6,12.0,12,0.30075415401913386
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,has_video,1.0,1.0,6,12.0,12,-0.6539264674066639
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,user_facing_ui,0.8333333333333334,0.6666666666666666,6,12.0,12,0.6632942174102644
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,hi_n_built_with,0.3333333333333333,0.16666666666666666,6,12.0,12,0.8472978603872037
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,hi_tech_rarity,0.16666666666666666,0.25,6,12.0,12,-0.3007541540191337
+xstocks-market-open,xStocks Hackathon EthCC: Market Open,finance,hi_desc_words,0.3333333333333333,0.25,6,12.0,12,0.41074216520900825

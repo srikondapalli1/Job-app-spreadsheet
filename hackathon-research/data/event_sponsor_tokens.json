@@ -1,0 +1,838 @@
+{
+ "paypalaihackathon": [
+  "ag grid",
+  "ag grid - 1st place",
+  "ag grid - 2nd place",
+  "ag grid - 3rd place",
+  "agentic commerce",
+  "apimatic",
+  "astropods",
+  "bryntum",
+  "channel3",
+  "elastic",
+  "kernel",
+  "paypal",
+  "paypal + ai",
+  "postman",
+  "render",
+  "render - 1st place",
+  "render - 2nd place",
+  "render - 3rd place",
+  "zapier"
+ ],
+ "money-talks-2-nyc": [
+  "money",
+  "talks"
+ ],
+ "money-talks-3": [
+  "money",
+  "talks"
+ ],
+ "paris-fintech-hackathon-2026": [
+  "cerebras",
+  "google",
+  "hg catalyst",
+  "lovable",
+  "paris",
+  "station f"
+ ],
+ "syndicate-by-maximor": [
+  "ai grants india",
+  "dodo payments",
+  "maximor",
+  "neatlogs",
+  "syndicate",
+  "tensormux"
+ ],
+ "smbp-finhack": [
+  "finhack",
+  "genew technology limited",
+  "smbp"
+ ],
+ "lmaedgehackathon": [
+  "edge",
+  "lma"
+ ],
+ "bunq-hackathon-7-0": [
+  "anthropic",
+  "aws",
+  "bunq",
+  "multimodal"
+ ],
+ "pinch-me-i-want-50k": [
+  "australian",
+  "nationwide",
+  "payments",
+  "pinch",
+  "pinch payments",
+  "the founders union",
+  "want"
+ ],
+ "mnee-eth": [
+  "automated",
+  "commerce",
+  "mnee",
+  "money",
+  "programmable"
+ ],
+ "payhack-2025": [
+  "payhack"
+ ],
+ "financeai-hackathon": [
+  "financeai",
+  "paris",
+  "telecom"
+ ],
+ "conviction-trading-hack": [
+  "alpaca",
+  "conviction",
+  "trading"
+ ],
+ "creeklabs-ai-trading-challenge": [
+  "aws",
+  "aws startups",
+  "creek labs by saif partners",
+  "market",
+  "sandbox",
+  "trading",
+  "u.s"
+ ],
+ "gqhacks": [
+  "celsius",
+  "citadel securities",
+  "databento",
+  "elevenlabs",
+  "elevenlabs - [wireless earbuds]",
+  "gator",
+  "gemini",
+  "jane street",
+  "major league hacking",
+  "massive",
+  "polymarket",
+  "quant",
+  "snowflake",
+  "solana",
+  "solana - [ledger nano s plus]",
+  "tiger data",
+  "tiger data - [stream deck mini]",
+  "vultr",
+  "vultr - [portable screens]",
+  "webull"
+ ],
+ "martingale-hacks": [
+  "balsamiq",
+  "flatlogic",
+  "genxyz",
+  "interview buddy",
+  "interview cake",
+  "martingale",
+  "metactf",
+  "one password",
+  "unibee",
+  "wolfram alpha"
+ ],
+ "nyc-vc-hack": [
+  "betaworks",
+  "deal",
+  "first",
+  "flow",
+  "nyc"
+ ],
+ "north-carolina-fidhacks-2026": [
+  "carolina",
+  "fidhacks",
+  "north"
+ ],
+ "merrimack-fidhacks-2026": [
+  "fidhacks",
+  "merrimack"
+ ],
+ "westlake-fidhacks-2026": [
+  "fidhacks",
+  "westlake"
+ ],
+ "nc-fidhacks-2025": [
+  "carolina",
+  "fidhacks",
+  "north"
+ ],
+ "hacktheconcretejungle-lv": [
+  "concrete",
+  "jungle",
+  "las",
+  "money",
+  "vegas"
+ ],
+ "intellibus-hackathon-2025": [
+  "intellibus"
+ ],
+ "fetch-ai-hackathon": [],
+ "scoop-ai-hackathon-beta": [
+  "bowl",
+  "scoop",
+  "silicon",
+  "valley"
+ ],
+ "finance-cybersecurity2026": [
+  "cybersecurity",
+  "financial"
+ ],
+ "acm-marketsphere-2026": [
+  "acm",
+  "marketsphere",
+  "mocha trade"
+ ],
+ "algoconnect-quantathon-2026": [
+  "algoconnect",
+  "quantathon"
+ ],
+ "build-pitch-w-raylu": [
+  "meow",
+  "pitch",
+  "raylu"
+ ],
+ "dic-2025-finance-track": [
+  "amazon web services",
+  "digital",
+  "dku ai club",
+  "dku computer science club",
+  "dku finance club",
+  "dku student organization members",
+  "genoptim (\u667a\u63a8\u65f6\u4ee3)",
+  "innovation",
+  "nyush dic"
+ ],
+ "bankofthefuture": [
+  "bank",
+  "botswana",
+  "first national bank of botswana",
+  "fnb",
+  "future"
+ ],
+ "hackathon-mel-elevenlabs": [
+  "elevenlabs",
+  "mel",
+  "miami"
+ ],
+ "sdxucsd-agent-hackathon": [
+  "forum",
+  "nozomio labs",
+  "omnara",
+  "sdxucsd"
+ ],
+ "redhawk-builds-2026": [
+  "builds",
+  "redhawk"
+ ],
+ "hack-atlantic-2026": [
+  "atlantic"
+ ],
+ "datathon-polyfinances-bnc-aws": [
+  "aws",
+  "bnc",
+  "datathon",
+  "polyfinances"
+ ],
+ "finhacks-2025": [
+  "finhacks",
+  "flatlogic",
+  "hudson river trading",
+  "jman group",
+  "mills institute",
+  "mosaic",
+  "percent",
+  "silicon valley bank"
+ ],
+ "bunq-hackathon": [
+  "aws",
+  "bunq",
+  "hackthon",
+  "nvidia"
+ ],
+ "finbilim25": [
+  "balsamiq",
+  "codecrafters",
+  "finbilim",
+  "interviewbuddy",
+  "interviewcake",
+  "xyz"
+ ],
+ "nus-fintech-summit-2026": [
+  "nus"
+ ],
+ "the-fintech-hackathon": [
+  "appwizzy",
+  "capital one",
+  "de shaw"
+ ],
+ "datathon-polyfinances-2025": [
+  "amazon aws",
+  "datathon",
+  "la caisse",
+  "polyfinances"
+ ],
+ "xstocks-market-open": [
+  "ethcc",
+  "market",
+  "open",
+  "winners",
+  "xstocks"
+ ],
+ "wisestart-2026-tll": [
+  "tallinn",
+  "wisestart"
+ ],
+ "aic-ic-2026": [
+  "aic",
+  "competition",
+  "internal"
+ ],
+ "qloo": [
+  "qloo"
+ ],
+ "aws-cds-partner": [
+  "aws",
+  "cds",
+  "communication",
+  "developer",
+  "meta",
+  "partner",
+  "services"
+ ],
+ "webmcp": [
+  "cloudflare",
+  "google chrome",
+  "netlify",
+  "openai",
+  "render",
+  "shopify",
+  "vercel",
+  "webmcp"
+ ],
+ "agentsforhumans": [
+  "aws",
+  "humans"
+ ],
+ "allthingsagentichackathon": [
+  "all",
+  "things"
+ ],
+ "agentic-cinema": [
+  "blockbuster",
+  "cinema",
+  "clickhouse",
+  "google cloud",
+  "grafana",
+  "ibm",
+  "parallel",
+  "replit"
+ ],
+ "datahub": [
+  "datahub"
+ ],
+ "cockroachdb-ai": [
+  "aws",
+  "cockroachdb",
+  "memory"
+ ],
+ "hackathon-elk-gcp": [
+  "delhi",
+  "new"
+ ],
+ "multiagents-hackathon": [
+  "clickhouse",
+  "gensyn",
+  "multiagents",
+  "senso.ai",
+  "tavily search"
+ ],
+ "agentic-engineering-hack": [
+  "all sponsors",
+  "clickhouse",
+  "engineering",
+  "nimble",
+  "senso.ai"
+ ],
+ "slackhack": [
+  "builder",
+  "slack"
+ ],
+ "uipath-agenthack": [
+  "agenthack",
+  "uipath"
+ ],
+ "openclawagenthon": [
+  "agenthon",
+  "club",
+  "fasilkom",
+  "openclaw",
+  "ristek"
+ ],
+ "hacknight-elk-aws": [
+  "bengaluru",
+  "hacknight"
+ ],
+ "ship-to-prod": [
+  "akash",
+  "all sponsors",
+  "chainguard images",
+  "engineering",
+  "ghost",
+  "guild.ai",
+  "insforge",
+  "prod",
+  "senso",
+  "ship",
+  "tinyfish",
+  "vapi",
+  "wundergraph"
+ ],
+ "rapid-agent": [
+  "arize",
+  "cloud",
+  "dynatrace",
+  "elastic",
+  "fivetran",
+  "gitlab",
+  "google",
+  "google cloud",
+  "mongodb",
+  "rapid"
+ ],
+ "deep-agents-hackathon": [
+  "aerospike",
+  "ai gateway",
+  "all sponsors",
+  "auth0",
+  "deep",
+  "ghost",
+  "kiro",
+  "senso.ai"
+ ],
+ "agents-assemble": [
+  "assemble",
+  "endgame",
+  "healthcare"
+ ],
+ "autonomous-agents-hackathon": [
+  "airbyte",
+  "all sponsors",
+  "autonomous",
+  "fastino",
+  "modulate",
+  "neo4j",
+  "reka",
+  "render",
+  "tavily search"
+ ],
+ "airia-hackathon": [
+  "airia"
+ ],
+ "geminiliveagentchallenge": [
+  "gemini",
+  "live"
+ ],
+ "authorizedtoact": [
+  "act",
+  "auth0",
+  "authorized"
+ ],
+ "elasticsearch": [
+  "builder",
+  "elasticsearch"
+ ],
+ "agentic-orchestration-hack": [
+  "all sponsors",
+  "cline",
+  "freepik",
+  "macroscope",
+  "orchestration",
+  "retool",
+  "the tinyfish web agent",
+  "tonic fabricate"
+ ],
+ "agi-real": [
+  "agi",
+  "ai valley",
+  "aicrowd",
+  "dabl club",
+  "daytona",
+  "deepvista",
+  "foundercoho",
+  "frontier tower",
+  "headstarter",
+  "inc",
+  "lovable",
+  "minimax",
+  "noplace",
+  "openai",
+  "real",
+  "sentry",
+  "telnyx",
+  "verita ai"
+ ],
+ "production-agents-hackathon": [
+  "all sponsors",
+  "lightningai",
+  "lightpanda",
+  "mcptotal.ai",
+  "parallel",
+  "postman",
+  "production",
+  "sanity",
+  "skyflow",
+  "trm labs"
+ ],
+ "self-evolving-agents-hack": [
+  "airia",
+  "all sponsors",
+  "fastino",
+  "freepik",
+  "frontegg",
+  "linkup",
+  "mcptotal.ai",
+  "self-evolving"
+ ],
+ "agent-verse": [
+  "agentverse"
+ ],
+ "the-future-of-agents-hackathon": [
+  "airia",
+  "all sponsors",
+  "apify",
+  "future",
+  "lightfield",
+  "redpanda",
+  "senso.ai",
+  "sentry",
+  "stackai"
+ ],
+ "aws-agentic-ai-hackathon": [
+  "aws",
+  "semgrep",
+  "vanta"
+ ],
+ "nyc-ai-agents-hackathon": [
+  "airia",
+  "all sponsors",
+  "clickhouse",
+  "datadog mcp",
+  "linkup",
+  "nyc",
+  "phenoml",
+  "senso.ai",
+  "structify"
+ ],
+ "mcp-ai-agents-hackathon": [
+  "apify:",
+  "bright data",
+  "gladia",
+  "gram by speakeasy",
+  "honeyhive",
+  "horizon3.ai",
+  "llamaindex",
+  "mcp",
+  "minimax agents",
+  "speakeasy",
+  "stytch",
+  "tigerdata"
+ ],
+ "aws-agent-hackathon": [
+  "amazon web services",
+  "aws"
+ ],
+ "afore-agent-foundry": [
+  "afore",
+  "composio",
+  "foundry",
+  "phenoml",
+  "qdrant",
+  "valley"
+ ],
+ "ai-agent-infra": [
+  "infra",
+  "modal"
+ ],
+ "agents-in-the-loop-2025": [
+  "anthropic",
+  "claude",
+  "cmu venture bridge",
+  "composio",
+  "composio mcp",
+  "entrepreneurs first",
+  "google",
+  "hrt",
+  "loop",
+  "mastra",
+  "n8n",
+  "n8n agent swarm",
+  "vapi",
+  "voice ai (vapi)"
+ ],
+ "a2a-agents-hackathon": [
+  "a2a",
+  "all sponsors",
+  "arcade.dev",
+  "bright data",
+  "datadog mcp",
+  "decompute blackbird",
+  "inworld",
+  "llamaindex",
+  "mastra",
+  "mixpanel",
+  "senso",
+  "vapi",
+  "workflow orchestration (orkes)",
+  "zeroentropy"
+ ],
+ "mcp-aws-enterprise-agents": [
+  "all sponsors",
+  "aws",
+  "aws ai",
+  "bright data",
+  "clickhouse",
+  "confluent cloud",
+  "dynatrace",
+  "enterprise",
+  "mcp",
+  "minimax",
+  "mongodb",
+  "nlx",
+  "rime",
+  "senso",
+  "snowflake",
+  "tavily mcp",
+  "temporal",
+  "wiz"
+ ],
+ "100agents": [
+  "appwrite",
+  "copilotkit",
+  "keywords ai",
+  "limits",
+  "mem0",
+  "pushing",
+  "superdev",
+  "tavily"
+ ],
+ "aws-mcp-agents-hackathon": [
+  "agentkit by inngest",
+  "all sponsors",
+  "apify",
+  "auth0",
+  "aws",
+  "aws and duplocloud",
+  "bem",
+  "browserbase",
+  "circleci mcp server",
+  "clarifai",
+  "duplocloud",
+  "future agi evals",
+  "inngest",
+  "linkup",
+  "mcp",
+  "minimax audio",
+  "n8n",
+  "operant ai",
+  "senso.ai"
+ ],
+ "mcp-and-a2a-hackathon": [
+  "a2a",
+  "apify",
+  "arcade.dev",
+  "arcade.dev tools",
+  "arize ai",
+  "aws",
+  "block open source",
+  "codename goose",
+  "deepl",
+  "factory",
+  "fundmore.ai",
+  "gumcp servers",
+  "gumloop",
+  "hologram labs",
+  "inferless",
+  "keboola",
+  "mcp",
+  "oxen ai",
+  "perplexity",
+  "rime",
+  "senso.ai",
+  "studio mcp",
+  "temporal",
+  "temporal with ai agents & mcp",
+  "trae",
+  "vapi",
+  "vertex ventures",
+  "vizcom"
+ ],
+ "googlecloudmultiagents": [
+  "cloud",
+  "development",
+  "google",
+  "kit"
+ ],
+ "ai-agents-hackathon-gtc": [
+  "all hands/open hands",
+  "apify",
+  "elevenlabs",
+  "fundmore.ai",
+  "google deepmind",
+  "langtrace",
+  "launchdarkly",
+  "openhands",
+  "render",
+  "rime",
+  "senso.ai",
+  "solana",
+  "stych",
+  "stytch",
+  "svb",
+  "tavus",
+  "vertex ventures",
+  "windsurf"
+ ],
+ "ai-agent-beginners-hackathon": [
+  "beginners",
+  "mec"
+ ],
+ "agentforcehackathon": [
+  "agentforce",
+  "salesforce",
+  "slack prize"
+ ],
+ "multimodal-ai-agents": [
+  "activeloop",
+  "agentql",
+  "agno",
+  "aperturedb (aperturedata)",
+  "apeturedata",
+  "deep lake (activeloop)",
+  "fly.io",
+  "google cloud / gemini",
+  "happyrobot",
+  "llamaindex",
+  "marly",
+  "multimodal",
+  "sambanova",
+  "sambanova systems",
+  "senso.ai",
+  "stytch",
+  "together.ai",
+  "vessel ai",
+  "vessl ai",
+  "weave (w&b)",
+  "weights & biases",
+  "zenml"
+ ],
+ "arangodbhackathon": [
+  "app",
+  "building",
+  "cugraph",
+  "graphrag",
+  "next-gen",
+  "nvidia"
+ ],
+ "agentic-ai-innovation-2026": [
+  "innovation",
+  "tin computer"
+ ],
+ "splunk": [
+  "ops",
+  "splunk",
+  "splunk developer tools",
+  "splunk hosted models",
+  "splunk mcp server"
+ ],
+ "nvidia-aws": [
+  "aws",
+  "aws & nvidia",
+  "nvidia",
+  "unleashed"
+ ],
+ "tidb-2025-hackathon": [
+  "agentx",
+  "aws",
+  "dify",
+  "kimi",
+  "sheet0",
+  "tidb"
+ ],
+ "agenthacks": [
+  "afterquery",
+  "agenthacks",
+  "agi house",
+  "anthropic | openai",
+  "bolt",
+  "dalus",
+  "dex",
+  "leaping ai",
+  "mistral ai | bolt",
+  "novita | principal venture partners",
+  "orchids",
+  "shopify | hudson river trading",
+  "tensorpool | vercel",
+  "trae"
+ ],
+ "agentic-rag-a-thon": [
+  "500 global",
+  "arize",
+  "arize phoenix ($500)",
+  "fly io",
+  "groq",
+  "ground",
+  "perplexity",
+  "proprise",
+  "proving",
+  "rag-a-thon",
+  "sap",
+  "slack",
+  "startup",
+  "toolhouse.ai"
+ ],
+ "dais-for-good-2026": [
+  "apps",
+  "databricks",
+  "good"
+ ],
+ "self-improving-agents-hack": [
+  "airia",
+  "improving",
+  "lightdash",
+  "modulate",
+  "self"
+ ],
+ "irlrobots": [
+  "robotic"
+ ],
+ "1t-agents": [
+  "aurora labs",
+  "bitte",
+  "electric capital",
+  "frax finance",
+  "hot labs",
+  "near ai",
+  "near dev",
+  "nearweek",
+  "nuffle labs",
+  "one",
+  "proximity",
+  "questflow",
+  "swan chain",
+  "trillion",
+  "veax"
+ ],
+ "ahh-legion-health-atlas": [
+  "atlas",
+  "autonomous",
+  "grok voice)",
+  "health",
+  "healthcare",
+  "legion"
+ ],
+ "ai-smart-city-hackathon-2026": [
+  "autonomous",
+  "city",
+  "smart"
+ ]
+}

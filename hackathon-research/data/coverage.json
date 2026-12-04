@@ -1,0 +1,57 @@
+{
+ "n_events": 105,
+ "n_projects_listed": 23376,
+ "n_projects_with_detail": 6179,
+ "outcome_status_counts": {
+  "unknown_not_announced": 12,
+  "no_projects": 11,
+  "results_marked": 82
+ },
+ "projects_by_outcome": {
+  "unknown": 5136,
+  "winner_placement": 269,
+  "confirmed_non_winner": 17456,
+  "winner_minor": 123,
+  "winner_named": 392
+ },
+ "group_counts": {
+  "finance": 44,
+  "agent": 61
+ },
+ "event_fields": {
+  "start": 100.0,
+  "criteria": 98.1,
+  "sponsors": 51.4,
+  "judges": 100.0,
+  "prizes": 99.0,
+  "requirements": 94.3,
+  "overview": 100.0,
+  "participants_page": 100.0,
+  "has_criteria_weights": 34.3
+ },
+ "project_fields_listed": {
+  "title_url": 100.0,
+  "tagline": 100.0,
+  "team_size_gallery": 97.1
+ },
+ "project_fields_detail": {
+  "description": 98.5,
+  "built_with": 99.2,
+  "links": 86.9,
+  "video": 81.4,
+  "team_size": 100.0,
+  "likes": 100.0,
+  "n_images": 100.0
+ },
+ "detail_sections": {
+  "problem": 78.2,
+  "solution": 73.9,
+  "technical": 77.0,
+  "challenges": 69.8,
+  "accomplishments": 62.1,
+  "learned": 69.4,
+  "next": 67.3
+ },
+ "detail_description_words_median": 558,
+ "winners_detail_coverage": 99.9
+}

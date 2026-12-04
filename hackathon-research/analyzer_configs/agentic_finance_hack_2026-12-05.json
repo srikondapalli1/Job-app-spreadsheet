@@ -1,0 +1,28 @@
+{
+  "name": "Agentic Finance Hack 2026-12-05",
+  "theme": "Agentic finance: how much authority should AI agents hold in finance, and how is trust earned. AI agents for markets and trading, agentic payments, compliance and financial crime, finance operations. One-day in-person hackathon in Manhattan with live finalist demos.",
+  "sponsors": ["Google DeepMind", "Coder", "Monk", "Nimble", "MongoDB", "Cognee", "Archil", "You.com"],
+  "sponsor_aliases": {
+    "Google DeepMind": ["gemini", "deepmind", "gemma", "vertex ai"],
+    "Coder": ["coder.com", "coder workspace", "coder workspaces"],
+    "Monk": ["monk"],
+    "Nimble": ["nimble", "nimbleway"],
+    "MongoDB": ["mongodb", "mongo db", "atlas vector search"],
+    "Cognee": ["cognee"],
+    "Archil": ["archil"],
+    "You.com": ["you.com", "youcom"]
+  },
+  "sponsor_domains": {
+    "Monk (AR automation)": ["ar_collections", "accounting_close_recon", "ap_invoicing"],
+    "You.com (search/research)": ["quant_research", "investing_wealth", "prediction_markets"],
+    "Coder (secure agent workspaces)": ["identity_authority", "risk_management"],
+    "Swipelux-style payments (judge)": ["payments_checkout", "crypto_defi"]
+  },
+  "tracks": ["Markets & Trading", "Agentic Payments", "Compliance & Financial Crime", "Finance Ops"],
+  "criteria": [],
+  "criteria_note": "The event page published no judging criteria, prizes or rules. Any rubric used for planning is the team's own assumption and is deliberately NOT passed to the analyzer.",
+  "hours": 5.5,
+  "group": null,
+  "top_k_events": 15,
+  "source": "https://luma.com (event page captured earlier in this project; hacking 11:00-16:30 ET on 2026-12-05)"
+}

@@ -1,0 +1,1162 @@
+[
+ {
+  "id":"pm_insider",
+  "title":"Prediction-market insider-trading \/ suspicious-bet detection",
+  "tracks":[
+   "Markets & Trading",
+   "Compliance & Financial Crime"
+  ],
+  "n_listing_matches":1,
+  "n_finance":1,
+  "n_agent":0,
+  "per_1000_listed":0.0427789185,
+  "share_full_text_est":0.0002996232,
+  "n_matches_in_marked_events":1,
+  "prize_winners":0.0,
+  "expected":0.125,
+  "SIR":0.0,
+  "ci_lo":0.0,
+  "ci_hi":29.5110356329,
+  "evidence_label":"insufficient (E<3)",
+  "n_matches_unknown_outcome_events":0,
+  "market_score":3.0,
+  "market_note":"Multiple dated 2026 reports of federal, CFTC-adjacent and congressional scrutiny; platform self-reports of investigations.",
+  "feasibility_score":2.0,
+  "feasibility_note":"Public trade and market data exist (e.g. Polymarket on-chain\/CLOB data); known controversial cases give an out-of-sample test set. Ground-truth labels of actual insider trading are scarce, so the demo must be framed as anomaly ranking with explainable features, not accusation.",
+  "why_gap_may_exist":"No labelled ground truth; accusing wallets is legally sensitive; resolution-time information needs news timestamps; few teams are comfortable with on-chain data. Prediction-market hackathon projects skew toward trading bots (arbitrage\/research), not surveillance.",
+  "sponsor_keywords":[
+   "you.com",
+   "nimble",
+   "cognee",
+   "mongodb",
+   "google",
+   "deepmind"
+  ],
+  "evidence":[
+   {
+    "id":"pm_insider_1",
+    "publisher":"NPR",
+    "source_type":"reliable news",
+    "date":"2026-04-26",
+    "date_precision":"day",
+    "url":"https:\/\/www.npr.org\/2026\/04\/26\/nx-s1-5786856\/u-s-looks-into-regulating-prediction-market-sites-like-kalshi-and-polymarket",
+    "supports":"US authorities are examining regulation of prediction markets such as Kalshi and Polymarket.",
+    "caveat":"Headline-level check; article body not read in full."
+   },
+   {
+    "id":"pm_insider_2",
+    "publisher":"Covers",
+    "source_type":"trade press",
+    "date":"2026-03-31",
+    "date_precision":"day",
+    "url":"https:\/\/www.covers.com\/industry\/feds-investigating-possible-insider-trading-prediction-platforms-march-31-2026",
+    "supports":"Federal prosecutors are investigating possible insider trading on prediction platforms (as of 2026-03-31).",
+    "caveat":"Trade\/betting press; secondary reporting."
+   },
+   {
+    "id":"pm_insider_3",
+    "publisher":"Cointelegraph",
+    "source_type":"trade press",
+    "date":"2026-05-22",
+    "date_precision":"day",
+    "url":"https:\/\/cointelegraph.com\/news\/us-house-probe-kalshi-polymarket-insider-trading",
+    "supports":"US House lawmakers launched a probe into Kalshi and Polymarket insider trading.",
+    "caveat":"Crypto trade press."
+   },
+   {
+    "id":"pm_insider_4",
+    "publisher":"OPB",
+    "source_type":"reliable news",
+    "date":"2026-10-27",
+    "date_precision":"day",
+    "url":"https:\/\/www.opb.org\/article\/2026\/10\/27\/polymarket-has-investigated-dozens-of-election-cases\/",
+    "supports":"Polymarket says it has investigated 'dozens' of election-related cases.",
+    "caveat":"Platform's own claim as reported."
+   },
+   {
+    "id":"pm_insider_5",
+    "publisher":"Bloomberg",
+    "source_type":"reliable news",
+    "date":"2026-04-25",
+    "date_precision":"day",
+    "url":"https:\/\/www.bloomberg.com\/news\/articles\/2026-04-25\/insider-trading-cases-threaten-reckoning-for-prediction-markets",
+    "supports":"Bloomberg headline: insider-trading cases threaten a reckoning for prediction markets.",
+    "caveat":"Paywalled\/blocked (HTTP 403): only the headline and URL date were seen."
+   }
+  ],
+  "example_projects":[
+   {
+    "title":"Polymarket Event Risk Manager",
+    "url":"https:\/\/devpost.com\/software\/polymarket-event-risk-manager",
+    "event":"the-fintech-hackathon",
+    "outcome":"confirmed_non_winner"
+   }
+  ],
+  "hackathon_gap":"none (0-5% of crowded benchmark)"
+ },
+ {
+  "id":"pm_resolution",
+  "title":"Evidence-based prediction-market resolution & dispute adjudication",
+  "tracks":[
+   "Markets & Trading",
+   "Compliance & Financial Crime"
+  ],
+  "n_listing_matches":1,
+  "n_finance":0,
+  "n_agent":1,
+  "per_1000_listed":0.0427789185,
+  "share_full_text_est":0.0005136397,
+  "n_matches_in_marked_events":1,
+  "prize_winners":0.0,
+  "expected":0.012793177,
+  "SIR":0.0,
+  "ci_lo":0.0,
+  "ci_hi":288.3474106632,
+  "evidence_label":"insufficient (E<3)",
+  "n_matches_unknown_outcome_events":0,
+  "market_score":2.0,
+  "market_note":"Trade-press reports of controversial disputed resolutions; dates\/figures partly unverified (see evidence caveats).",
+  "feasibility_score":2.0,
+  "feasibility_note":"Resolution rules are public text; agent retrieves cited evidence (search sponsors) and drafts a resolution with confidence + dissent. Quality is judged by agreement with past rulings, which are public.",
+  "why_gap_may_exist":"Value depends on trusting an agent with outcome decisions; hard to evaluate beyond a few cases; platforms control the real process.",
+  "sponsor_keywords":[
+   "you.com",
+   "nimble",
+   "cognee"
+  ],
+  "evidence":[
+   {
+    "id":"pm_res_1",
+    "publisher":"CryptoSlate",
+    "source_type":"trade press",
+    "date":"2025-12-10",
+    "date_precision":"day",
+    "url":"https:\/\/cryptoslate.com\/polymarket-faces-major-credibility-crisis-after-whales-forced-a-yes-ufo-vote-without-evidence\/",
+    "supports":"Report that large UMA holders forced a disputed Polymarket resolution without evidence.",
+    "caveat":"Crypto trade press; single-incident report."
+   },
+   {
+    "id":"pm_res_2",
+    "publisher":"The Block",
+    "source_type":"trade press",
+    "date":"UNVERIFIED",
+    "date_precision":"unknown",
+    "url":"https:\/\/theblock.co\/post\/403600\/polymarket-upholds-no-outcome-strategy-bitcoin-sale-market",
+    "supports":"UMA vote upheld the 'No' outcome on a Polymarket market about a Strategy bitcoin sale despite backlash.",
+    "caveat":"HTTP 403 when fetched; publication date NOT verified (search summary placed it in mid-2026). Figures such as dispute counts and voter concentration come from secondary summaries and are unverified."
+   }
+  ],
+  "example_projects":[
+   {
+    "title":"Xante Market",
+    "url":"https:\/\/devpost.com\/software\/xante-market",
+    "event":"rapid-agent",
+    "outcome":"confirmed_non_winner"
+   }
+  ],
+  "hackathon_gap":"none (0-5% of crowded benchmark)"
+ },
+ {
+  "id":"agent_identity",
+  "title":"Bank-side recognition and authorization of customers' AI agents (know-your-agent, scoped delegation, liability trail)",
+  "tracks":[
+   "Agentic Payments",
+   "Compliance & Financial Crime"
+  ],
+  "n_listing_matches":373,
+  "n_finance":210,
+  "n_agent":163,
+  "per_1000_listed":15.9565366188,
+  "share_full_text_est":0.1816918791,
+  "n_matches_in_marked_events":166,
+  "prize_winners":2.0,
+  "expected":3.4864542572,
+  "SIR":0.5736487137,
+  "ci_lo":0.0694715205,
+  "ci_hi":2.0722163937,
+  "evidence_label":"uncertain",
+  "n_matches_unknown_outcome_events":207,
+  "market_score":2.0,
+  "market_note":"Consistent Nov 2026 reporting that banks block or cannot identify customer agents and are shifting liability to customers; mostly trade press, opinion and analyst blogs.",
+  "feasibility_score":3.0,
+  "feasibility_note":"Fully demoable with a simulated bank + agent client; no regulated data required.",
+  "why_gap_may_exist":"NOT empty: agent mandates\/limits\/identity are a heavily populated hackathon theme (see computed counts). The open slice is the bank-side verification and liability-evidence view, not another spending limit.",
+  "sponsor_keywords":[
+   "coder",
+   "google",
+   "monk"
+  ],
+  "evidence":[
+   {
+    "id":"agent_id_1",
+    "publisher":"American Banker",
+    "source_type":"reliable trade news",
+    "date":"2026-11-23",
+    "date_precision":"day",
+    "url":"https:\/\/www.americanbanker.com\/payments\/news\/banks-should-reconsider-putting-ai-agent-liability-on-consumers",
+    "supports":"Banks are shifting liability for AI-agent actions onto customers; the piece argues they should reconsider.",
+    "caveat":"Opinion-leaning; bank contract terms not checked directly."
+   },
+   {
+    "id":"agent_id_2",
+    "publisher":"American Banker",
+    "source_type":"reliable trade news",
+    "date":"2026-11-03",
+    "date_precision":"day",
+    "url":"https:\/\/www.americanbanker.com\/news\/banks-navigate-ai-risks-solo-as-regulators-play-catch-up",
+    "supports":"Banks are navigating AI risks largely on their own as regulators lag.",
+    "caveat":"Headline-level."
+   },
+   {
+    "id":"agent_id_3",
+    "publisher":"Verdantix",
+    "source_type":"analyst blog",
+    "date":"2026-11-17",
+    "date_precision":"day",
+    "url":"https:\/\/www.verdantix.com\/insights\/blog\/ai-agents-in-customer-bank-accounts",
+    "supports":"Banks cannot easily tell legitimate customer AI agents from malicious ones; suggests per-agent credentials.",
+    "caveat":"Analyst blog; vendor-adjacent framing."
+   },
+   {
+    "id":"agent_id_4",
+    "publisher":"Fox News",
+    "source_type":"consumer news",
+    "date":"2026-11-29",
+    "date_precision":"day",
+    "url":"https:\/\/www.foxnews.com\/tech\/banks-warn-ai-agents-could-leave-you-paying-mistakes",
+    "supports":"Banks warn customers may bear losses from AI-agent mistakes.",
+    "caveat":"Consumer-oriented summary."
+   }
+  ],
+  "example_projects":[
+   {
+    "title":"X-Mandate",
+    "url":"https:\/\/devpost.com\/software\/x-mandate",
+    "event":"nus-fintech-summit-2026",
+    "outcome":"winner_named"
+   },
+   {
+    "title":"Agentic Trust : IAM for Agents and MCP's",
+    "url":"https:\/\/devpost.com\/software\/agentic-trust",
+    "event":"mcp-aws-enterprise-agents",
+    "outcome":"winner_named"
+   },
+   {
+    "title":"FDE Agent: Pre-Flight Check for Enterprise AI Workflows",
+    "url":"https:\/\/devpost.com\/software\/fde-agent-pre-flight-check-for-enterprise-ai-workflows",
+    "event":"uipath-agenthack",
+    "outcome":"winner_minor"
+   },
+   {
+    "title":"Caregiver Agent \u2014 Secure AI Delegation for Caregiving",
+    "url":"https:\/\/devpost.com\/software\/caregiver-agent-secure-ai-delegation-for-caregiving",
+    "event":"authorizedtoact",
+    "outcome":"winner_minor"
+   },
+   {
+    "title":"1-SEC Open Source Security",
+    "url":"https:\/\/devpost.com\/software\/1-sec-open-source-security-nq9gmk",
+    "event":"authorizedtoact",
+    "outcome":"winner_minor"
+   },
+   {
+    "title":"Phantom Auth0: Secure Delegated Actions for AI Agents",
+    "url":"https:\/\/devpost.com\/software\/phantom-auth0",
+    "event":"authorizedtoact",
+    "outcome":"winner_minor"
+   }
+  ],
+  "hackathon_gap":"crowded"
+ },
+ {
+  "id":"ai_advice_record",
+  "title":"Regulator-ready record of what an AI told a client (investment-services supervision)",
+  "tracks":[
+   "Compliance & Financial Crime"
+  ],
+  "n_listing_matches":44,
+  "n_finance":18,
+  "n_agent":26,
+  "per_1000_listed":1.8822724162,
+  "share_full_text_est":0.2501754936,
+  "n_matches_in_marked_events":29,
+  "prize_winners":0.0,
+  "expected":0.4299970944,
+  "SIR":0.0,
+  "ci_lo":0.0,
+  "ci_hi":8.5788473969,
+  "evidence_label":"insufficient (E<3)",
+  "n_matches_unknown_outcome_events":15,
+  "market_score":2.0,
+  "market_note":"ESMA announced (2026-12-01) a coordinated supervisory action on firms' use of AI in investment services; FCA published good\/poor-practice examples (2026-11-26). No specific record-keeping rule for AI agents was found.",
+  "feasibility_score":3.0,
+  "feasibility_note":"Mostly retrieval + structured logging + rule checks against a policy; strong live demo possible.",
+  "why_gap_may_exist":"Unglamorous; the value is in compliance workflow rather than a flashy agent.",
+  "sponsor_keywords":[
+   "cognee",
+   "mongodb",
+   "archil",
+   "coder"
+  ],
+  "evidence":[
+   {
+    "id":"reg_rec_1",
+    "publisher":"ESMA",
+    "source_type":"primary (regulator)",
+    "date":"2026-12-01",
+    "date_precision":"day",
+    "url":"https:\/\/www.esma.europa.eu\/node\/236847",
+    "supports":"ESMA will launch a Common Supervisory Action with national authorities on how firms use AI in investment services, covering MiFID II compliance, governance and controls, and how chatbots and virtual assistants interact with clients.",
+    "caveat":"Page states the CSA will be launched; timing details beyond the publication date were not seen."
+   },
+   {
+    "id":"reg_rec_2",
+    "publisher":"FCA",
+    "source_type":"primary (regulator)",
+    "date":"2026-11-26",
+    "date_precision":"day",
+    "url":"https:\/\/www.fca.org.uk\/publications\/good-and-poor-practice\/personal-ai-agents",
+    "supports":"FCA published good and poor practice examples for personal AI agents.",
+    "caveat":"Page content only skimmed for the publication; no specific record-keeping rule was found."
+   },
+   {
+    "id":"reg_rec_3",
+    "publisher":"Finance Magnates",
+    "source_type":"trade press",
+    "date":"2026-12-01",
+    "date_precision":"day",
+    "url":"https:\/\/www.financemagnates.com\/fintech\/eu-regulators-to-check-what-ai-told-retail-investors\/",
+    "supports":"Coverage of the ESMA supervisory action on AI in investment services.",
+    "caveat":"Secondary to the ESMA page."
+   }
+  ],
+  "example_projects":[
+   {
+    "title":"NGOLog",
+    "url":"https:\/\/devpost.com\/software\/ngolog",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   },
+   {
+    "title":"FinVision",
+    "url":"https:\/\/devpost.com\/software\/finvision-w1qrie",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   },
+   {
+    "title":"PayPilot",
+    "url":"https:\/\/devpost.com\/software\/paypilot-rsfz0h",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   },
+   {
+    "title":"KING-RAJ PaySentinel",
+    "url":"https:\/\/devpost.com\/software\/king-raj-paysentinel",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   },
+   {
+    "title":"Commerce Radar",
+    "url":"https:\/\/devpost.com\/software\/commerce-radar",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   },
+   {
+    "title":"FreelanceFlow AI",
+    "url":"https:\/\/devpost.com\/software\/freelanceflow-ai-vtm34p",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   }
+  ],
+  "hackathon_gap":"sparse"
+ },
+ {
+  "id":"vendor_bank_change",
+  "title":"Vendor bank-detail change verification in AP",
+  "tracks":[
+   "Finance Ops",
+   "Compliance & Financial Crime"
+  ],
+  "n_listing_matches":5,
+  "n_finance":5,
+  "n_agent":0,
+  "per_1000_listed":0.2138945927,
+  "share_full_text_est":0.0055025299,
+  "n_matches_in_marked_events":2,
+  "prize_winners":0.0,
+  "expected":0.0666309874,
+  "SIR":0.0,
+  "ci_lo":0.0,
+  "ci_hi":55.3628213656,
+  "evidence_label":"insufficient (E<3)",
+  "n_matches_unknown_outcome_events":3,
+  "market_score":2.0,
+  "market_note":"Business-email-compromise is reported as a leading fraud vector in 2026 surveys; the vendor-validation statistics come from a vendor-sponsored survey and are unverified.",
+  "feasibility_score":3.0,
+  "feasibility_note":"Self-contained with synthetic email\/invoice data; needs account-validation APIs for realism.",
+  "why_gap_may_exist":"Generic 'invoice fraud' is common in hackathons; the narrow vendor-change workflow with history-aware checks is thinner but may still overlap v1 'AP fraud' projects.",
+  "sponsor_keywords":[
+   "monk",
+   "cognee",
+   "mongodb"
+  ],
+  "evidence":[
+   {
+    "id":"vendor_fraud_1",
+    "publisher":"AFP via Truist",
+    "source_type":"industry survey (summary)",
+    "date":"UNVERIFIED",
+    "date_precision":"unknown",
+    "url":"https:\/\/www.truist.com\/content\/dam\/truist-bank\/us\/en\/documents\/info\/cci\/2026-afp-payments-fraud-control-survey-report-key-highlights.pdf",
+    "supports":"Key highlights of the AFP 2026 Payments Fraud and Control Survey; BEC reported as a leading fraud vector.",
+    "caveat":"PDF carried no extractable date; 'about three in four organisations affected by BEC' came from a search summary and was not re-verified in the PDF."
+   },
+   {
+    "id":"vendor_fraud_2",
+    "publisher":"Trustpair press release via CFO Dive",
+    "source_type":"vendor survey",
+    "date":"2026-01-27",
+    "date_precision":"day",
+    "url":"https:\/\/www.cfodive.com\/press-release\/20260127-ai-fraud-outpaces-human-defenses-as-71-of-us-companies-report-rise-in-at\/",
+    "supports":"Trustpair\/J.P. Morgan Kinexys survey of 250 US finance executives reported that few firms validate vendor bank details in real time.",
+    "caveat":"Vendor-sponsored (Trustpair sells account validation); page blocked (403) so figures come from a search summary and are unverified. Date from URL."
+   },
+   {
+    "id":"vendor_fraud_3",
+    "publisher":"Corpay",
+    "source_type":"vendor blog",
+    "date":"2026-07-28",
+    "date_precision":"day",
+    "url":"https:\/\/www.corpay.com\/resources\/blog\/business-email-compromise-ap",
+    "supports":"Describes the vendor-bank-change BEC attack pattern in AP.",
+    "caveat":"Vendor blog; practitioner commentary, not survey data."
+   }
+  ],
+  "example_projects":[
+   {
+    "title":"VendorTrust",
+    "url":"https:\/\/devpost.com\/software\/vendortrust",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   },
+   {
+    "title":"PayGuard Sentinel",
+    "url":"https:\/\/devpost.com\/software\/payguard-sentinel-rmzytv",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   },
+   {
+    "title":"PayPal_Guard",
+    "url":"https:\/\/devpost.com\/software\/paypal_guard",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   },
+   {
+    "title":"LedgerGuard",
+    "url":"https:\/\/devpost.com\/software\/ledgerguard-70vkdq",
+    "event":"syndicate-by-maximor",
+    "outcome":"confirmed_non_winner"
+   },
+   {
+    "title":"BunqShield",
+    "url":"https:\/\/devpost.com\/software\/bunqshield",
+    "event":"bunq-hackathon-7-0",
+    "outcome":"confirmed_non_winner"
+   }
+  ],
+  "hackathon_gap":"none (0-5% of crowded benchmark)"
+ },
+ {
+  "id":"aml_triage",
+  "title":"AML alert triage that learns from past closures",
+  "tracks":[
+   "Compliance & Financial Crime"
+  ],
+  "n_listing_matches":16,
+  "n_finance":3,
+  "n_agent":13,
+  "per_1000_listed":0.6844626968,
+  "share_full_text_est":0.0131496373,
+  "n_matches_in_marked_events":13,
+  "prize_winners":0.0,
+  "expected":0.4470605852,
+  "SIR":0.0,
+  "ci_lo":0.0,
+  "ci_hi":8.2514083683,
+  "evidence_label":"insufficient (E<3)",
+  "n_matches_unknown_outcome_events":3,
+  "market_score":2.0,
+  "market_note":"Vendor and research-firm material consistently reports very high AML false-positive rates; no authoritative primary study was found.",
+  "feasibility_score":2.0,
+  "feasibility_note":"Public synthetic AML datasets exist; realistic labels\/closures are not public.",
+  "why_gap_may_exist":"Likely already crowded in hackathons (AML is a stock track topic); the differentiator would be learning from analyst dispositions, which is hard to demo with synthetic data.",
+  "sponsor_keywords":[
+   "cognee",
+   "mongodb",
+   "google"
+  ],
+  "evidence":[
+   {
+    "id":"aml_1",
+    "publisher":"Liminal",
+    "source_type":"research firm",
+    "date":"2026-07-21",
+    "date_precision":"day",
+    "url":"https:\/\/liminal.co\/articles\/insights\/the-state-of-aml-compliance-in-2026\/",
+    "supports":"State-of-AML 2026 overview including false-positive burden.",
+    "caveat":"Specific percentages were taken from search summaries, not re-verified on the page."
+   },
+   {
+    "id":"aml_2",
+    "publisher":"FinTech Global",
+    "source_type":"trade press",
+    "date":"2026-10-28",
+    "date_precision":"day",
+    "url":"https:\/\/fintech.global\/2026\/10\/28\/false-positives-threaten-to-overwhelm-aml-compliance\/",
+    "supports":"False positives threaten to overwhelm AML compliance.",
+    "caveat":"Headline-level."
+   },
+   {
+    "id":"aml_3",
+    "publisher":"Sayari",
+    "source_type":"vendor brief",
+    "date":"2026-05",
+    "date_precision":"month",
+    "url":"https:\/\/sayari.com\/wp-content\/uploads\/2026\/05\/Sayari_Alert_Adjudication_AMLA_Intelligence_Brief.pdf",
+    "supports":"Vendor brief on alert adjudication and EU AMLA supervision of false-positive management.",
+    "caveat":"Vendor material; no extractable date in the PDF (URL path says 2026\/05)."
+   }
+  ],
+  "example_projects":[
+   {
+    "title":"GeoFM: Geospatial AI for Deforestation & EUDR Compliance",
+    "url":"https:\/\/devpost.com\/software\/geofm-deforestation",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   },
+   {
+    "title":"PayPal TrustShield AI",
+    "url":"https:\/\/devpost.com\/software\/spirit-ao7s04",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   },
+   {
+    "title":"PayTraceAI",
+    "url":"https:\/\/devpost.com\/software\/paytraceai",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   },
+   {
+    "title":"AegisDesk",
+    "url":"https:\/\/devpost.com\/software\/aegisdesk",
+    "event":"webmcp",
+    "outcome":"confirmed_non_winner"
+   },
+   {
+    "title":"Sentinel \u2014 AML Investigation Agent",
+    "url":"https:\/\/devpost.com\/software\/sentinel-aml-investigation-agent",
+    "event":"allthingsagentichackathon",
+    "outcome":"confirmed_non_winner"
+   },
+   {
+    "title":"Ledger",
+    "url":"https:\/\/devpost.com\/software\/mende",
+    "event":"cockroachdb-ai",
+    "outcome":"confirmed_non_winner"
+   }
+  ],
+  "hackathon_gap":"none (0-5% of crowded benchmark)"
+ },
+ {
+  "id":"broker_delegation",
+  "title":"Scoped delegation and takeover defence for agents trading through retail broker accounts",
+  "tracks":[
+   "Markets & Trading",
+   "Compliance & Financial Crime"
+  ],
+  "n_listing_matches":2,
+  "n_finance":0,
+  "n_agent":2,
+  "per_1000_listed":0.0855578371,
+  "share_full_text_est":0.0102680198,
+  "n_matches_in_marked_events":2,
+  "prize_winners":0.0,
+  "expected":0.01551447,
+  "SIR":0.0,
+  "ci_lo":0.0,
+  "ci_hi":237.7702526518,
+  "evidence_label":"insufficient (E<3)",
+  "n_matches_unknown_outcome_events":0,
+  "market_score":1.0,
+  "market_note":"IOSCO (2026-11-16) documents rising AI-assisted account takeover at intermediaries, and trade press reports brokers connecting AI agents to accounts; evidence for agent-specific API-key abuse is NOT established.",
+  "feasibility_score":3.0,
+  "feasibility_note":"Alpaca-style paper trading APIs make this demoable end to end.",
+  "why_gap_may_exist":"Guardrails on trading agents are a common hackathon pattern (risk dashboards, kill switches); the takeover-specific angle lacks direct evidence.",
+  "sponsor_keywords":[
+   "coder",
+   "google"
+  ],
+  "evidence":[
+   {
+    "id":"broker_1",
+    "publisher":"IOSCO",
+    "source_type":"primary (international regulator body)",
+    "date":"2026-11-16",
+    "date_precision":"day",
+    "url":"https:\/\/www.iosco.org\/library\/pubdocs\/pdf\/IOSCOPD831.pdf",
+    "supports":"IOSCO statement warns that fraud targeting retail investor accounts at intermediaries is rising and increasingly uses AI, social engineering and account takeover; it creates no new standards.",
+    "caveat":"The statement does NOT mention trading-bot API keys specifically. PDF text carries no date; coverage dates it 2026-11-16."
+   },
+   {
+    "id":"broker_2",
+    "publisher":"Finance Magnates",
+    "source_type":"trade press",
+    "date":"2026-11-16",
+    "date_precision":"day",
+    "url":"https:\/\/www.financemagnates.com\/forex\/iosco-warns-brokers-to-brace-for-ai-driven-account-takeovers\/",
+    "supports":"Coverage of the IOSCO statement on AI-driven account takeovers.",
+    "caveat":"Secondary."
+   },
+   {
+    "id":"broker_3",
+    "publisher":"Finance Magnates",
+    "source_type":"trade press",
+    "date":"2026-08-27",
+    "date_precision":"day",
+    "url":"https:\/\/www.financemagnates.com\/forex\/regulation\/who-can-shut-down-a-broker-during-an-ai-attack-asic-wants-an-answer-now\/",
+    "supports":"Reports ASIC pressing boards on who can shut down a broker during an AI attack and brokers connecting AI agents to client accounts.",
+    "caveat":"Trade press; Interactive Brokers detail not independently checked."
+   }
+  ],
+  "example_projects":[
+   {
+    "title":"Medusa Fleet Broker",
+    "url":"https:\/\/devpost.com\/software\/medusa-fleet-broker",
+    "event":"allthingsagentichackathon",
+    "outcome":"confirmed_non_winner"
+   },
+   {
+    "title":"VaultGuard",
+    "url":"https:\/\/devpost.com\/software\/vaultguard-6kniuq",
+    "event":"authorizedtoact",
+    "outcome":"confirmed_non_winner"
+   }
+  ],
+  "hackathon_gap":"none (0-5% of crowded benchmark)"
+ },
+ {
+  "id":"deepfake_approval",
+  "title":"Out-of-band verification for AI-voice\/video 'executive' payment approvals",
+  "tracks":[
+   "Compliance & Financial Crime",
+   "Finance Ops"
+  ],
+  "n_listing_matches":1,
+  "n_finance":1,
+  "n_agent":0,
+  "per_1000_listed":0.0427789185,
+  "share_full_text_est":0.0056173745,
+  "n_matches_in_marked_events":0,
+  "prize_winners":null,
+  "expected":null,
+  "SIR":null,
+  "ci_lo":null,
+  "ci_hi":null,
+  "evidence_label":null,
+  "n_matches_unknown_outcome_events":1,
+  "market_score":2.0,
+  "market_note":"Trade press and vendor statistics report rising deepfake payment fraud; adoption data for call-back controls was not found.",
+  "feasibility_score":2.0,
+  "feasibility_note":"Live voice-clone demos are risky (latency, ethics); a verification workflow with simulated attackers is easier.",
+  "why_gap_may_exist":"Voice projects underperform in this corpus and live-audio demos fail often.",
+  "sponsor_keywords":[
+   "google",
+   "deepmind"
+  ],
+  "evidence":[
+   {
+    "id":"deepfake_1",
+    "publisher":"TechTarget",
+    "source_type":"trade press",
+    "date":"2026-10-12",
+    "date_precision":"day",
+    "url":"https:\/\/www.techtarget.com\/cybersecurity\/news\/366651907\/Beyond-Arup-CISOs-combat-escalating-deepfake-fraud",
+    "supports":"CISOs are combating escalating deepfake fraud beyond the Arup case; expert recommends independent call-back verification.",
+    "caveat":"Expert recommendation, not adoption data."
+   },
+   {
+    "id":"deepfake_2",
+    "publisher":"Eftsure",
+    "source_type":"vendor statistics page",
+    "date":"2025-09-12",
+    "date_precision":"day",
+    "url":"https:\/\/eftsure.com\/en-au\/statistics\/deepfake-statistics\/",
+    "supports":"Compilation of deepfake fraud statistics for CFOs.",
+    "caveat":"Vendor page; date shown is the last-updated time on the page and individual statistics were not verified."
+   }
+  ],
+  "example_projects":[
+   {
+    "title":"DeepfakeShield for PayPal",
+    "url":"https:\/\/devpost.com\/software\/deepfakeshield-for-paypal",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   }
+  ],
+  "hackathon_gap":"none (0-5% of crowded benchmark)"
+ },
+ {
+  "id":"agent_herding",
+  "title":"Correlated-behaviour (herding) testing for populations of trading agents",
+  "tracks":[
+   "Markets & Trading"
+  ],
+  "n_listing_matches":14,
+  "n_finance":2,
+  "n_agent":12,
+  "per_1000_listed":0.5989048597,
+  "share_full_text_est":0.0188237098,
+  "n_matches_in_marked_events":13,
+  "prize_winners":1.0,
+  "expected":0.4411983015,
+  "SIR":2.2665545097,
+  "ci_lo":0.0573841919,
+  "ci_hi":12.6284334541,
+  "evidence_label":"insufficient (E<3)",
+  "n_matches_unknown_outcome_events":1,
+  "market_score":2.0,
+  "market_note":"Bank of England speeches (June and November 2026) discuss AI-agent herding, simulation work with the BIS Innovation Hub\/Bundesbank and kill-switch-style guardrails.",
+  "feasibility_score":2.0,
+  "feasibility_note":"Agent-based market simulation is feasible; the credibility of results depends on realistic market microstructure.",
+  "why_gap_may_exist":"Requires a market simulator and several heterogeneous agents; results are hard to validate within hours.",
+  "sponsor_keywords":[
+   "google",
+   "deepmind",
+   "coder"
+  ],
+  "evidence":[
+   {
+    "id":"herding_1",
+    "publisher":"Bank of England",
+    "source_type":"primary (central bank)",
+    "date":"2026-06",
+    "date_precision":"month",
+    "url":"https:\/\/www.bankofengland.co.uk\/speech\/2026\/june\/sarah-breeden-panel-at-the-european-central-bank-forum-on-central-banking-2026",
+    "supports":"Speech states the Bank is experimenting with the BIS Innovation Hub and the Bundesbank on simulation methods to understand which aspects of agent design could drive herding, and discusses circuit-breaker\/kill-switch-style guardrails.",
+    "caveat":"Page <time> tag shows a later update date; June 2026 comes from the URL path."
+   },
+   {
+    "id":"herding_2",
+    "publisher":"The Next Web",
+    "source_type":"trade press",
+    "date":"2026-06-30",
+    "date_precision":"day",
+    "url":"https:\/\/thenextweb.com\/news\/boe-breeden-ai-agents-market-risk",
+    "supports":"Coverage of the Breeden warning that autonomous trading agents could amplify market volatility.",
+    "caveat":"Secondary."
+   },
+   {
+    "id":"herding_3",
+    "publisher":"Bank of England",
+    "source_type":"primary (central bank)",
+    "date":"2026-11",
+    "date_precision":"month",
+    "url":"https:\/\/www.bankofengland.co.uk\/speech\/2026\/november\/jon-hall-speech-at-cf-imperial-workshop",
+    "supports":"Speech 'Principals and Agents' on AI agents and financial stability.",
+    "caveat":"Page <time> tag shows 2026-12-01; November 2026 comes from the URL path."
+   }
+  ],
+  "example_projects":[
+   {
+    "title":"Guardian Agent Breaker (GAB)",
+    "url":"https:\/\/devpost.com\/software\/guardian-agent-breaker-gab",
+    "event":"ship-to-prod",
+    "outcome":"winner_named"
+   },
+   {
+    "title":"TRIPWIRE",
+    "url":"https:\/\/devpost.com\/software\/tripwire-dwhnpx",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   },
+   {
+    "title":"AetherDraw",
+    "url":"https:\/\/devpost.com\/software\/aetherdraw",
+    "event":"webmcp",
+    "outcome":"confirmed_non_winner"
+   },
+   {
+    "title":"Permit Pal",
+    "url":"https:\/\/devpost.com\/software\/permit-pal",
+    "event":"agentsforhumans",
+    "outcome":"confirmed_non_winner"
+   },
+   {
+    "title":"SYNTRA",
+    "url":"https:\/\/devpost.com\/software\/syntra-fph6ry",
+    "event":"agentsforhumans",
+    "outcome":"confirmed_non_winner"
+   },
+   {
+    "title":"Graph Databases for the Loan Sector to Assess Contagion",
+    "url":"https:\/\/devpost.com\/software\/neo4j-and-graph-databases-for-the-loans-industry",
+    "event":"lmaedgehackathon",
+    "outcome":"confirmed_non_winner"
+   }
+  ],
+  "hackathon_gap":"none (0-5% of crowded benchmark)"
+ },
+ {
+  "id":"ap_exceptions",
+  "title":"Learning agent for AP invoice exceptions",
+  "tracks":[
+   "Finance Ops"
+  ],
+  "n_listing_matches":65,
+  "n_finance":52,
+  "n_agent":13,
+  "per_1000_listed":2.7806297057,
+  "share_full_text_est":0.1228158624,
+  "n_matches_in_marked_events":23,
+  "prize_winners":1.0,
+  "expected":1.0000736285,
+  "SIR":0.9999263769,
+  "ci_lo":0.025315944,
+  "ci_hi":5.5712331892,
+  "evidence_label":"insufficient (E<3)",
+  "n_matches_unknown_outcome_events":42,
+  "market_score":1.0,
+  "market_note":"Only evidence found: 77% of organisations still manually enter invoices (IFOL 2026 via a vendor blog). No verified exception-rate statistic was found, so earlier '68% of AP time' style figures are NOT used.",
+  "feasibility_score":3.0,
+  "feasibility_note":"Synthetic invoices\/POs plus a memory layer demonstrably improve over time.",
+  "why_gap_may_exist":"Winners already exist here (e.g. Syndicate by Maximor); the topic is a sponsor-world match rather than an unexplored gap.",
+  "sponsor_keywords":[
+   "monk",
+   "cognee",
+   "mongodb"
+  ],
+  "evidence":[
+   {
+    "id":"ap_1",
+    "publisher":"SAP Concur (citing IFOL 2026)",
+    "source_type":"vendor blog citing survey",
+    "date":"UNVERIFIED",
+    "date_precision":"unknown",
+    "url":"https:\/\/www.concur.com\/blog\/article\/2026-ap-automation-trends-report-case-for-embedded-ai",
+    "supports":"IFOL 2026 AP Automation Trends: 77% of organisations still manually enter invoices (up from 66% a year earlier).",
+    "caveat":"Vendor blog quoting a third-party report; no exception-rate figure exists in this source."
+   }
+  ],
+  "example_projects":[
+   {
+    "title":"PPV Memory for Invoice Processing | Track 2",
+    "url":"https:\/\/devpost.com\/software\/invoice-processing-8bl14n",
+    "event":"syndicate-by-maximor",
+    "outcome":"winner_placement"
+   },
+   {
+    "title":"Tieout",
+    "url":"https:\/\/devpost.com\/software\/tieout",
+    "event":"syndicate-by-maximor",
+    "outcome":"winner_minor"
+   },
+   {
+    "title":"Autonomous CFO: AI 3-Way Match",
+    "url":"https:\/\/devpost.com\/software\/autonomous-cfo-ai-3-way-match",
+    "event":"syndicate-by-maximor",
+    "outcome":"winner_minor"
+   },
+   {
+    "title":"APilot",
+    "url":"https:\/\/devpost.com\/software\/apilot-omxl0v",
+    "event":"syndicate-by-maximor",
+    "outcome":"winner_minor"
+   },
+   {
+    "title":"PayLeash: a trust layer for PayPal AI agents",
+    "url":"https:\/\/devpost.com\/software\/payleash-a-trust-layer-for-paypal-ai-agents",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   },
+   {
+    "title":"Invoice-Sync",
+    "url":"https:\/\/devpost.com\/software\/invoice-sync",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   }
+  ],
+  "hackathon_gap":"sparse"
+ },
+ {
+  "id":"cmp_agent shopping\/checkout",
+  "title":"(comparison) agent shopping\/checkout",
+  "tracks":[
+
+  ],
+  "n_listing_matches":1482,
+  "n_finance":1200,
+  "n_agent":282,
+  "per_1000_listed":63.3983572895,
+  "share_full_text_est":0.2418666141,
+  "n_matches_in_marked_events":318,
+  "prize_winners":10.0,
+  "expected":13.1899513428,
+  "SIR":0.7581529105,
+  "ci_lo":0.3635637897,
+  "ci_hi":1.3942701959,
+  "evidence_label":"uncertain",
+  "n_matches_unknown_outcome_events":1164,
+  "market_score":null,
+  "market_note":null,
+  "feasibility_score":null,
+  "feasibility_note":null,
+  "why_gap_may_exist":null,
+  "sponsor_keywords":null,
+  "evidence":[
+
+  ],
+  "example_projects":[
+   {
+    "title":"BLUEPRINT: AI Property Due Diligence",
+    "url":"https:\/\/devpost.com\/software\/blueprint-ai-property-due-diligence",
+    "event":"rapid-agent",
+    "outcome":"winner_placement"
+   },
+   {
+    "title":"Alza",
+    "url":"https:\/\/devpost.com\/software\/alza",
+    "event":"webmcp",
+    "outcome":"winner_placement"
+   },
+   {
+    "title":"people-coming-over",
+    "url":"https:\/\/devpost.com\/software\/people-coming-over",
+    "event":"multimodal-ai-agents",
+    "outcome":"winner_named"
+   },
+   {
+    "title":"Verdictron",
+    "url":"https:\/\/devpost.com\/software\/verdictron",
+    "event":"multimodal-ai-agents",
+    "outcome":"winner_named"
+   },
+   {
+    "title":"Personal Shopper Agent",
+    "url":"https:\/\/devpost.com\/software\/ai-shopping-assistant",
+    "event":"ai-agents-hackathon-gtc",
+    "outcome":"winner_named"
+   },
+   {
+    "title":"Equilibrium:SOL",
+    "url":"https:\/\/devpost.com\/software\/equilibrium-sol",
+    "event":"ai-agents-hackathon-gtc",
+    "outcome":"winner_named"
+   }
+  ],
+  "hackathon_gap":"crowded"
+ },
+ {
+  "id":"cmp_spend limits\/mandates",
+  "title":"(comparison) spend limits\/mandates",
+  "tracks":[
+
+  ],
+  "n_listing_matches":379,
+  "n_finance":307,
+  "n_agent":72,
+  "per_1000_listed":16.21321013,
+  "share_full_text_est":0.1148229372,
+  "n_matches_in_marked_events":82,
+  "prize_winners":5.0,
+  "expected":1.7823563442,
+  "SIR":2.8052751719,
+  "ci_lo":0.9108652124,
+  "ci_hi":6.546576456,
+  "evidence_label":"insufficient (E<3)",
+  "n_matches_unknown_outcome_events":297,
+  "market_score":null,
+  "market_note":null,
+  "feasibility_score":null,
+  "feasibility_note":null,
+  "why_gap_may_exist":null,
+  "sponsor_keywords":null,
+  "evidence":[
+
+  ],
+  "example_projects":[
+   {
+    "title":"STYLOMETRY",
+    "url":"https:\/\/devpost.com\/software\/stylometry",
+    "event":"rapid-agent",
+    "outcome":"winner_placement"
+   },
+   {
+    "title":"Mandate",
+    "url":"https:\/\/devpost.com\/software\/mandate-ix29ek",
+    "event":"webmcp",
+    "outcome":"winner_placement"
+   },
+   {
+    "title":"X-Mandate",
+    "url":"https:\/\/devpost.com\/software\/x-mandate",
+    "event":"nus-fintech-summit-2026",
+    "outcome":"winner_named"
+   },
+   {
+    "title":"AnbuCare",
+    "url":"https:\/\/devpost.com\/software\/anbucare",
+    "event":"allthingsagentichackathon",
+    "outcome":"winner_named"
+   },
+   {
+    "title":"EIR: Healthcare Agent Fleet",
+    "url":"https:\/\/devpost.com\/software\/eir-healthcare-agent-fleet",
+    "event":"allthingsagentichackathon",
+    "outcome":"winner_named"
+   },
+   {
+    "title":"NexusCommerce AI",
+    "url":"https:\/\/devpost.com\/software\/nexuscommerce-ai-0kx1uh",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   }
+  ],
+  "hackathon_gap":"crowded"
+ },
+ {
+  "id":"cmp_disputes\/chargebacks",
+  "title":"(comparison) disputes\/chargebacks",
+  "tracks":[
+
+  ],
+  "n_listing_matches":410,
+  "n_finance":371,
+  "n_agent":39,
+  "per_1000_listed":17.5393566051,
+  "share_full_text_est":0.0720645721,
+  "n_matches_in_marked_events":47,
+  "prize_winners":3.0,
+  "expected":1.6619413778,
+  "SIR":1.8051178219,
+  "ci_lo":0.3722586916,
+  "ci_hi":5.2753202892,
+  "evidence_label":"insufficient (E<3)",
+  "n_matches_unknown_outcome_events":363,
+  "market_score":null,
+  "market_note":null,
+  "feasibility_score":null,
+  "feasibility_note":null,
+  "why_gap_may_exist":null,
+  "sponsor_keywords":null,
+  "evidence":[
+
+  ],
+  "example_projects":[
+   {
+    "title":"PROXY \u2014 Agentic AI for Consumer Justice",
+    "url":"https:\/\/devpost.com\/software\/proxy-agentic-ai-for-consumer-justice",
+    "event":"agentic-ai-innovation-2026",
+    "outcome":"winner_placement"
+   },
+   {
+    "title":"Syndicate Ledger",
+    "url":"https:\/\/devpost.com\/software\/syndicate-ledger",
+    "event":"lmaedgehackathon",
+    "outcome":"winner_placement"
+   },
+   {
+    "title":"AI Agents for Need Of Escrow",
+    "url":"https:\/\/devpost.com\/software\/need-of-escrow",
+    "event":"1t-agents",
+    "outcome":"winner_named"
+   },
+   {
+    "title":"ShortPay",
+    "url":"https:\/\/devpost.com\/software\/to-be-decided-g0ucje",
+    "event":"syndicate-by-maximor",
+    "outcome":"winner_minor"
+   },
+   {
+    "title":"Dispute Defense Agent",
+    "url":"https:\/\/devpost.com\/software\/paypilot-ai-agent-for-smarter-payments",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   },
+   {
+    "title":"Sitepay",
+    "url":"https:\/\/devpost.com\/software\/sitepay",
+    "event":"paypalaihackathon",
+    "outcome":"unknown"
+   }
+  ],
+  "hackathon_gap":"crowded"
+ },
+ {
+  "id":"cmp_fraud\/scam guard",
+  "title":"(comparison) fraud\/scam guard",
+  "tracks":[
+
+  ],
+  "n_listing_matches":409,
+  "n_finance":256,
+  "n_agent":153,
+  "per_1000_listed":17.4965776865,
+  "share_full_text_est":0.0537746526,
+  "n_matches_in_marked_events":184,
+  "prize_winners":10.0,
+  "expected":8.008431275,
+  "SIR":1.2486840002,
+  "ci_lo":0.598792514,
+  "ci_hi":2.2963743348,
+  "evidence_label":"uncertain",
+  "n_matches_unknown_outcome_events":225,
+  "market_score":null,
+  "market_note":null,
+  "feasibility_score":null,
+  "feasibility_note":null,
+  "why_gap_may_exist":null,
+  "sponsor_keywords":null,
+  "evidence":[
+
+  ],
+  "example_projects":[
+   {
+    "title":"Carryover",
+    "url":"https:\/\/devpost.com\/software\/carryover",
+    "event":"rapid-agent",
+    "outcome":"winner_placement"
+   },
+   {
+    "title":"Knight AI",
+    "url":"https:\/\/devpost.com\/software\/knight-ai",
+    "event":"airia-hackathon",
+    "outcome":"winner_placement"
+   },
+   {
+    "title":"ElderGuard AI",
+    "url":"https:\/\/devpost.com\/software\/elderguard-ai",
+    "event":"production-agents-hackathon",
+    "outcome":"winner_placement"
+   },
+   {
+    "title":"Gauntlet - Go safe or go home",
+    "url":"https:\/\/devpost.com\/software\/gauntlet-go-safe-or-go-home",
+    "event":"uipath-agenthack",
+    "outcome":"winner_placement"
+   },
+   {
+    "title":"DataFirst",
+    "url":"https:\/\/devpost.com\/software\/datafirst-q8dyb6",
+    "event":"finance-cybersecurity2026",
+    "outcome":"winner_placement"
+   },
+   {
+    "title":"ScamShield",
+    "url":"https:\/\/devpost.com\/software\/scamshield-bum97j",
+    "event":"finance-cybersecurity2026",
+    "outcome":"winner_placement"
+   }
+  ],
+  "hackathon_gap":"crowded"
+ }
+]

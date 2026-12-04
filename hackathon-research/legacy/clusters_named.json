@@ -1,0 +1,303 @@
+[
+ {
+  "name": "Agent shopping & checkout",
+  "n": 576,
+  "paypal": 546,
+  "judged": 26,
+  "wins": 1,
+  "top": 1,
+  "expected": 2.5,
+  "lift": 0.39,
+  "winners": [
+   "Flowpay"
+  ]
+ },
+ {
+  "name": "Generic AI payment assistants",
+  "n": 424,
+  "paypal": 419,
+  "judged": 4,
+  "wins": 1,
+  "top": 0,
+  "expected": 0.5,
+  "lift": null,
+  "winners": [
+   "VeriBook"
+  ]
+ },
+ {
+  "name": "Payment guards & firewalls",
+  "n": 271,
+  "paypal": 261,
+  "judged": 8,
+  "wins": 1,
+  "top": 1,
+  "expected": 1.1,
+  "lift": 0.87,
+  "winners": [
+   "DataFirst"
+  ]
+ },
+ {
+  "name": "Loan markets & covenants",
+  "n": 227,
+  "paypal": 3,
+  "judged": 212,
+  "wins": 6,
+  "top": 3,
+  "expected": 5.5,
+  "lift": 1.09,
+  "winners": [
+   "Syndicate Ledger",
+   "Sentinel",
+   "Nixora",
+   "Coven",
+   "Credenza",
+   "Meridian \u2014 Autonomous Month-End Cl"
+  ]
+ },
+ {
+  "name": "Self-improving agents & agent engineering",
+  "n": 192,
+  "paypal": 66,
+  "judged": 97,
+  "wins": 22,
+  "top": 7,
+  "expected": 22.8,
+  "lift": 0.96,
+  "winners": [
+   "TravelGenie AI-Agent",
+   "Story.AI agents and others",
+   "TL Digital Waste Monitoring Networ",
+   "MRO Pilot",
+   "Slack-A-Vibe Agent",
+   "Skeptic"
+  ]
+ },
+ {
+  "name": "Consumer banking & personal finance",
+  "n": 173,
+  "paypal": 33,
+  "judged": 98,
+  "wins": 8,
+  "top": 8,
+  "expected": 8.1,
+  "lift": 0.99,
+  "winners": [
+   "Flashdrop",
+   "bunqAhead",
+   "Sprout",
+   "Miss Manual",
+   "Budget Bloom",
+   "Fluuurish"
+  ]
+ },
+ {
+  "name": "Vague / unfinished",
+  "n": 154,
+  "paypal": 42,
+  "judged": 40,
+  "wins": 5,
+  "top": 4,
+  "expected": 5.5,
+  "lift": 0.91,
+  "winners": [
+   "whale_watching",
+   "Fundr",
+   "Audt",
+   "Omnara Gmail Triage",
+   "Audiate"
+  ]
+ },
+ {
+  "name": "Conditional payments & bookkeeping",
+  "n": 114,
+  "paypal": 106,
+  "judged": 6,
+  "wins": 3,
+  "top": 1,
+  "expected": 0.9,
+  "lift": 3.33,
+  "winners": [
+   "$nap",
+   "Tickmark",
+   "ShortPay"
+  ]
+ },
+ {
+  "name": "AI investment & finance assistants",
+  "n": 114,
+  "paypal": 16,
+  "judged": 44,
+  "wins": 4,
+  "top": 1,
+  "expected": 6.2,
+  "lift": 0.65,
+  "winners": [
+   "Echelon AI",
+   "Ledger Forge",
+   "Autonomous CFO: AI 3-Way Match",
+   "FinLearn"
+  ]
+ },
+ {
+  "name": "Treasury, fraud & audit evidence",
+  "n": 109,
+  "paypal": 31,
+  "judged": 66,
+  "wins": 5,
+  "top": 1,
+  "expected": 9.6,
+  "lift": 0.52,
+  "winners": [
+   "VERIFYLENS/TRUTHSCAN",
+   "APilot",
+   "War Room",
+   "BotToWork",
+   "LedgerProof"
+  ]
+ },
+ {
+  "name": "Payment trust & verification",
+  "n": 107,
+  "paypal": 66,
+  "judged": 25,
+  "wins": 8,
+  "top": 3,
+  "expected": 4.6,
+  "lift": 1.75,
+  "winners": [
+   "ScamShield",
+   "Silkpay",
+   "Reckon",
+   "Verity",
+   "Company Zero",
+   "Sluice"
+  ]
+ },
+ {
+  "name": "Real-time intelligence (misc)",
+  "n": 100,
+  "paypal": 30,
+  "judged": 41,
+  "wins": 6,
+  "top": 3,
+  "expected": 5.2,
+  "lift": 1.16,
+  "winners": [
+   "DTC_hardware",
+   "Stellar",
+   "Nialink",
+   "Secondbrain",
+   "AutoCadent-track 1",
+   "Astra"
+  ]
+ },
+ {
+  "name": "Disputes & chargebacks",
+  "n": 95,
+  "paypal": 95,
+  "judged": 0,
+  "wins": 0,
+  "top": 0,
+  "expected": 0,
+  "lift": null,
+  "winners": []
+ },
+ {
+  "name": "Stablecoins & programmable money",
+  "n": 94,
+  "paypal": 4,
+  "judged": 87,
+  "wins": 3,
+  "top": 1,
+  "expected": 2.4,
+  "lift": 1.27,
+  "winners": [
+   "Coal - Programmable Commerce",
+   "CraftPay",
+   "AutoTrust AI Escrow"
+  ]
+ },
+ {
+  "name": "Invoicing & payment follow-ups",
+  "n": 89,
+  "paypal": 86,
+  "judged": 1,
+  "wins": 0,
+  "top": 0,
+  "expected": 0.0,
+  "lift": null,
+  "winners": []
+ },
+ {
+  "name": "Career/skills platforms (off-topic)",
+  "n": 87,
+  "paypal": 20,
+  "judged": 26,
+  "wins": 4,
+  "top": 3,
+  "expected": 5.0,
+  "lift": 0.8,
+  "winners": [
+   "JourneyDex",
+   "Busy Bee",
+   "rewind",
+   "Understudy"
+  ]
+ },
+ {
+  "name": "Quant research & trading signals",
+  "n": 80,
+  "paypal": 5,
+  "judged": 43,
+  "wins": 14,
+  "top": 5,
+  "expected": 9.7,
+  "lift": 1.44,
+  "winners": [
+   "Quant Crucible",
+   "Spin vs. Substance",
+   "BackFill",
+   "CloseWatch",
+   "Pricing the Buildout",
+   "PRISM"
+  ]
+ },
+ {
+  "name": "Agent mandates & spending limits",
+  "n": 66,
+  "paypal": 66,
+  "judged": 0,
+  "wins": 0,
+  "top": 0,
+  "expected": 0,
+  "lift": null,
+  "winners": []
+ },
+ {
+  "name": "Bill & expense splitting",
+  "n": 43,
+  "paypal": 25,
+  "judged": 17,
+  "wins": 0,
+  "top": 0,
+  "expected": 0.5,
+  "lift": null,
+  "winners": []
+ },
+ {
+  "name": "Exchange-design puzzles",
+  "n": 12,
+  "paypal": 0,
+  "judged": 12,
+  "wins": 2,
+  "top": 0,
+  "expected": 2.9,
+  "lift": 0.69,
+  "winners": [
+   "A MultiPlanetary Exchange System",
+   "A Safe and Reliable MultiPlanetary"
+  ]
+ }
+]

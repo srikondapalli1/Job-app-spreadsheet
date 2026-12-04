@@ -1,0 +1,1174 @@
+[
+ {
+  "pid": "agentic-orchestration-hack::1160458",
+  "url": "https://devpost.com/software/blue-screen-of-trust",
+  "event": "agentic-orchestration-hack",
+  "winner": 1,
+  "title": "Blue Screen of Trust",
+  "tagline": "AI-driven security patcher that takes vulnerability findings and automatically generates, commits, and opens production-ready patches as GitHub pull requests.",
+  "built_with": [
+   "amazon-web-services",
+   "angular.js",
+   "claude",
+   "html",
+   "macroscope",
+   "python",
+   "semgrep",
+   "tinyfish",
+   "typescript",
+   "yutori"
+  ],
+  "description": "## Inspiration\nWe wanted to simplify security checks for organizations by having an AI agent autonomously patch problems and make it easy for developers to upload the changes.\n\n## What it does\nScans a GitHub repository for vulnerabilities using Semgrep\nFinds vulnerability information with TinyFish\nUses Claude to generate secure code patches\nApplies fixes on a new branch and opens a GitHub pull request\nYutori gives report of Macroscope pull request information\n\n## How we built it\nSemgrep for code scanning\nTinyFish for vulnerability information\nClaude to patch vulnerabilities\nAWS (ECR, ECS, Lambda, S3, CloudWatch) for connecting and hosting services\nMacroscope for Github pull request validity\nYutori to give user Macroscope findings\n\n## Challenges we ran into\nConnecting all the tools to one dashboard\nEnsuring AI-generated fixes were properly formatted\n\n## Accomplishments that we're proud of\nBuilt a full detect-fix-verify security workflow\nSuccessfully generated real, reviewable GitHub pull requests\nAutomated security remediation end-to-end within a hackathon timeframe\n\n## What we learned\nAutomated remediation is much harder than detection\nPrompt quality and validation significantly affect AI-generated fixes\nIntegrating security tools, AI, and GitHub automation requires careful orchestration\n\n## What's next for Blue Screen of Trust\nImprove fix accuracy of vulnerabilities\nAdd cleare",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 1,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "mcp-aws-enterprise-agents::1019304",
+  "url": "https://devpost.com/software/ai-incident-on-call-agent",
+  "event": "mcp-aws-enterprise-agents",
+  "winner": 1,
+  "title": "AI Incident/On-call Agent",
+  "tagline": "When production goes down at 3 AM, every minute costs thousands of dollars. On-Call Assistant is your AI incident response team that never sleeps.",
+  "built_with": [
+   "amazon-web-services",
+   "mongodb",
+   "openai"
+  ],
+  "description": "## What it does\nProduction incidents are complex and time-critical. The traditional method of incident response requires on-call engineers to manually dig through logs, metrics, and code changes while under pressure.\nThe On-Call Assistant provides intelligent, automated incident analysis using a swarm of specialized AI agents that collaboratively investigate production issues, identify root causes, and provide actionable recommendations within minutes.\n\n## How we built it\nWe built a multi-agent system using the\nStrands\nframework that orchestrates specialized agents to analyze different aspects of an incident:\nIncident Search Agent\nfinds and retrieves incident details from our production system\nLog & Metrics Agent\nanalyzes telemetry data, logs, and performance metrics for anomalies\nCode Retrieval Agent\nexamines recent deployments and code changes that might have caused issues\nOrchestrator Agent\ncoordinates the swarm and synthesizes findings into comprehensive incident reports\nWe use\nMongoDB with Vector Search\nas a persistent shared memory system:\nAgents store and retrieve analysis findings using semantic search\nOpenAI embeddings enable intelligent information retrieval\nSession-based memory isolation keeps incident analyses separate\nThe system is powered by\nAmazon Bedrock\nusing the Nova Pro model for agent intelligence.\nWe also built a\nFastAPI\nserver to simulate a production inci",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 1,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "agentic-cinema::1415567",
+  "url": "https://devpost.com/software/hold-wrp4nq",
+  "event": "agentic-cinema",
+  "winner": 1,
+  "title": "HOLD",
+  "tagline": "Watch HOLD reduce paid waiting in a film schedule, inspect modeled child-performer limits with citations, and re-solve after a confirmed change.",
+  "built_with": [
+   "android",
+   "capacitor",
+   "confluent-cloud",
+   "fastapi",
+   "gemini",
+   "github-actions",
+   "google-adk",
+   "google-cloud-run",
+   "ibm-bob",
+   "ios",
+   "mcp",
+   "or-tools",
+   "python",
+   "react",
+   "tailwindcss",
+   "typescript",
+   "vertex-ai",
+   "vite"
+  ],
+  "description": "## The problem\nA shooting schedule is a math problem, and almost nobody gets to solve it as one.\nOn an overnight location, paid hold days can accrue between a performer's first and last scenes. A minor's schedule also has sourced limits on time at the workplace, working hours, rest and meals. An assistant director has to make those constraints fit the same production board.\nWe wanted the version of that whiteboard where the math is already done, and the modeled rules are checked before the day is shot.\n\n## What HOLD does\nYou give it the scene list, who is in each scene, the shooting days and the rate tier. It gives back two things.\nMinimum hold-day payroll under modeled constraints.\nA CP-SAT model assigns scenes to days and orders them, with the implemented scheduling limits as hard constraints. It reports whether optimality was proven and the bound reached when it was not. In the disclosed constructed overnight-location example, the before plan has 4 paid hold days across 3 performers and 1 day that fails a modeled rule. The solved plan has 0 of each. The difference is $4,069.92 of modeled payroll at the published SAG-AFTRA low budget day rate plus pension and health. An independent Python recount agrees to the cent. This is not measured customer savings or a claim about total production cost.\nA verdict for each checked day.\nAn independent checker applies the implemented Georg",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "a2a-agents-hackathon::1020127",
+  "url": "https://devpost.com/software/neurotwin",
+  "event": "a2a-agents-hackathon",
+  "winner": 1,
+  "title": "NeuroTwin",
+  "tagline": "NeuroTwin is an AI mirror for your mind... it listens, understands, and guides you back to clarity.",
+  "built_with": [
+   "flask",
+   "mongodb",
+   "node.js",
+   "python",
+   "react"
+  ],
+  "description": "## Inspiration\nWe wanted to create a tool that could genuinely help people in moments of mental clutter - not just track tasks, but truly understand how you're feeling, why you're stuck, and guide you back to clarity. NeuroTwin was born from the idea of giving every person a real-time, emotionally aware cognitive mirror.\n\n## How we built it\nWe used:\nVapi for voice journaling and input\nDeepMind for emotional tone and intent analysis\nLlamaIndex to retrieve context from past reflections\nOrkes to trigger real-world interventions like timers or task updates\nMixpanel to track feedback and outcomes\nHockeyStack, Datadog, and ZeroEntropy for behavior tracking and optimization\n\n## Challenges we ran into\nCoordinating real-time agent flows within a short time frame.\nBalancing emotional intelligence with actionable output — not sounding robotic.\n\n## Accomplishments that we're proud of\nCompleted a full voice-to-action pipeline with emotion detection and tailored nudges.\nSeamlessly integrated multiple sponsor tools — each with a meaningful role.\nBuilt a polished, demo-ready prototype that actually feels helpful and human.\n\n## What we learned\nVoice is one of the most intuitive ways to surface mental friction - and when paired with emotional intelligence, it unlocks powerful real-time support.\nMCP-style agent collaboration can be lightweight yet incredibly effective.\nGood UX in mental health to",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 1,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "multimodal-ai-agents::875886",
+  "url": "https://devpost.com/software/internship-hunt-w-agno-gemini-and-agentql",
+  "event": "multimodal-ai-agents",
+  "winner": 1,
+  "title": "Internship Hunt w/Agno, Gemini, and AgentQL",
+  "tagline": "We help freshmen search and apply for internships. They upload CVs, get personalized job recommendations, and receive help with cover letters and other requirements by using a multimodal framework.",
+  "built_with": [
+   "agentql",
+   "agno",
+   "gemini",
+   "json",
+   "os",
+   "pypdf2",
+   "python",
+   "python-docx",
+   "replit",
+   "streamlit"
+  ],
+  "description": "## Inspiration\nOur journey began as college freshmen, navigating the complex transition from the academic to the professional world. We realized that many students have the same struggle with understanding how their skills translate into real-world problems. Hence, we decided to create a tool that could make applying for internships more efficient—making it easier to see the path to their dream careers and more confidently enter the professional environment.\n\n## What it does\nInternship Hunt w/Agno, Gemini, and AgentQL\nanalyzes resumes\nusing Google Gemini to fill in gaps and clarify details,\nscans the web for job opportunities\nusing AgentQL, providing personalized recommendations,\nextracts job application details\n, and\nassists with cover letters\nby generating custom, professional texts rich in detail based on both resume data and job specifications.\n\n## How we built it\nWe built our project with\nopen-source\nand AI tools like\nStreamlit, Gemini, AgentQL, and Agno.\n\n## Challenges we ran into\nIt was difficult to connect Gemini and AgentQL and manage all the API configurations.\nMaking sure the links with internship opportunities returned by the model were accessible and scannable through their href.\n\n## Accomplishments that we're proud of\nWe developed a system that provides personalized advice rather than generic guidance for job applications. In the near future, we plan to make every",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "self-improving-agents-hack::1200716",
+  "url": "https://devpost.com/software/renovateiq",
+  "event": "self-improving-agents-hack",
+  "winner": 1,
+  "title": "RenovateIQ",
+  "tagline": "RenovateIQ — See the upgrade. Know the cost. Predict the value.",
+  "built_with": [
+   "apis",
+   "aria",
+   "floraai",
+   "gemini",
+   "python"
+  ],
+  "description": "## Inspiration\nBuying or renovating a home is one of the largest financial decisions most people make — yet most decisions rely on intuition, fragmented advice, or rough contractor estimates.\nWe saw three major problems:\nHomebuyers cannot accurately estimate renovation costs before purchasing.\nDIY homeowners lack structured guidance and ROI clarity.\nRenovation outcomes vary widely due to inaccurate assumptions.\nWe asked:\nWhat if an AI agent could see like a contractor, think like an appraiser, and learn like an investor?\nRenovateIQ was built as a\nself-improving renovation intelligence system\n— not just a static AI tool.\n\n## What it does\nRenovateIQ allows users to:\nUpload a photo of a room, wall, or exterior\nReceive renovation recommendations\nView visual before/after transformations\nGet detailed cost breakdowns (materials + labor)\nEstimate ROI and appraisal impact\nIdentify risk and compliance flags\nWhat makes RenovateIQ different:\nIt continuously learns from:\nActual cost receipts\nPost-renovation sale prices\nUser design preferences\nContractor validation feedback\nAll agents communicate using structured JSON contracts and confidence scoring.\n\n## Self-Improving Loop\nRenovateIQ includes a closed feedback system:\nGenerate prediction\nUser executes renovation\nCapture outcome (cost, resale value, rating)\nCompute prediction error\nUpdate reward model\nFine-tune affected agents\nDeploy improv",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 1,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "the-future-of-agents-hackathon::1088182",
+  "url": "https://devpost.com/software/euclid-k0fln8",
+  "event": "the-future-of-agents-hackathon",
+  "winner": 1,
+  "title": "Euclid",
+  "tagline": "Euclid is the dawn of agentic education —\nthe future of learning begins with guidance, not answers.",
+  "built_with": [
+   "apify",
+   "fastapi-(python)",
+   "gamma.app",
+   "langchain",
+   "meta",
+   "openai-gpt-4",
+   "postgresql",
+   "senso-ai",
+   "stackai",
+   "supabase-edge-functions"
+  ],
+  "description": "## About Euclid\nEuclid\nis an AI-powered\nagentic education platform\nthat teaches students\nhow to think, not what to memorize.\nIt acts as a personal digital mentor — guiding learners step by step through reasoning, rather than giving direct answers.\nBuilt on a\nRetrieval-Augmented Generation (RAG)\npipeline, Euclid continuously scrapes, vectorizes, and learns from trusted educational sources.\nTeachers use Euclid as a scalable assistant that handles\n40–60% of repetitive tutoring tasks\n, saving them\n4–9 hours each week\nwhile improving student understanding by\n15–20%.\n\n## 🌍 Why We Built It\nEducation is facing an unprecedented global shortage:\n44 million\nteachers needed globally by 2030 (UNESCO)\n739 million\nadults still illiterate\nOver\n74%\nof school systems report difficulty hiring\nEuclid was built to tackle this crisis — a new kind of\nagentic teaching companion\nthat amplifies educators instead of replacing them.\n\n## ⚙️ How It Works\nApify\nscrapes verified educational content from across the web.\nSenso AI\nvectorizes and stores it in a semantic knowledge base.\nStackAI\norchestrates the RAG pipeline and reasoning flow.\nSupabase Edge Functions\ndeploy the backend securely at scale.\nOpenAI GPT-4\npowers Euclid’s interactive, Socratic-style step-by-step guidance.\nMeta Ray-Ban Smart Glasses\ntransform this experience into\nhands-free learning\n:\nWhen a student encounters a tough problem, they simpl",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 1,
+   "has_numeric_claims": 1
+  }
+ },
+ {
+  "pid": "aws-agent-hackathon::1053798",
+  "url": "https://devpost.com/software/drishti-ai-navigator",
+  "event": "aws-agent-hackathon",
+  "winner": 1,
+  "title": "Drishti AI Navigator",
+  "tagline": "Empowering digital independence through AI. Voice-powered web navigation using AWS Bedrock AgentCore and Nova models to break down accessibility barriers for millions.",
+  "built_with": [
+   "agentcore",
+   "amazon-web-services",
+   "bedrock",
+   "nova",
+   "sonic",
+   "strands",
+   "voiceai"
+  ],
+  "description": "## Inspiration\nThe web should be accessible to everyone, yet\nover 1 billion people worldwide\nlive with disabilities that make web navigation challenging or impossible. We witnessed firsthand how a visually impaired colleague struggled with basic tasks like online shopping—tasks most of us take for granted. Complex layouts, missing alt text, incomprehensible forms, and inaccessible interfaces create daily barriers.\nCurrent accessibility tools are fragmented and reactive—screen readers miss context, voice assistants can't navigate complex sites, and automation tools aren't designed with accessibility in mind. We envisioned something different:\nan intelligent AI companion that doesn't just read the web, but truly understands and navigates it\non behalf of users with disabilities.\nWhen AWS announced the Bedrock AgentCore Browser Tool and the powerful Nova model family, we saw an unprecedented opportunity. These technologies could finally enable the\nautonomous, intelligent, and empathetic navigation system\nwe'd been dreaming of. Drishti AI Navigator was born from this vision—to give digital vision to those who need it most.\n\n## What it does\nDrishti AI Navigator\nis a comprehensive AI-powered web accessibility platform that transforms how people with disabilities interact with websites. Using advanced multi-agent orchestration and multimodal AI, it provides:\n\n## 🎤 Voice-First Navigatio",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 0,
+   "human_in_loop": 1,
+   "real_api": 0,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 1
+  }
+ },
+ {
+  "pid": "agent-verse::1103557",
+  "url": "https://devpost.com/software/pacer-srvi21",
+  "event": "agent-verse",
+  "winner": 1,
+  "title": "Pacer",
+  "tagline": "A multi-agent github assistant that automates commits, messages and branching.",
+  "built_with": [
+   "claude",
+   "github",
+   "jira",
+   "langchain",
+   "langraph",
+   "openrouter",
+   "python",
+   "slack"
+  ],
+  "description": "## Inspiration\nWe ran into problems with collaborating and coordinating larger projects in github, especially when handling pull requests from different branches and dealing with merge errors. We thought that this was the perfect chance to implement a multiagent model that acts as a github assistant that is specifically designed to deal with these problems.\n\n## What it does\nAutomates commits, creates branches and allocates workloads. It will be a vscode extension.\n\n## How we built it\nMultiagent framework using langgraph in python.\n\n## Challenges we ran into\nTurning our project into a vscode extension.\nOrchestrating our different agents.\n\n## Accomplishments that we're proud of\nImplemented multiple features:\nTask Creator\nDependencies Mapper\nBranch Creator\nTask Allocation\nCompletion checker\nGit committer\nSlack Agent\nWe successfully coded an orchestrator that works with the features we implemented.\n\n## What we learned\nHow to build a multiagent system using langgraph and langchain.\nHow to use CAIPE (although we did not implement it).\n\n## What's next for Pacer\nJira integration.\nAgent feedback.",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "webmcp::1416799",
+  "url": "https://devpost.com/software/observatory-vtphg9",
+  "event": "webmcp",
+  "winner": 1,
+  "title": "Observatory",
+  "tagline": "A local-first fantasy map builder where people and browser agents create together through WebMCP.",
+  "built_with": [
+   "indexeddb",
+   "pinia",
+   "pixijs",
+   "playwright",
+   "vite",
+   "vitest",
+   "vue.js",
+   "webmcp"
+  ],
+  "description": "## Inspiration\nFantasy maps help writers and game designers think, but creators often have to choose between complex graphics software and flattened AI images that are difficult to revise. Browser agents face a related problem: canvas interactions are hard to infer and fragile to automate visually.\nObservatory gives people and agents a shared, semantic mapmaking workspace.\n\n## What it does\nObservatory is a local-first fantasy map builder where writers paint terrain, compose rooms, draw walls, place objects and labels, manage layers, undo changes, and export finished maps.\nThrough WebMCP, a compatible browser agent can inspect and modify that same map using bounded, structured tools. A request such as “Build a map of a lone tower in a dense forest” becomes editable terrain strokes, structures, objects, and text—not a flattened image.\nHuman and agent actions use the same state, persistence, revision, and undo paths. Destructive semantic changes require visible, single-use approval.\n\n## How we built it\nObservatory uses Vue 3, Pinia, PixiJS/WebGL, IndexedDB, and Vite. Terrain remains editable vector data and is rendered through adaptive cached chunks. Structures, objects, labels, and layers retain stable semantic IDs.\nThe WebMCP adapter registers library and project tools through\ndocument.modelContext.registerTool\n. Strict JSON schemas, bounded responses, optimistic revision checks",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 0,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 1,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "ship-to-prod::1253793",
+  "url": "https://devpost.com/software/forgeredemption",
+  "event": "ship-to-prod",
+  "winner": 1,
+  "title": "ForgeRedemption",
+  "tagline": "Four AI agents break out of prison — orchestrated by Claude on InsForge. They search the web via TinyFish by Nexla, build RAG knowledge, and VAPI narrates it all live.",
+  "built_with": [
+   "insforge",
+   "nexla",
+   "tinyfish",
+   "vapi"
+  ],
+  "description": "Challenges we ran into\n- Agent coordination without deadlocks: Five sequential LLM calls per turn, each reading and writing shared state, meant we had to carefully design the dispatch logic to avoid\nconflicts — especially around the dig action which has five simultaneous preconditions (skill, tool, weather, time, guard position)\n- Reliable JSON parsing from LLMs: Claude sometimes returns creative formatting. We built extractJson() with fallback default actions so the game never stalls on a malformed response\n- Voice narration queue management: With auto-play firing turns every 1.5 seconds and five narration events per turn, the VAPI speech queue can overflow. We implemented queue caps,\nspeech-end timeout safety valves, and log deduplication via ID tracking\n- Balancing agent intelligence with game rules: The LLM agents are smart enough to try \"illegal\" moves. Every action goes through a dispatch() function that validates preconditions\nserver-side — the AI proposes, the game engine disposes\nAccomplishments that we're proud of\n- A fully autonomous multi-agent system that plays a coherent, strategic game without human intervention\n- Every single InsForge feature exercised in one demo: database, real-time, edge functions, AI completions, embeddings, pgvector, image generation, and storage\n- A live RAG pipeline where the friend agent searches the real web via TinyFish/Nexla, and thos",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 1,
+   "human_in_loop": 0,
+   "real_api": 0,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "aws-agent-hackathon::1062169",
+  "url": "https://devpost.com/software/oratio-merd5o",
+  "event": "aws-agent-hackathon",
+  "winner": 1,
+  "title": "Oratio",
+  "tagline": "Building conversational AI is complex. Oratio streamlines it. We use Nova Sonic & BedrockAgentCore with strands agents to help devs build & deploy rich voice agents, fast",
+  "built_with": [
+   "agentcore",
+   "dspy",
+   "dynamo",
+   "ecs",
+   "fastapi",
+   "langgraph",
+   "nextjs",
+   "python",
+   "strands",
+   "typescript"
+  ],
+  "description": "## Inspiration\nIn the enterprise world, conversational AI promises to revolutionize customer service, automate complex workflows, and unlock new efficiencies. However, deploying it is incredibly challenging. The process is fragmented and complex; technical teams get bogged down juggling separate Speech-to-Text (STT) and Text-to-Speech (TTS) models, managing conversation state, attaching tools, and ensuring memory persistence at scale.\nThis complexity creates a major roadblock, preventing powerful business ideas from ever finding a voice. We were inspired to solve this problem by creating Oratio, a platform that abstracts away the friction and empowers enterprises to build and deploy sophisticated voice agents with ease.\n\n## What it does\nOratio is a seamless \"agent-in-a-box\" platform designed to simplify the entire lifecycle of creating and deploying enterprise-grade conversational AI. It provides a simple WebSocket and a Chat API, secured with API keys, allowing businesses to integrate a powerful voice agent into any application in minutes. The platform handles the complex backend, allowing companies to focus on the strategic value of what their agent does, not the low-level details of how it speaks and thinks. At its core, Oratio allows you to design, generate, and orchestrate specialized voice agents for any business need.\n\n## How we built it\nWe stood on the shoulders of gian",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 1,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "autonomous-agents-hackathon::1206999",
+  "url": "https://devpost.com/software/egg-geese-8pzcvj",
+  "event": "autonomous-agents-hackathon",
+  "winner": 1,
+  "title": "Egg & Geese",
+  "tagline": "Swarms of agents that vibe-market your product across social medias",
+  "built_with": [
+   "anthropic",
+   "fastino",
+   "neo4j",
+   "next.js",
+   "python",
+   "reka",
+   "yutori"
+  ],
+  "description": "Egg & Geese\nInspiration\nWe watched brands burn money on influencer deals and ad placements that feel fake, get skipped, and convert nobody. Meanwhile, the comments that actually move product are the ones that sound like a real person who genuinely solved a problem. We wanted to build a system where marketing is not broadcasted at people but woven organically into the conversations they are already having. The idea was simple: what if a swarm of AI agents could find real pain-point discussions across social platforms and enter those conversations with authentic, product-accurate responses that actually help people, then learn from what works and double down on it?\nWhat it does\nEgg & Geese is a multi-agent, self-evolving social media marketing platform. A business describes their product to a conversational agent, and the system takes over from there. GLiNER-powered zero-shot extraction anchors the product's identity: pain points it solves, key benefits, active ingredients, target audience. A swarm of scout agents fans out across Twitter, Reddit, and Instagram using Yutori to find live discussions where people are complaining about the exact problem the product addresses. Reka Vision analyzes visual context from post images and media to give the agents richer situational awareness before they engage. The strategy layer, powered by Claude, then crafts responses that feel deeply hu",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 1,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "multiagents-hackathon::1313502",
+  "url": "https://devpost.com/software/synapsecro",
+  "event": "multiagents-hackathon",
+  "winner": 1,
+  "title": "SynapseCRO",
+  "tagline": "Audits business websites, finds SEO/CRO issues, and ships fixes automatically: GitHub PRs for code-backed sites, copy-paste fix packs. A hands-off agent loop: audit → fix → re-audit → improve.",
+  "built_with": [
+   "anthropic-api",
+   "auth",
+   "cheerio",
+   "clickhouse",
+   "docker",
+   "firecrawl-api",
+   "fly.io",
+   "github",
+   "github-app-api",
+   "google-gemini-api",
+   "google-pagespeed-insights-api",
+   "javascript",
+   "langfuse",
+   "next.js-16",
+   "node.js",
+   "opentelemetry",
+   "react-19",
+   "realtime)",
+   "resend-api",
+   "slack-webhooks",
+   "supabase-(postgres",
+   "tailwind-css",
+   "tavily-api",
+   "typescript",
+   "vercel-ai-sdk",
+   "zod"
+  ],
+  "description": "## Foreword\nWe have a really short demo but TRY IT OUT, this is fully working and a free tool now, just plug and play your github!\nhttp://synapsecro.fly.dev\n\n## Inspiration\nLocal businesses rank #3 for \"plumber Hackney\" and never know it. They lose the click to whoever's above them, and the fix sits in a backlog until someone remembers to hire an SEO.\nAt the limit anyone can create a website by vibe coding but how do they actually get noticed.\n\n## What it does\nSynapseCRO runs the full loop for local SEO + CRO:\nAudit: URL in, agent out. SERP rank, page scrape, social profiles, PageSpeed, competitors, scored findings.\nDeliver fixes: GitHub PR for sites with source code. Fix pack (copy-paste titles, schema, platform playbooks) for Wix, Webflow, Squarespace.\nClose the loop: Visitor audits become leads. Outreach hooks write themselves. Stale leads get re-audited weekly. Landing copy rewrites from live click data over Supabase Realtime.\nHands off. The cron runs whether you're at the keyboard or not.\n\n## How we built it\nThe research agent is Gemini with tools: Tavily for SERP, Cheerio for on-page signals, PageSpeed Insights for CWV. Findings land in Postgres; patterns (recurring issues, rank drift, conversion) go to ClickHouse and feed back into prompts via Langfuse traces.\nGitHub App handles per-user installation tokens and auto-PRs. No-code sites get an LLM-generated fix pack stored",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 1,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "aws-cds-partner::1430580",
+  "url": "https://devpost.com/software/skyassist-bwhaqn",
+  "event": "aws-cds-partner",
+  "winner": 1,
+  "title": "SkyAssist",
+  "tagline": "Help stranded passengers find hotel options over WhatsApp, with clear updates and airline-controlled approvals.",
+  "built_with": [
+   "amazon-api-gateway",
+   "amazon-bedrock-agentcore",
+   "amazon-cloudfront",
+   "amazon-cloudwatch",
+   "amazon-cognito",
+   "amazon-dynamodb",
+   "amazon-location-service",
+   "amazon-nova",
+   "amazon-ses",
+   "amazon-sns",
+   "amazon-sqs",
+   "amazon-web-services",
+   "aws-cdk",
+   "aws-end-user-messaging",
+   "aws-end-user-messaging-social",
+   "aws-lambda",
+   "python",
+   "react",
+   "sms",
+   "strands-agents",
+   "typescript",
+   "whatsapp"
+  ],
+  "description": "## Why we built SkyAssist\nA cancelled flight leaves an airline with hundreds of passengers needing rooms, answers and a new plan. A cancellation notification barely starts that work.\nWe built SkyAssist so passengers can explain what they need on WhatsApp, while airline staff handle routine recovery requests in parallel and focus on exceptions.\n\n## A passenger's next step\nIn our demo, a passenger needs a step-free room and vegetarian food. She explains this once, compares hotel offers, asks “which one is cheapest?” and chooses with a tap. A voucher and the hotel's confirmation follow.\nThe airline sets the spending limit. Expensive choices need approval, and staff can take over. Asking about a room does not book it.\n\n## How we built it\nAWS End User Messaging handles WhatsApp and SMS; Amazon SES sends vouchers and staff alerts. WhatsApp lists and buttons turn answers into actions. Amazon Location finds nearby hotels; confirmed offers supply prices and availability.\nA Strands agent running Amazon Nova on Bedrock AgentCore interprets needs and questions. Workflow code controls ranking, approvals and vouchers. Lambda, SQS and DynamoDB keep the case and audit trail together; Cognito protects the console.\n\n## What we learned\n“Which one is cheapest?” is a question, not permission to book. We kept language understanding with the agent and booking decisions behind explicit choices and pol",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "agentic-rag-a-thon::919483",
+  "url": "https://devpost.com/software/rita-ready",
+  "event": "agentic-rag-a-thon",
+  "winner": 1,
+  "title": "Rita Ready",
+  "tagline": "Ready Rita helps small businesses create voice helpers in minutes—no coding needed. Today, voice assistants are built for enterprises & developers. Tomorrow, every small business will have this power.",
+  "built_with": [
+   "angular.js",
+   "firebase",
+   "gcp",
+   "lovable.dev",
+   "node.js",
+   "replit",
+   "typescript"
+  ],
+  "description": "## Inspiration\nThe inspiration for Ready Rita came from watching a small museum struggle with their recruiting process. Their technicians were spending over 20 hours per month on phone screens for entry-level positions, taking them away from their core responsibilities. When they looked into solutions, they found that professional recruiting services cost upwards of $4,000 monthly—completely out of reach for their budget. Meanwhile, existing voice technology seemed locked behind complex APIs and developer documentation. We realized there was a massive gap between what small businesses need and what's available to them without technical expertise.\n\n## What it does\nReady Rita makes it incredibly simple for small businesses to create professional voice helpers without any coding skills. In less than five minutes, a business owner can set up a fully functional voice assistant with a dedicated phone number. Our initial focus is on recruitment screening, where Rita can ask candidates pre-defined questions, record their responses, and send detailed summaries to the business owner. This saves hours of time while ensuring every candidate gets a consistent, professional experience. The system handles everything from answering calls to natural conversation flow—all customizable through a simple, wizard-style interface.\n\n## How we built it\nWe built Ready Rita with simplicity as our north s",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 1,
+   "has_numeric_claims": 1
+  }
+ },
+ {
+  "pid": "rapid-agent::1289399",
+  "url": "https://devpost.com/software/blueprint-ai-property-due-diligence",
+  "event": "rapid-agent",
+  "winner": 1,
+  "title": "BLUEPRINT: AI Property Due Diligence",
+  "tagline": "Seven AI agents read public records on any US address, permits, flood zones, EPA data, then run an adversarial AI debate before delivering a buyer risk score. Powered by Elastic Agent Builder MCP.",
+  "built_with": [
+   "elastic-agent-builder",
+   "elasticsearch",
+   "elser",
+   "epa-ejscreen",
+   "fastapi",
+   "fema-nfhl",
+   "gemini",
+   "google-cloud-adk",
+   "google-cloud-run",
+   "javascript",
+   "leaflet.js",
+   "mcp",
+   "nyc-open-data",
+   "python",
+   "vertex-ai"
+  ],
+  "description": "## Inspiration\nBuying a home is the largest financial decision most people ever make - and they do it with almost no information. A 30-minute walkthrough. A seller's disclosure that's legally optional in half the states. A county permit system that takes a human hours to navigate.\nI wanted to build something that could do what a real estate attorney, a permit researcher, and an environmental consultant do - in 60 seconds, for any address in the US.\n\n## What it does\nBLUEPRINT runs seven AI agents against any US address. It checks building permits across 65 city databases, flood zone status from FEMA, earthquake and climate risk from USGS, environmental hazard proximity from EPA EJSCREEN, and neighborhood data from OpenStreetMap - then synthesizes everything into a buyer risk score.\nThe twist: before the final score is delivered, two Gemini agents run an adversarial debate. An OptimistAgent and a PessimistAgent argue the score in opposite directions. The system resolves the tension and delivers a confidence-adjusted verdict with an exact action plan: what to negotiate, what to fix, ranked by risk-point impact.\n\n## How we built it\nGoogle Cloud ADK 2.0\nfor the multi-agent pipeline - SequentialAgent orchestrates seven LlmAgents, each with FunctionTools for their data source\nElastic Agent Builder MCP\nas the intelligence layer - SynthesisAgent connects over Streamable HTTP MCP and run",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 0,
+   "specific_problem": 1,
+   "scope_narrow": 1,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "autonomous-agents-hackathon::1207010",
+  "url": "https://devpost.com/software/memo-9b0ecg",
+  "event": "autonomous-agents-hackathon",
+  "winner": 1,
+  "title": "Memo",
+  "tagline": "Daily calls that map the aging mind",
+  "built_with": [
+   "json",
+   "python"
+  ],
+  "description": "## Inspiration\nBy the time a neurologist confirms cognitive decline, the patient has been losing ground for nearly a decade. The signals aren't in a brain scan — they're in how someone talks. The pause before a name. The story told twice. The memory that stops coming up. Nobody was listening. We built Memo to listen.\n\n## What it does\nMemo calls elderly patients daily, builds a living map of their mind as a knowledge graph, and notifies families when memories go dark — with cited clinical research they can bring to a doctor. No app. No hardware. Just a phone call.\n\n## How we built it\nVapi handles calls. Modulate extracts voice biomarkers. OpenAI scores cognitive health. Reka cross-validates. Neo4j maps memories as a reasoning graph. Senso provides continuity between calls. Tavily fetches clinical research on anomalies. Yutori finds local care providers. Render runs everything.\n\n## Challenges we ran into\nWe started scoring calls. It worked but wasn't meaningful. The breakthrough: we weren't scoring Dorothy, we were mapping her mind. Rebuilding Neo4j around memory instances and edge decay transformed a filing system into a reasoning engine.\n\n## Accomplishments that we're proud of\nA personal memory graph built through daily conversation — detecting change not by comparing to averages, but by watching one person's inner world shift over time. The graph reasons autonomously. It works",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 1,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 1,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "agentic-rag-a-thon::920145",
+  "url": "https://devpost.com/software/one-stack-author",
+  "event": "agentic-rag-a-thon",
+  "winner": 1,
+  "title": "One-stack author",
+  "tagline": "Update your explainer video, writeup, and marketing assets in one stack",
+  "built_with": [
+   "claude",
+   "mcp",
+   "v0"
+  ],
+  "description": "## Inspiration\nI’ve spent the last six years as a full-time instructional designer, building the materials that help people use a product and succeed in their roles. Internally, that means enablement programs for sales and customer-success teams—everything from “how to be client-centric” micro-lessons to full deal-closing playbooks. Externally, it’s the how-to videos, help-center articles, and blog tutorials we build in partnership with technical writers and product marketing.\nAt large SaaS firms (≈150 + U.S. employees) these jobs are split: IDs handle explainer videos, webinar decks, and e-learning modules while tech writers own the step-by-step docs. Smaller companies rarely have that luxury. When the product changes, every asset—the video, the slide deck, the written guide—must change with it. Two chronic pain points follow:\nCapacity: lean teams don’t have dedicated staff to produce and update rich learning content.\nFragmentation: assets live in different tools with no single source of truth, so a product update ripples through inconsistently and leaves users with a disjointed experience.\nThose gaps are exactly where scalable, AI-assisted content workflows can make the biggest difference.\n\n## What it does\n(1) Generate a storyboard with a hook, body, and CTA structure based on a prompt \n(2) Given a recorded video, turn it into an SEO-friendly blog post \n(3) When the product u",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 0,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "mcp-and-a2a-hackathon::912465",
+  "url": "https://devpost.com/software/paperchase",
+  "event": "mcp-and-a2a-hackathon",
+  "winner": 1,
+  "title": "Paperchase",
+  "tagline": "Turn scientific research into a viable startup.",
+  "built_with": [
+   "apify",
+   "codename-goose",
+   "firecrawl",
+   "next",
+   "perplexity"
+  ],
+  "description": "## Inspiration\nI work at the MIT Media Lab as an ML researcher, and part of why I was hired was because I have a track record of building products quickly. I realized a lot of researchers are unfamiliar with how to validate startup ideas, and so I built Paperchase to solve that problem.\n\n## What it does\nTakes an ArXiv paper and creates a VC analyst-style investment report identifying the viability and possible GTM strategy.\n\n## How I built it\nUsed Codename Goose to build out the MCP integrations, messed around with Apify actors until I found some good ones for Crunchbase and ArXiv.\n\n## Challenges I ran into\nGenerating insights that weren't a wall of text and simultaneously were qualitative enough to be useful was quite a task.\n\n## Accomplishments that I'm proud of\nIt works! And I ran it on some of my own papers, and it produced very impressive results.\n\n## What I learned\nMCP servers being stateful versions of APIs seem a little pretentious when websockets exist. Or so I thought! As it turns out, the spec is very well-built when it comes to being used by agents themselves, and so my agentic system performs a lot better than I thought it would.\n\n## What's next for Paperchase\nI'd like to turn this into an end-to-end system which is actually able to create an MVP version of the product born out of the research paper.",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 1,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "agentsforhumans::1409312",
+  "url": "https://devpost.com/software/qa-sentinel",
+  "event": "agentsforhumans",
+  "winner": 0,
+  "title": "QA Sentinel",
+  "tagline": "Autonomous release readiness for small teams: evidence-backed QA that interrupts humans only when a decision changes whether to ship.",
+  "built_with": [
+   "amazon-bedrock",
+   "strands-agents"
+  ],
+  "description": "## Inspiration\nSmall software teams often ship without a dedicated QA engineer. When a QA professional is available, too much of their time is spent reaching the release candidate, repeating basic checks, collecting evidence, and chasing the same broken links or accessibility gaps. The difficult part is not running every check. It is deciding what actually changes the release decision.\nQA Sentinel was built to clear that surrounding work away. It works quietly, gathers objective evidence, and brings a human in only when judgment is needed.\n\n## What it does\nA release owner gives QA Sentinel a web application URL and a plain-language release goal. A background mission then:\nvalidates and reaches the target;\ninspects the live response, headers, and document structure;\nruns bounded reliability, navigation, accessibility, security-header, and performance checks;\npreserves the observation behind every finding;\nasks a Strands agent to prioritize the tool evidence and produce a structured\nSHIP\n,\nREVIEW\n, or\nHOLD\ndecision; and\nreturns a concise report, surfacing only the findings that require a human decision.\nThe interface shows the mission as it progresses, the checks performed, the evidence collected, and how much routine attention was saved. QA Sentinel never modifies the inspected application.\n\n## How we built it\nQA Sentinel uses the Strands Agents SDK in Python. The agent receives",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 0,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "hacktheconcretejungle-lv::1087345",
+  "url": "https://devpost.com/software/cloutchain-invest-in-influence",
+  "event": "hacktheconcretejungle-lv",
+  "winner": 0,
+  "title": "CloutChain",
+  "tagline": "CloutChain - platform that tokenizes creator influence, turning YouTube engagement metrics like views, likes, and comments into dynamic ERC-20 tokens that reflect real-time audience value and demand.",
+  "built_with": [
+   "axios-api",
+   "cherrio",
+   "css",
+   "ether",
+   "firebase",
+   "html",
+   "javascript",
+   "next.js",
+   "node.js",
+   "react",
+   "rest",
+   "tailwindcss"
+  ],
+  "description": "🧠 Inspiration\nIn today’s creator economy, influence is power — but there’s no way to measure or monetize it beyond ads and sponsorships.\nWe wanted to bridge Web2 engagement with Web3 finance, giving creators and fans a way to own a piece of online influence.\nThat’s how CloutChain was born — a decentralized platform that turns YouTube engagement into tradable value.\n💡 What it does\nCloutChain lets every YouTube channel mint its own ERC-20 token, whose price dynamically changes based on:\n📈 Engagement metrics — likes, views, comments\n💰 Market demand & supply (DEX liquidity & trades)\nFans can invest in creators early, creators earn royalties from trading activity, and token prices reflect real engagement, not hype.\nIn short — we’re tokenizing clout.\n🛠️ How we built it\nWe built CloutChain using the Ethereum Sepolia Testnet with a full Web3 tech stack:\nSmart Contracts: Solidity (ERC-20) with custom functions for price adjustment and royalty logic\nOracle Service: Node.js + YouTube Data API fetching engagement metrics every few minutes\nDEX Integration: Uniswap for decentralized trading\nFrontend: React.js + TailwindCSS + ethers.js for wallet connection and token interactions\nStorage: Filecoin/IPFS for channel metadata and engagement snapshots\nCode example for the engagement-based price logic 👇\nfunction updateEngagement(uint256 _score) public onlyOracle {\n uint256 adjustedPrice = basePric",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "webmcp::1409553",
+  "url": "https://devpost.com/software/gitwand-agent",
+  "event": "webmcp",
+  "winner": 0,
+  "title": "GitWand Agent",
+  "tagline": "A WebMCP-powered Git Merge Room where agents resolve deterministic conflicts and humans decide the ambiguous ones.",
+  "built_with": [
+   "tauri-2",
+   "typescript",
+   "vue-3",
+   "webmcp"
+  ],
+  "description": "## Inspiration\nAgents are useful when they can act directly on Git problems, but they become fragile when they have to guess through a UI or pretend every conflict is machine-solvable. GitWand started from a boundary-first idea: resolve what is objectively deterministic, surface what is ambiguous, and keep the human in control of the decision.\n\n## What it does\nGitWand Agent turns a Git conflict into a shared Merge Room for humans and agents. The page exposes three WebMCP tools:\nresolve_conflict\n,\nparse_git_error\n, and\nlist_cases\n. Deterministic hunks are settled automatically; genuinely ambiguous ones are filed for the human to choose; and the agent can read the room back to resume work once a decision is made.\n\n## How we built it\nWe registered the tools directly on the page and wired the UI around live case state. The same browser tab that the agent sees also shows the Merge Room, so the result is visible in real time. The implementation keeps the resolution logic narrow and explicit: no guessing, no hidden side effects, and no tool that can silently pick a side for you.\n\n## Challenges we ran into\nThe main challenge was resisting the temptation to make the agent do too much. Git conflicts often mix deterministic edits with real intent decisions, so the product had to make that boundary obvious. Another challenge was designing\nlist_cases\nso the agent can return after a human de",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 0,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "gqhacks::1461770",
+  "url": "https://devpost.com/software/who-buys-the-last-week",
+  "event": "gqhacks",
+  "winner": 0,
+  "title": "Who Buys the Last Week",
+  "tagline": "Bond index funds buy Treasuries every month-end. We found them in the CFTC data and trade ahead of them.",
+  "built_with": [
+   "cftc",
+   "claude",
+   "cme-globex",
+   "databento",
+   "eurex",
+   "fred",
+   "gemini",
+   "github",
+   "iowa-mesonet",
+   "matplotlib",
+   "noaa-goes",
+   "numpy",
+   "pandas",
+   "pyarrow",
+   "pytest",
+   "python",
+   "scipy",
+   "statsmodels",
+   "uv",
+   "wspr"
+  ],
+  "description": "## Inspiration\nBond index funds have a strange monthly chore. On the last business day of each month their index gets longer: new long bonds come in, anything under a year drops out. The funds have to buy duration that day to keep tracking. That's billions of dollars of buying on a known date. We wanted to know if the futures market still lets you see it coming.\n\n## What it does\nThe rule is simple. Buy the 10-year Treasury future five trading days before month-end, sell at the last settle, size to 10% volatility.\nFrom 2010 to 2024, after costs, that earned a Sharpe of 0.94. Holding the same future all month earned 0.16. The average trade made +34 bp (t 3.5 over 169 month-ends) and stayed above +31 bp with costs doubled. The return comes from the timing, not from owning bonds. In 2022, when the 10-year future lost 13.8%, the strategy was up 1.9%.\nWe held back the last two years and ran them once at the end. All three window lengths stayed positive, but 24 months is too short to confirm it.\n\n## How we built it\nWe wrote the hypothesis down and committed it before running any backtest. Every idea after that got the same treatment: pre-register, check the data, try to break the result, log it either way. By Sunday morning that was 303 counted trials, and almost all of them failed. They're all in the repo.\nThe part we're proudest of is the \"why\":\nWho buys:\nCFTC positioning data shows",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 1
+  }
+ },
+ {
+  "pid": "arangodbhackathon::881696",
+  "url": "https://devpost.com/software/graphgenie-ai-for-healthcare-insights",
+  "event": "arangodbhackathon",
+  "winner": 0,
+  "title": "GraphGenie AI for Healthcare Insights",
+  "tagline": "Unlock the power of graph data with AI-driven query tools! Seamlessly analyze patient networks using ArangoDB and NetworkX, and get instant insights with natural language queries!",
+  "built_with": [
+   "arangodb",
+   "colab",
+   "gradio",
+   "groq"
+  ],
+  "description": "## Inspiration\nThe inspiration behind\nGraphGenie AI for Healthcare Insights\ncame from the growing need to analyze complex healthcare data in a more intuitive and efficient way. Healthcare datasets often involve intricate relationships between patients, treatments, and outcomes, which are best represented as graphs. However, querying and analyzing these graphs traditionally requires technical expertise in graph databases and algorithms. We wanted to bridge this gap by creating a tool that allows healthcare professionals and data scientists to interact with graph data using natural language, making advanced analytics accessible to everyone.\n\n## What We Learned\nThroughout the development of this project, we learned:\nGraph Databases\n: How to model and query complex relationships using ArangoDB.\nNatural Language Processing (NLP)\n: How to translate natural language queries into structured queries (AQL) and graph algorithms.\nNetworkX\n: How to perform advanced graph analysis, such as traversals, shortest paths, and community detection.\nAI Integration\n: How to integrate AI models (like GPT-4) to enhance the user experience by providing natural language responses.\nUI Development\n: How to build an interactive and user-friendly interface using Gradio.\n\n## How We Built It\nData Ingestion\n: We started by loading a synthetic healthcare dataset (Synthea) into ArangoDB. This dataset included pat",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 0,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "1t-agents::870702",
+  "url": "https://devpost.com/software/wisdom-weaver",
+  "event": "1t-agents",
+  "winner": 0,
+  "title": "Wisdom Weaver",
+  "tagline": "An AI-powered Streamlit app providing Bhagavad Gita-based guidance with Sanskrit verses and insights. Users can chat, explore verses, and experience a spiritual ambiance with themed visuals.",
+  "built_with": [
+   "google-gemini-api",
+   "python",
+   "streamlit"
+  ],
+  "description": "## Inspiration\nThe Bhagavad Gita’s timeless wisdom offers profound guidance on life, dharma, and spirituality. We wanted to create an interactive platform that makes this knowledge easily accessible and relevant to modern seekers.\n\n## What it does\nWisdom Weaver is an AI-powered Streamlit app that provides structured responses to user questions based on the Bhagavad Gita. It retrieves relevant Sanskrit verses, offers translations and explanations, and connects ancient wisdom to contemporary life challenges. Users can also explore specific chapters and verses, enhancing their spiritual understanding.\n\n## How we built it\nBackend: Used the Gemini API to generate AI-powered responses.\nDataset: Integrated a Bhagavad Gita CSV dataset containing verses, translations, and explanations.\nFrontend: Built with Streamlit for an interactive user experience.\nVisualization: Added Bhagavad Gita-themed images to create a serene ambiance.\n\n## Challenges we ran into\nMapping user queries to relevant Bhagavad Gita verses accurately.\nEnsuring AI-generated responses align with authentic spiritual interpretations.\nOptimizing response time while retrieving and displaying structured information.\n\n## Accomplishments that we're proud of\nSuccessfully built an intuitive and interactive spiritual guide.\nSeamlessly integrated AI with ancient wisdom for meaningful insights.\nCreated a visually appealing and immer",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "cockroachdb-ai::1317507",
+  "url": "https://devpost.com/software/relayguard",
+  "event": "cockroachdb-ai",
+  "winner": 0,
+  "title": "RelayGuard",
+  "tagline": "RelayGuard gives incident-response agents crash-safe memory, so they can resume across failures, reject unsafe precedent, and prevent duplicate remediation actions.",
+  "built_with": [
+   "amazon-bedrock",
+   "aws-lambda",
+   "cockroachdb-cloud",
+   "docker",
+   "managed-mcp",
+   "next.js",
+   "pytest",
+   "python",
+   "railway",
+   "tailwind-css",
+   "terraform",
+   "typescript",
+   "vector"
+  ],
+  "description": "## Inspiration\nIncident agents are getting more autonomous — but outages do not forgive messy handoffs. A worker can crash mid-run, come back late, and commit a duplicate fix. Or worse: retrieve a similar-looking runbook that is expired, failed before, or completely unrelated, and act on it anyway.\nI built RelayGuard because agent memory needs the same rigor as production data: durable state, fencing, an audit trail, and guardrails before anything reaches remediation. CockroachDB is the natural fit — one survivable system of record for vector recall, leases, checkpoints, and the action ledger.\n\n## What it does\nRelayGuard coordinates crash-safe incident handoffs for autonomous agents:\nRetrieve semantically similar memories from a 63-entry corpus (CockroachDB VECTOR)\nClassify with MemoryGate — USE, INSPECT, or AVOID (similarity alone is not enough)\nSelect an allowlisted action via Amazon Bedrock (or a deterministic mock for CI)\nReserve in an idempotent ledger with lease fencing\nResume from checkpoints after crash or failover\nAudit every retrieval, verdict, reservation, commit, and stale rejection\nLive demo story:\nWorker A classifies memories, Bedrock chooses Escalate to Human when an approved runbook conflicts with INSPECT precedent and three blocked failures → Worker A crashes after reserving → Worker B resumes and commits once → Worker A's stale commit is rejected →\nInvariants ",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 1,
+   "human_in_loop": 1,
+   "real_api": 1,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "hacknight-elk-aws::1264826",
+  "url": "https://devpost.com/software/migrant-worker-rights",
+  "event": "hacknight-elk-aws",
+  "winner": 0,
+  "title": "Migrant Worker Rights",
+  "tagline": "Justice in Every Language: Your AI Guide to Karnataka’s Labor Laws.",
+  "built_with": [
+   "elastic",
+   "gemini",
+   "python"
+  ],
+  "description": "In Karnataka, thousands of migrant workers contribute to the state's growth, yet they often remain in the dark about their basic legal rights. Government circulars—the very documents that define their minimum wages, election holidays, and safety standards—are often buried in complex web portals as PDFs. To make matters harder, these documents are frequently scanned images of signed papers or written in a language the worker might not speak.\nI was inspired to build a bridge between this complex legal vault and the vulnerable worker. I wanted to create a system where a worker could ask a question in their mother tongue and get an immediate, accurate answer based on verified government data.",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "1t-agents::874821",
+  "url": "https://devpost.com/software/gitbanks",
+  "event": "1t-agents",
+  "winner": 0,
+  "title": "GitBanks",
+  "tagline": "In three years, 50% of all business in the US will be worth 50% of they are worth today. GitBanks chain is for companies committed to 10x value in three years via ABC (AI, Blockchain and Community).",
+  "built_with": [
+   "aurora",
+   "near",
+   "python",
+   "react",
+   "solidity",
+   "typescript"
+  ],
+  "description": "To Use The Relevant Agent - Got to\nhttps://AgenticBS.com\nand Click \"Transform Your Story\"\nIn just three years, half of all businesses in the U.S. could be worth only half of what they are today. If this conjecture—my own—held true for publicly traded companies alone, the economic consequences would be enormous. Having valued thousands of venture-backed businesses like Twitter, Facebook, and Uber long before they reached multi-billion-dollar valuations, I can say with certainty that the impact on private companies, often underestimated until it’s too late, would be nothing short of a mass extinction event.\nFor many businesses, there may be no way to prevent this decline. However, for those that recognize the urgency of AI, Blockchain, and Community (ABC) and integrate these forces into their operations in time, this moment could serve as a catalyst for transformation. Just as the KT/K-Pg extinction event wiped out countless species but gave rise to an explosion of avian evolution, embracing these technologies could unlock unprecedented earnings potential and a new era of value creation.\n GitBanks: Future-Proofing Business Value Through AI, Blockchain & Community\nWhat It Does\nGitBanks is a decentralized platform that allows businesses and individuals to commit their growth goals as blockchain-verified milestones. Instead of relying on traditional finance and valuation models that",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "allthingsagentichackathon::1409092",
+  "url": "https://devpost.com/software/oscar-nutrition-rafael",
+  "event": "allthingsagentichackathon",
+  "winner": 0,
+  "title": "Oscar Nutrition — Rafael",
+  "tagline": "Rafael transforms complex nutrition requests—including sensitive profiles—into explainable meal, day or week workflows through Oscar’s 13-layer educational engine for users and health professionals.",
+  "built_with": [
+   "cloud-firestore",
+   "css3",
+   "firebase-security-rules",
+   "gemini-3.5",
+   "gemini-api",
+   "google-cloud",
+   "google-genai-sdk",
+   "html5",
+   "javascript",
+   "mermaid",
+   "node.js",
+   "render",
+   "rest-api",
+   "web-speech-api"
+  ],
+  "description": "## Inspiration\nReal people do not arrive as clean database records.\nThey arrive with incomplete sentences, conflicting objectives, different budgets, food preferences, allergies, activity levels, pregnancy, health conditions and questions they may not know how to organize. A request that sounds simple—“create a meal plan”—can hide dozens of decisions that must be interpreted before any food is selected.\nOscar Nutrition was created to make nutritional information easier to understand and food planning more structured. Its permanent intention is to teach and inform. It does not diagnose disease, prescribe or change medication, promise a cure, or replace physicians, registered nutrition professionals or any other qualified healthcare professional.\nThe central question behind this project was:\nWhat if a nutritional application could understand the person first, explain what it is doing, and then execute a complete workflow instead of merely producing chatbot text?\nThat question gave life to Rafael.\n\n## Before the hackathon\nOscar already existed as a conventional nutritional application foundation, but many parts were still incomplete, undefined or awaiting substantial refinement.\nRafael existed only as a visual element—a wallpaper inside an empty screen. He could not talk, interpret a request, remember context, use a tool or execute any action.\nThe application had an existing nutri",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 1,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "cockroachdb-ai::1389552",
+  "url": "https://devpost.com/software/obliviate-verifiable-forgetting-for-ai-memory",
+  "event": "cockroachdb-ai",
+  "winner": 0,
+  "title": "Obliviate — verifiable forgetting for AI memory",
+  "tagline": "A deterministic foundation for AI-agent memory: erase it everywhere in one ACID transaction, and prove it's gone. Verifiable right to be forgotten, CockroachDB-native, on AWS.",
+  "built_with": [
+   "amazon-web-services",
+   "cerebras",
+   "cockroachdb",
+   "ec2",
+   "ecdsa",
+   "fastapi",
+   "fastembed",
+   "mcp",
+   "model-context-protocol",
+   "python",
+   "vector-search"
+  ],
+  "description": "## Inspiration\nEvery agentic-memory project this cycle answers the same question:\nhow do agents remember\nmore\n?\nAlmost none answer the one that regulated, production memory actually demands:\nhow do they forget — completely, safely, and provably?\nMemory that only accumulates is a liability. A poisoned or wrong fact propagates through a knowledge graph and quietly corrupts every future answer. A departed customer's data lingers past its legal retention window — GDPR Article 17's \"right to erasure\" is a 2026 enforcement priority. And in almost every system, \"delete\" is a best-effort\nDELETE\nthat leaves recoverable vectors on disk, orphaned graph edges, and\nno proof anything happened\n.\nWe wanted the opposite of a memory that only grows: an agent memory you can\nerase on command — and then prove the erasure to a skeptic\n, without asking them to trust our code.\n\n## What it does\nObliviate is verifiable \"right to be forgotten\" for AI-agent memory, built entirely on CockroachDB and running live on AWS.\nYou feed it plain English — runbooks, records, notes. It becomes a living knowledge graph with semantic recall: ask a question and it answers\nstrictly from what it knows\n, every claim cited to its source. Ask about something it was never told and it says\n\"not on record\"\ninstead of inventing an answer — the honesty that makes forgetting meaningful.\nWhen a subject must be forgotten,\none click",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 1,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 1
+  }
+ },
+ {
+  "pid": "qloo::1460554",
+  "url": "https://devpost.com/software/soft-landing-odepac",
+  "event": "qloo",
+  "winner": 0,
+  "title": "Soft Landing",
+  "tagline": "Move cities, keep your taste. Powered by Qloo.",
+  "built_with": [
+   "ai-agents",
+   "css",
+   "html",
+   "javascript",
+   "leaflet.js",
+   "node.js",
+   "openstreetmap",
+   "qloo",
+   "render",
+   "taste-ai"
+  ],
+  "description": "## Inspiration\nAbout 304 million people live outside their country of birth (UN DESA, mid-2024), and millions more move cities every year. The first weeks are the hardest: you leave behind the café, the record store and the friends who \"get\" you, and generic city guides don't know any of that. Taste is the thing that travels with you, so we used it as the bridge.\n\n## What it does\nYou tell Soft Landing what you love at home (a band, a café, a film, a brand, a book). An agent powered by Qloo's Taste AI translates that into your new city:\nPlaces\nthat match you, with a photo, the reason (\"because you love Bon Iver · Aesop\") and an \"Everyday spot\" badge for real cafés, bars, restaurants and bookstores.\nYour neighborhood\n: a heatmap of where people with your taste concentrate, clustered into named neighborhoods.\nLocal culture\n: what people in that city who share your taste listen to, watch, read and follow.\nMeet someone\n: add a host, a colleague or a date, see where your tastes overlap and a place you would both enjoy.\nA landing brief and a 30-day plan\nyou can add to your calendar (.ics) or print.\nTry it: open the demo, tap a persona (Berlin, Tokyo or Lisbon) and press \"Land softly\". The first load can take ~50 s on the free host.\n\n## How the agent works (agentic, not a fixed pipeline)\nEvery action is a call to a Qloo workflow, and what the agent does next depends on what Qloo return",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 0,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "lmaedgehackathon::1146921",
+  "url": "https://devpost.com/software/attention-seeker-6hymwx",
+  "event": "lmaedgehackathon",
+  "winner": 0,
+  "title": "Attention seeker",
+  "tagline": "Turning complex loan documents into searchable, comparable, and explainable intelligence.",
+  "built_with": [
+   "gradio",
+   "openai",
+   "python"
+  ],
+  "description": "## Project: LoanIQ\nTeam Name:\nAttention Seekers\n\n## Inspiration\nWe were frustrated by the archaic manual processes in the multi-trillion dollar loan market, where bankers still spend hours manually \"spreading\" data from static PDFs. We wanted to build an \"always-on\" junior analyst that could transform these dead documents into dynamic, queryable insights, merging financial rigor with modern, accessible design.\n\n## What it does\nLoanIQ allows users to upload PDF loan agreements and instantly visualizes critical risks by extracting metadata into a structured, glassmorphic dashboard. It acts as an intelligent assistant, offering audio briefings of legal terms and automatically generating PowerPoint presentations for executive review. The system bridges the gap between unstructured legalese and structured financial data using a hybrid AI.\n\n## How we built it\nWe built a responsive UI using\nGradio\nand Python, integrated with\nOpenAI's GPT-4\nfor semantic analysis and\nPyMuPDF\nfor text extraction. The backend orchestrates a hybrid pipeline where regex handles precise values while the LLM captures nuanced legal clauses. We added multimodal capabilities using OpenAI's TTS for audio summaries and\npython-pptx\nfor automated slide generation.\n\n## Challenges we ran into\nGetting the LLM to consistently output valid JSON from messy legal documents was a major hurdle requiring extensive prompt engi",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 1,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "afore-agent-foundry::1039636",
+  "url": "https://devpost.com/software/team-exact-an-distributed-experience-social-network",
+  "event": "afore-agent-foundry",
+  "winner": 0,
+  "title": "Team Exact - An Distributed Experience Social Network",
+  "tagline": "We build networks based on verified shared experiences - when two users worked at the same organization during overlapping time periods. This creates more trustworthy, verifiable professional networks",
+  "built_with": [
+   "css-grid/flexbox-for-responsive-layout",
+   "d3.js-for-graph-visualization",
+   "vanilla-javascript"
+  ],
+  "description": "Inspiration\nTraditional social networks rely on user-declared connections, which are often manipulated by fake accounts and fail to reflect genuine professional relationships. We wanted to create a system where networks are built on verified shared experiences, providing a more trustworthy, privacy-preserving way for people to connect professionally.\nWhat it does\nExact Demo visualizes experience-based networking by:\nComparing traditional social networks with experience-based networks.\nVerifying shared experiences using organization matching and temporal overlap.\nBuilding connected components efficiently with a Union Find algorithm.\nDetecting fake accounts that struggle to integrate without verifiable experience.\nUsers can interact with the demo to see how isolated nodes merge into realistic, trustworthy professional clusters.\nHow we built it\nFrontend: Vanilla JavaScript, D3.js for graph visualization, CSS Grid/Flexbox for responsive layout, SVG graphics.\nAlgorithms:\nUnion Find with path compression for network formation.\nLevenshtein distance for smart organization matching.\nInterval intersection for temporal overlap detection.\nBackend (optional): Node.js proxy server for API integrations.\nOptimization: Efficient data structures, lazy evaluation, memory management for D3 simulations.\nChallenges we ran into\nHandling variations in organization names (e.g., “MIT” vs “Massachusetts ",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 0,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "finhacks-2025::859720",
+  "url": "https://devpost.com/software/micromingle",
+  "event": "finhacks-2025",
+  "winner": 0,
+  "title": "MicroMingle",
+  "tagline": "A micro-investing platform that rounds up your purchases and invests in small-cap stocks. Swipe through personalized recommendations and grow your wealth effortlessly, one small step at a time.",
+  "built_with": [
+   "css",
+   "flask",
+   "framer-motion",
+   "html",
+   "javascript",
+   "mongodb",
+   "plaidapi",
+   "python",
+   "react"
+  ],
+  "description": "## Inspiration\nAs college students living paycheck to paycheck, we find it very difficult to save up money that can go to investing. Even if we had money saved up, we have no time to conduct research on the right companies to invest in and finding companies that aren't larger corporations (i.e. Amazon, Tesla, Walmart) is harder. Therefore, having an app that will streamline the process for us will greatly benefit students like us.\n\n## What it does\nOur app will be tailored to every user's needs. The user will login/signup through Plaid to connect their banking information. They then may choose a recommended amount to invest, and once they're ready, they will be given a list of Small Cap Companies in the form of cards to invest in. If the user is interested in investing in the company, they will swipe right on their given card and it will be added to a list of companies that they are interested in investing in. If not, they will swipe left and discard that company.\n\n## How we built it\nWe aimed to build a full-stack web app to solve our problem. For the frontend, we used React.js and Framer Motion while using Python and Flask for our backend, and MongoDB to store our database of companies with Plaid API to securely gain access to the user's transaction history.\n\n## Challenges we ran into\nWe ran into a lot of challenges when completing this project including button implemnetation. ",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 0,
+   "specific_problem": 1,
+   "scope_narrow": 0,
+   "has_numeric_claims": 0
+  }
+ },
+ {
+  "pid": "cockroachdb-ai::1364491",
+  "url": "https://devpost.com/software/shadowsense-cockroachdb-safety-memory",
+  "event": "cockroachdb-ai",
+  "winner": 0,
+  "title": "ShadowSense: CockroachDB Safety Memory",
+  "tagline": "CockroachDB-powered safety memory: warehouse shadows appear 1.5s before forklift accidents. It's that split second that can save lives.",
+  "built_with": [
+   "cockroachdb",
+   "database",
+   "distributed-systems",
+   "docker",
+   "go"
+  ],
+  "description": "CockroachDB promises never-failing, consistent data - but at scale, silent memory safety issues are the scariest bugs. A single leak or use-after-free in a distributed node can cascade. I got my inspiration from tools like AddressSanitizer and wanted to bring the concept of shadow memory to CockroachDB: a parallel safety layer that watches every allocation without slowing down the cluster.\nShadowSense is a safety memory layer for CockroachDB.\nIt creates a 1:1 shadow map of the database's memory space to:\nDetect memory leaks per range and per node in real-time\nFlag unsafe access patterns (use-after-free, double-free)\nVisualize memory hotspots across your 3-node cluster\nProvide a safety report without modifying CockroachDB core\nThink of it as a flight data recorder for database memory.\nHow it was built :\nSpun up a local 3-node insecure CockroachDB cluster for testing\nBuilt ShadowSense in Go, hooking into allocation paths\nImplemented a low-overhead concurrent hash map as the shadow memory store\nAdded lightweight instrumentation to track alloc / free / size / stack trace\nContainerized with Docker for reproducible demos and benchmarking\nCLI that prints live safety analysis while the cluster handles SQL load\nSome Issues :\nPerformance vs. Precision: Shadow memory doubles bookkeeping. Keeping overhead <5% was a fight with Go's GC.\nDistributed State: Memory isn't in one place - it's sha",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 1,
+   "human_in_loop": 0,
+   "real_api": 0,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 1,
+   "has_numeric_claims": 1
+  }
+ },
+ {
+  "pid": "nvidia-aws::1090003",
+  "url": "https://devpost.com/software/altrionyx-predict-protect-perform",
+  "event": "nvidia-aws",
+  "winner": 0,
+  "title": "Altrionyx - Predict. Protect. Perform.",
+  "tagline": "Altrionyx is an agentic AI-powered predictive maintenance system designed to autonomously monitor industrial equipment using simulated IoT sensor data.",
+  "built_with": [
+   "amazon-web-services",
+   "docker",
+   "nvidia",
+   "sagemaker"
+  ],
+  "description": "## Inspiration\nIndustrial equipment failures cost manufacturers billions annually in unplanned downtime, lost productivity, and emergency repairs. Traditional preventive maintenance follows rigid schedules, often servicing equipment too early or too late. We envisioned an autonomous AI agent that could continuously monitor machinery, learn from maintenance history, and proactively prevent failures before they happen—transforming reactive firefighting into predictive protection.\nAltrionyx was born from the vision of empowering operations teams with an intelligent guardian that never sleeps, combining the reasoning power of large language models with real-time sensor intelligence.\n\n## What it does\nAltrionyx is an agentic AI system that autonomously monitors industrial equipment through simulated IoT sensor streams (temperature, vibration, pressure). When anomalies are detected, the system springs into action:\nRetrieves relevant sections from maintenance manuals and historical failure reports using retrieval-augmented generation (RAG)\nAnalyzes sensor patterns with advanced reasoning models\nDiagnoses likely failure modes and calculates failure probability\nAutomatically generates detailed maintenance work orders with recommended actions\nThe entire process—from anomaly detection to ticket creation—happens autonomously in under 60 seconds, enabling maintenance teams to intervene befor",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 1,
+   "human_in_loop": 0,
+   "real_api": 0,
+   "multimodal": 1,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 1
+  }
+ },
+ {
+  "pid": "agents-assemble::1233391",
+  "url": "https://devpost.com/software/medicshelper",
+  "event": "agents-assemble",
+  "winner": 0,
+  "title": "MedicsHelper Hierarchical Agentic AI for Clinical Decision",
+  "tagline": "MedicsHelper — A 69+ node agentic AI that reads patient charts, catches drug interactions, and runs the full clinical consultation in under 45 seconds.",
+  "built_with": [
+   "asyncio",
+   "fastapi",
+   "fhir",
+   "hl7",
+   "langgraph",
+   "mcp",
+   "python",
+   "railway",
+   "threadpoolexecutor",
+   "xml"
+  ],
+  "description": "## Inspiration\nA doctor has roughly 2 minutes per patient during a busy ward round. In those 2 minutes, they are expected to review a full chart, check for drug interactions, assess discharge readiness, catch critical lab values, and document everything — across dozens of patients, back to back.\nClinical AI today doesn't solve this. It either fetches data\nor\nanswers questions. Nothing reasons across labs, medications, and conditions\nsimultaneously\n. Nothing catches what the doctor missed\nand then acts on it\n. The tools that exist are either passive information retrievers or narrow single-purpose chatbots.\nThe inspiration was simple: what if a doctor could type one plain-English question and get back a response that felt like a senior colleague had just reviewed the full chart, flagged every risk, and handed over a structured plan — in under 45 seconds?\nThat question became MedicsHelper.\n\n## What It Does\nMedicsHelper is a\n69-node hierarchical agentic AI system\nfor clinical decision support. A doctor types one question in any language. The system:\nReads the patient's full chart\nvia live FHIR R4 — labs, medications, conditions, vitals, allergies, imaging, appointments, procedures — fetched in parallel across up to 17 specialized data workers\nReasons clinically\nacross all of that data simultaneously — drug interactions, risk scoring, dosage safety, trend analysis, prognosis, compli",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 0,
+   "human_in_loop": 1,
+   "real_api": 1,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 1
+  }
+ },
+ {
+  "pid": "agents-in-the-loop-2025::1024980",
+  "url": "https://devpost.com/software/dishcovery-qpzj8v",
+  "event": "agents-in-the-loop-2025",
+  "winner": 0,
+  "title": "Dishcovery",
+  "tagline": "Dishcovery is an AI-powered food finder. It aggregates dietary restrictions, allergies, cuisine preferences, price range, and distance filters, and returns the best choices to the user.",
+  "built_with": [
+   "figma",
+   "google-maps",
+   "n8n",
+   "react",
+   "typescript"
+  ],
+  "description": "## Inspiration\nThe inspiration for Dishcovery stemmed from a common frustration: spending excessive time researching restaurants that fit everyone's needs. Whether it’s accommodating dietary restrictions, staying within a budget, or finding dishes that are actually worth ordering, the process often involves jumping between apps like Google Maps, Yelp, Reddit threads, and blog posts. We envisioned an intelligent, streamlined experience that could cut through this noise and deliver curated recommendations in seconds. By tapping into community-driven insights and AI’s filtering power, we aimed to create a tool that makes restaurant discovery effortless, personalized, and collaborative.\n\n## Research\nResearch shows that groups take 10–40 minutes to decide where or what to eat, significantly longer than individuals, due to choice paralysis and the need for consensus (Appetite Journal). Food delivery platforms like Uber Eats and DoorDash report that group orders take 20–50% longer to finalize compared to solo users, reflecting the “paradox of choice” in social settings. Even with tools like group polls and chats, it still takes an average of 10–15 minutes for friend groups to agree on meal choices, highlighting a persistent friction in group decision-making (Behavioral Economics & Industry Data).\n\n## What it does\nDishcovery is an AI-powered mobile app that helps users find restaurants",
+  "predicted": {
+   "agentic_impl": 0,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 0,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 1
+  }
+ },
+ {
+  "pid": "paypalaihackathon::1517386",
+  "url": "https://devpost.com/software/ledgerpilot-t0a2w5",
+  "event": "paypalaihackathon",
+  "winner": 0,
+  "title": "LedgerPilot",
+  "tagline": "AI money operator for solo sellers and freelancers: plain-English briefs become typed, approval-gated PayPal plans — invoices, checkout orders, payouts — tracked in an auditable AG Grid console.",
+  "built_with": [
+   "ag-grid",
+   "next.js",
+   "paypal",
+   "react",
+   "typescript",
+   "vitest"
+  ],
+  "description": "## Inspiration\nSolo sellers, freelancers, and micro-agencies live in PayPal but drown in tabs: invoicing in one place, checkout links in another, contractor payouts and dispute deadlines in their head. Existing tools\nrecord\nmoney; nothing\noperates\nit for them. LedgerPilot is the operator: you say what happened in plain English, and the money work is drafted, approved, executed, and reconciled for you — with a paper trail for every step.\n\n## What it does\nYou give LedgerPilot a brief:\n\"Invoice Ana $450 for brand work, due Friday. When it lands, pay $200 to my contractor Marco.\"\nLedgerPilot turns that brief into a\ntyped action plan\n(\ncreate_invoice\n/\ncreate_order\n/\ndraft_payout\n/\nsend_reminder\n) showing the exact PayPal calls it will make, and executes\nonly after you approve\n. Money in (Invoicing v2 invoices, Orders v2 checkout), money out (Payouts batches, released only on approval), and every step — plan, approval, PayPal call, confirming webhook — lands in an\nAG Grid operations console\n: six grids (Invoices, Orders/Checkout, Payouts, Disputes, Reconciliation / Transaction Search, and the Agent Activity & Webhook Audit trail) with a KPI strip, CSV export, and rows that flash when a webhook flips their state.\nHighlights:\nApproval gate (the trust invariant).\nNothing executes without a plan + an explicit approval record — on every surface, including the REST draft wrappers (\nPOST /",
+  "predicted": {
+   "agentic_impl": 1,
+   "persistent_memory": 0,
+   "human_in_loop": 0,
+   "real_api": 1,
+   "multimodal": 0,
+   "specific_problem": 0,
+   "scope_narrow": 0,
+   "has_numeric_claims": 1
+  }
+ }
+]

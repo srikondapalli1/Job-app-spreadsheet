@@ -1,0 +1,9 @@
+cache/
+__pycache__/
+*.pyc
+# large regenerable intermediates (rebuild with src/embed_listing.py, src/analysis_features.py, src/build_dataset.py)
+data/emb_listing.npy
+data/feat_detail.pkl
+data/projects.csv
+data/projects_detail.jsonl.gz
+analyzer_out/*.pkl

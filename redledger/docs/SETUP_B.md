@@ -6,8 +6,10 @@ Your teammate has invited you to a private repo and sent you one line that start
 
 ## 1. Paste the line your teammate sent you
 
+It looks like this, with their values:
+
 ```bash
-export RL_REPO=OWNER/redledger RL_COORD_ISSUE=1 RL_T0=2026-12-05T15:00:00Z   # <-- replace with the line you received
+export RL_REPO=OWNER/redledger RL_COORD_ISSUE=1 RL_T0=2026-12-05T15:00:00Z
 ```
 
 ## 2. Paste this block unchanged

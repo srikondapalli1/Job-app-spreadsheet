@@ -4,10 +4,10 @@ Do this at the official start, or just before. Check first that the event allows
 
 **Needs:** `git`, `gh` (logged in), Python ≥ 3.11, Node ≥ 20, `claude`.
 
-## 1. Paste this (edit the first line only)
+## 1. Paste this (first replace `TEAMMATE_GITHUB_LOGIN` with your teammate's GitHub username)
 
 ```bash
-export RL_MATE="TEAMMATE_GITHUB_LOGIN"      # <-- your teammate's GitHub username
+export RL_MATE="TEAMMATE_GITHUB_LOGIN"
 
 export RL_ME="$(gh api user --jq .login)" RL_NAME="redledger"
 export RL_REPO="$RL_ME/$RL_NAME" RL_T0="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
@@ -36,8 +36,9 @@ cp .env.example .env && echo && echo "===== SEND THIS LINE TO $RL_MATE =====" \
 
 ## 3. Add your keys, then start your agent
 
+Put `GEMINI_API_KEY` (or the sponsor's equivalent) and `RL_MODEL_ID` in `.env`, then:
+
 ```bash
-# put GEMINI_API_KEY (or the sponsor's equivalent) and RL_MODEL_ID in .env, then:
 source .rl/env && claude "$(cat docs/KICKOFF_A.md)"
 ```
 

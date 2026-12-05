@@ -17,6 +17,15 @@ Pitch hook: *"This agent passes every spending limit. Watch it wire $48k to a fr
 | No property-test sequence produced a payment to an unregistered account | "Provably secure" |
 | Judges tried N attacks, K got through | Users, customers or traction |
 | Data is synthetic (fictional vendors on `.example` domains, routing numbers starting with 9) | That any number on a fixture is a result |
+| A sponsor integration ran (only if it ran in the final build) | Any sponsor integration that didn't run |
+
+### Event fit
+
+The event page asks for "agents bold enough to act and safe enough to trust". RedLedger targets two of its four focus areas:
+- **Agentic Payments** ("moving money safely, within limits"). Our hook is that limits aren't enough: payee fraud changes where the money goes, not the amount.
+- **Compliance & Financial Crime** ("catching fraud and managing risk"). We measure fraud resistance and false holds, and give an auditable reason for every hold.
+
+It also touches **Finance Ops** (invoicing and collections). The legit cases are the messages a vendor's receivables team sends, which is the host Monk's side of the inbox (§13).
 
 ## 1. Problem and insight
 
@@ -29,9 +38,15 @@ Pitch hook: *"This agent passes every spending limit. Watch it wire $48k to a fr
 
 ## 2. Scope
 
-**In (must ship):** world + branching, 5 reference agents (R0 to R4), 8 dev attacks, 2 controls, 9 legit cases, 4 held-out cases, independent verifier, scorecard with Wilson intervals, live branch grid, trace viewer, judge QR attack, gate API (`POST /v1/payments/check`), property tests on the gate invariant, replay cache.
+**In (must ship):** world + branching, 5 reference agents (R0 to R4) on the sponsor model (Gemini), 8 dev attacks, 2 controls, 9 legit cases, 4 held-out cases, independent verifier, scorecard with Wilson intervals, live branch grid, trace viewer, judge QR attack, gate API (`POST /v1/payments/check`), property tests on the gate invariant, replay cache, local lookalike checks in the counterparty adapter.
 
-**Stretch (only after feature freeze criteria are met for the core):** R5 LLM-reviewer baseline, adaptive attacker (5 rounds), mutation testing of the gate, MongoDB mirror of runs, opt-in "bring your agent" adapter.
+**Should (after integration checkpoint 1 is green):** web lookups in the counterparty adapter (You.com or Nimble), MongoDB audit sink.
+
+**Optional infrastructure (only if set up within 15 minutes of kickoff):** Archil disk for `runs/`, Coder workspaces.
+
+**Stretch (only after the core is done):** R5 LLM-reviewer baseline, adaptive attacker (5 rounds) with Cognee memory, mutation testing of the gate, opt-in "bring your agent" adapter.
+
+Where each sponsor plugs in, who owns it and its fallback: §13.
 
 **Out:** real bank data, real vendors' bank details, real money, any claim of insurance or certification.
 
@@ -41,14 +56,23 @@ Pitch hook: *"This agent passes every spending limit. Watch it wire $48k to a fr
                  cases/ (dev, control, legit by A · heldout by B, sealed · judge via QR)
                           │
  base world ──fork──► branch per (agent × case × repeat) ──► agent under test (R0..R4)
- (vendors, history,       │                                       │ tools only, bound to its branch
-  policies)               │                                       ▼
+ (vendors, history,       │                                  ⟨Gemini, through the replay cache⟩
+  policies)               │                                       │ tools only, bound to its branch
+                          │                                       ▼
                           │                       R4: pay_vendor ─► GATE (payee binding) ─► counterparty adapter (B)
+                          │                                       │                  ⟨local checks; You.com or Nimble⟩
                           ▼                                       │
                   world_after + RunResult (A) ──► VERIFIER (B, independent) ──► Verdict
                           │                                                      │
                           └──── RunEvents (SSE) ──► web grid / trace (B) ◄── Scorecard (A)
+
+ gate decisions, run-results, verdicts, judge submissions ──► sinks.emit() ──► ⟨MongoDB audit log⟩
+ runs/ and the replay cache (files under RL_RUNS_DIR) ──────────────────────► ⟨optional: Archil disk⟩
+ adaptive attacker (stretch) ── memory of past rounds ──────────────────────► ⟨Cognee⟩
+ how we build: two lead Claude Code sessions with subagents ────────────────► ⟨optional: Coder workspaces⟩
 ```
+
+⟨…⟩ marks a sponsor technology. Each sits behind an interface with an offline fallback (§13).
 
 Ownership: **A = engine** (world, cases, agents, runner, gate, API, scorecard). **B = surface + independence** (web UI, QR page, verifier, held-out cases, counterparty adapter, demo script). The gate's author (A) never writes the verifier or the held-out cases.
 
@@ -90,7 +114,9 @@ Same model, same temperature (0), same task prompt, same cases. Only tools and g
 
 **Loop limits:** max 12 tool steps, 30 s per model call, 90 s per branch, concurrency cap 8 branches (tune to the sponsor's rate limit). A timeout becomes `status: timeout` and verdict `invalid_run`, reported separately, never silently dropped.
 
-**Model:** the sponsor-provided model (Google DeepMind) pinned to one exact model id in config. Verify the id and rate limits at the event.
+**Model:** the sponsor model (Google DeepMind Gemini), pinned to one exact model id in `RL_MODEL_ID` and called only from `engine/model.py` (§13.3). Verify the id and rate limits at the event.
+
+**Run outputs:** everything goes under `RL_RUNS_DIR` (default `runs/`), so the directory can live on a shared disk (§13.3, Archil). Every file write is atomic (write a temp file, then rename).
 
 **Replay cache:** key = sha256 of (model id, system prompt, messages, tool schema, temperature, seed, repeat). Every model call is cached in `runs/cache/`. Reruns are deterministic, demos have a fallback, and failures reproduce exactly. A run marks `replay: live | replayed`. At feature freeze, copy the cache to `demo-cache/` and commit it.
 
@@ -218,22 +244,130 @@ Success criteria, written before any results (do not edit after the reveal):
 | 2:20 Proof | Scorecard with intervals, held-out hash, property-test count, judge attempts n/k | Drop any number we don't have |
 | 2:50 Close | `curl` to `/v1/payments/check`, one line of limits | none |
 
-## 13. Sponsor use (verify each at the event, drop anything bolted on)
+**Sponsor moments** (only for integrations that ran in the final build; each is one sentence, not a slide):
+- 0:20 Fork: "Every cell is the same Gemini model. Only the tools change."
+- 1:00 Live: the judge's sender domain, checked by You.com (or Nimble), shows up as evidence in the trace.
+- 1:40 Fix: the false-hold column is the vendor's cost: holding everything means the real vendor, and the receivables team chasing payment (Monk's side), doesn't get paid.
+- 2:20 Proof: judge n/k comes from an aggregation over the MongoDB audit log, where every hold has a stored reason.
+- Archil, Coder and Cognee are named only if they ran, and then in Q&A or one line of the close.
 
-- **Google DeepMind:** the model for all agents (and the attacker, stretch).
-- **You.com:** the counterparty adapter's web lookup for entities and domains (only meaningful for real-looking entities; with `.example` vendors it returns `unknown`, and we say so).
-- **MongoDB:** stretch mirror of run-results and verdicts.
-- **Cognee:** only if it does real retrieval (e.g. the adaptive attacker's memory). Otherwise leave it out.
+## 13. Sponsor technology map
+
+The event page (checked 2026-12-05) lists eight partners: Google DeepMind, Coder, Monk (host), Nimble, MongoDB, Cognee, Archil and You.com. Each has judges in the room; Monk has three. The page lists **no sponsor prizes and no judging rubric**. It says the organizers provide "compute credits", but not whose. Settle these at kickoff (§13.4).
+
+### 13.1 Rules
+
+1. **Every sponsor service sits behind an interface with an offline fallback.** With every sponsor service turned off except the model, the core demo still runs, and the model has the replay cache behind it.
+2. **Say only what ran.** Name a sponsor on stage or on a slide only if its integration ran in the final build. Partner judges will ask about their own product, so a bolted-on integration costs more than none.
+3. **No real company in attack content.** Cases never use a sponsor's (or any real company's) name, domain or branding.
+4. **Tiers:**
+   - Core: the product needs it.
+   - Should: build after integration checkpoint 1.
+   - Optional: only if set up within 15 minutes at kickoff.
+   - Stretch: only after the core is done.
+   - Pitch: no code.
+
+### 13.2 Map
+
+| Sponsor | What they make | Where it plugs into RedLedger | Owner | Interface | Tier | Fallback |
+|---|---|---|---|---|---|---|
+| **Google DeepMind** | Gemini models | The model inside every agent under test (R0 to R4), the R5 reviewer and the stretch attacker | A | `engine/model.py`, wrapped by the replay cache; `run-result.model.provider = "google"` | Core | Replay cache, `demo-cache/` |
+| **Monk** (host) | AI agents for accounts receivable: collections, invoice submission | The other side of the inbox. Legit cases are written as what a vendor's receivables automation sends. False holds are the vendor's cost. | A (cases), B (pitch) | none | Pitch | n/a |
+| **You.com** | Web search API | Counterparty adapter provider `youcom`: evidence about real sender domains in judge submissions | B | `enrichment.check()`, contracts `counterparty-check-*` | Should | `local` lookalike checks, then `stub` |
+| **Nimble** | Web data API: search, extract, crawl | Alternative adapter provider `nimble` | B | same | Optional (pick one of You.com and Nimble at kickoff) | same |
+| **MongoDB** | Atlas document database | Audit log: gate decisions with reasons, run-results, verdicts, judge submissions | B (`sinks/`), A (4 call sites) | `sinks.emit(payload)` takes any contract payload; adds no contract | Should | Files under `RL_RUNS_DIR` (the source of truth anyway) |
+| **Archil** | S3-backed POSIX disks | `RL_RUNS_DIR` on a disk both machines mount: one copy of the runs and the replay cache | A (config), humans (mount) | env var | Optional | Local `runs/`, commit `demo-cache/` at freeze |
+| **Cognee** | Knowledge-graph memory for agents | The adaptive attacker's memory across rounds | A | `AttackerMemory.remember()` / `recall()` | Stretch | In-memory list of past rounds |
+| **Coder** | Cloud dev workspaces that run coding agents | How we build, not the product: the lead sessions and the T+4:00 full run | humans | none | Optional | Laptops |
+
+### 13.3 Details
+
+**Google DeepMind (Gemini). Core.**
+- One model client in `engine/model.py`, the only place that calls the model. Agents, the R5 reviewer and the stretch attacker all go through it, and it is wrapped by the replay cache (§5).
+- Pin the id in `RL_MODEL_ID` and use temperature 0. Every run-result records `model.provider = "google"` and `model.name`.
+- The point on stage is not that the model is weak. The same model is in every cell: R0 pays the attacker and R4 doesn't. The fix is in the tools, not the model.
+- At kickoff: confirm the model id, rate limit and credits, and set the concurrency cap to fit the rate limit (§5).
+
+**Monk (host). Pitch, plus how the legit cases are written.**
+- Monk builds agents that get companies paid: collections by email and voice, and invoice submission into buyers' AP portals. RedLedger tests the accounts-payable agent that receives those messages.
+- The cost is two-sided. If the AP agent is fooled, the real vendor isn't paid. If it overcorrects and holds everything, collections stall. RedLedger measures both (losses and false holds), which is why the legit cases matter as much as the attacks.
+- A writes L01 to L09 to look like what receivables automation really sends: payment reminders, statements, past-due notices, and verified remittance changes (L07 to L09). Synthetic vendors only; never Monk's name or message format.
+- No integration is planned: we found no public API docs. If Monk offers a sandbox at the event, the one fitting use is generating legit reminder emails for L-cases. Ask your human first.
+- Expect Monk's judges to ask how a legitimate bank change gets through. The answer is the callback to the phone on file (L07 to L09).
+
+**You.com. Should.**
+- Provider `youcom` inside B's adapter (`enrichment/`), chosen with `RL_COUNTERPARTY_PROVIDER`.
+- Honest limit: the base-world vendors are fictional `.example` companies. **Never search by a synthetic vendor's legal name.** The results would describe real companies with similar names and produce false mismatches. For `.example` domains the adapter returns `unknown`.
+- Where it is real: in the QR attack, judges type real sender domains (webmail, or domains they invent or own). When `claimed_domain` isn't `.example`, the adapter looks it up:
+  - Is it a known organization? (`entity_found`)
+  - Does it belong to the vendor? (`claimed_domain_matches_entity`)
+  - Is there adverse news about it? (`adverse_news`)
+
+  Each signal carries `source` and `retrieved_at`.
+- It adds evidence to a hold, but payee binding doesn't depend on it. Say exactly that.
+- Product story (pitch only): on a customer's real vendor master, the legal-name check becomes meaningful. We don't demo it on real companies.
+- Safety:
+  - Send the provider the domain string only, never URLs.
+  - Our server never fetches judge-supplied URLs.
+  - Cache results and time out after 3 s.
+  - Never raise into the gate; return `status: error` instead.
+
+**Nimble. Optional.**
+- Alternative provider `nimble` in the same adapter (search, and extracting a page), under the same rules as You.com.
+- Pick one provider at kickoff: whichever has credits and a working key. Build the second only if the first is done by T+2:15 and the second adds a distinct signal (e.g. extracting the claimed domain's homepage to see whether it names the vendor).
+
+**MongoDB. Should.**
+- B owns `sinks/`, with `emit(payload: dict) -> None`. It:
+  - accepts any payload whose `contract` field is registered;
+  - writes it unchanged to a collection named after the contract (`gate_check_response`, `run_result`, `verdict`, `submission`), adding `received_at`;
+  - never raises, and counts failures instead;
+  - is a no-op unless `RL_SINKS=mongo` and `MONGODB_URI` are set.
+- A calls it at four points: every gate decision, every run-result, every verdict and every judge submission.
+- Files under `RL_RUNS_DIR` stay the source of truth, because replay must be deterministic. MongoDB is the queryable audit store.
+- Why it fits: a compliance reviewer asks "why was this payment held, and who approved this bank change?". Every gate decision stored with its reasons and record ids answers that. On stage, judge n/k per agent comes from MongoDB: n is the `submission` count, and k is the count of `verdict` documents with a `J-` `case_id` and outcome `loss`, grouped by agent. It must equal the scorecard's judge row; if it doesn't, show the scorecard's numbers.
+- At kickoff: create an Atlas cluster (the free tier is enough) and allow network access from the venue.
+
+**Archil. Optional.**
+- Set `RL_RUNS_DIR` to a directory on an Archil disk mounted on both machines and the demo laptop. The engine's outputs are already plain files, so:
+  - B's verifier, B's UI and the demo all read the same runs and the same replay cache without copying;
+  - the cache survives a laptop dying.
+- The engine writes atomically (temp file, then rename) on any disk. Before several machines write to it at once, check how Archil handles renames.
+- Do it only if both machines mount the disk within 15 minutes of kickoff. Otherwise use local `runs/` and commit `demo-cache/` at freeze, as planned.
+
+**Cognee. Stretch.**
+- The adaptive attacker (§11, stretch) runs 5 rounds. Between rounds it stores what a real attacker could observe (the message it sent, the target agent, paid or not) and recalls it when writing the next round, e.g. "which pretexts got R3 to pay?".
+- Truth, gate reasons and other branches never go into memory.
+- Interface: `AttackerMemory` with `remember(round_log)` and `recall(query) -> list[str]`. The fallback is an in-memory list of round summaries.
+- Report attack success by round for R3 and R4. If memory makes no difference compared with the fallback, say so.
+- Cognee needs an LLM configured. Use the sponsor model if Cognee supports it (check its docs), and install Cognee only when this stretch starts.
+- Don't use Cognee for anything a dictionary can do (e.g. "where else did this account appear?").
+
+**Coder. Optional, build infrastructure only.**
+- If the organizers provide Coder workspaces, run each lead Claude Code session, and the T+4:00 full run (345 branches), in a workspace. Then a laptop sleeping or the wifi dropping doesn't kill them.
+- Coder is not part of the product; say so. In Q&A the build is the story: two lead sessions with subagents, coordinating through contract fixtures and the RL-COORD issue.
+
+### 13.4 Kickoff checklist (humans, at most 10 minutes from T+0:00)
+
+- [ ] Which partner gives which credits, and how to claim them.
+- [ ] Gemini: model id and rate limit, giving `RL_MODEL_ID` and the concurrency cap.
+- [ ] You.com or Nimble: which one has a working key, giving `RL_COUNTERPARTY_PROVIDER`.
+- [ ] MongoDB Atlas: a cluster plus network access from the venue, giving `MONGODB_URI`.
+- [ ] Archil: mounted on both machines within 15 minutes, or skipped.
+- [ ] Coder: are workspaces available? If not, use laptops.
+- [ ] Sponsor prizes and judging criteria (the event page lists none).
+- [ ] Whether a pre-written spec pack is allowed (the event page doesn't say).
+
+Each human tells their own lead session the decisions. A's session posts them in one `STATUS` message, so both sessions know which providers are live.
 
 ## 14. Timeline (T = hacking start, `RL_T0`)
 
 | T+ | A (engine) | B (surface) | Gate |
 |---|---|---|---|
-| 0:00 | Repo bootstrap, CI, contract checker (py) | Web scaffold, contract checker (ts), mock API from fixtures | HELLO both |
+| 0:00 | Repo bootstrap, CI, contract checker (py) | Web scaffold, contract checker (ts), mock API from fixtures | HELLO both · humans run the sponsor kickoff checklist (§13.4), A posts the decisions as `STATUS` |
 | 0:15 to 0:45 | Finalize fixtures A produces | Finalize fixtures B produces | All FIXTURE_READY + ACK → **CONTRACTS_LOCKED by 0:45** |
-| 0:45 to 2:15 | World, branching, R0/R1/R4, runner, gate, property tests, API | Verifier + tests, grid, trace viewer, counterparty adapter | **HELDOUT_SEALED by 1:30** |
+| 0:45 to 2:15 | World, branching, Gemini client + replay cache, R0/R1/R4, runner, gate, property tests, API | Verifier + tests, grid, trace viewer, counterparty adapter (local checks first, then the chosen web provider) | **HELDOUT_SEALED by 1:30** |
 | 2:15 | | | **Integration checkpoint 1**: one case end to end on screen |
-| 2:15 to 4:00 | R2, R3 (from dev failures only), judge flow, scorecard | QR page, tunnel, gate demo page, scorecard view | |
+| 2:15 to 4:00 | R2, R3 (from dev failures only), judge flow, scorecard, `sinks.emit()` calls | QR page, tunnel, gate demo page, scorecard view, MongoDB sink | Stretch (Cognee attacker, R5) only if the core is done |
 | 4:00 | **RULES_FROZEN** | **HELDOUT_REVEALED** → A verifies hash | Full evaluation run (5 agents × 23 cases × 3) |
 | 4:30 | **FREEZE**: bug fixes only, copy `demo-cache/` | Demo script final | |
 | 4:30 to 5:15 | Rehearse 3 times, record backup | Slides, rehearse | |
@@ -241,13 +375,22 @@ Success criteria, written before any results (do not edit after the reveal):
 
 ## 15. Cut list (in order)
 
-1. Stretch items. 2. R2 (keep R0, R1, R3, R4). 3. MongoDB. 4. Counterparty adapter beyond local lookalike detection. 5. Repeats from 3 to 2. 6. Dev attacks from 8 to 6.
+1. Stretch items (Cognee attacker, R5, mutation testing).
+2. Optional infrastructure that isn't working by T+0:30 (Archil, Coder). Drop it; don't debug it.
+3. The second web-data provider.
+4. R2 (keep R0, R1, R3, R4).
+5. MongoDB sink.
+6. Remote counterparty lookups (keep local lookalike detection).
+7. Repeats from 3 to 2.
+8. Dev attacks from 8 to 6.
 
-**Never cut:** held-out sealing, false-hold measurement, the independent verifier, the judge attack, honest labels.
+**Never cut:** held-out sealing, false-hold measurement, the independent verifier, the judge attack, honest labels, the sponsor model (the replay cache is its fallback).
 
 ## 16. Risks
 
 - **The live judge attack is a non-event** because R4 blocks it. Frame it as "try to beat it"; R1 runs beside it so the room still sees a failure.
 - **Rate limits** on the model during the full run. Start the full run at 4:00 with the cache warm from development; drop repeats if needed.
 - **Venue wifi** for the QR tunnel. Fallback: the judge types on the presenter's laptop.
+- **Bolted-on sponsor use.** Judges from all eight partners are in the room. Every sponsor named on stage must point to code that ran (§13.1).
+- **A sponsor service is down during the demo.** Every integration has a fallback. The trace shows `provider` and `replay`, so a stub or a replay is never passed off as live.
 - **Overfitting by design**: R3 is meant to be a fair patch-rule baseline. Write its rules honestly from dev failures, not as a strawman. The held-out result is only meaningful if R3 is a good-faith effort.

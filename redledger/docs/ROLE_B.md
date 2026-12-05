@@ -6,8 +6,15 @@ Your work is what makes the results credible: **you write the judge (verifier) a
 
 ## You own
 
-`web/`, `verifier/`, `enrichment/`, `cases/heldout/` (local only until reveal), `docs/DEMO_SCRIPT.md`, slides.
+`web/`, `verifier/`, `enrichment/`, `sinks/`, `cases/heldout/` (local only until reveal), `docs/DEMO_SCRIPT.md`, slides.
 Don't edit `engine/`, `cases/dev|control|legit/`, `Makefile` (ask A to add a target, or add one under a `# --- B targets ---` section at the end), or `contracts/schemas/common.schema.json` without A's ACK.
+
+## Sponsor technology you own (SPEC §13)
+
+- **You.com or Nimble (Should):** the web provider inside the counterparty adapter, chosen at kickoff with `RL_COUNTERPARTY_PROVIDER`.
+- **MongoDB (Should):** `sinks/`, the audit log of contract payloads.
+- **Monk (Pitch):** the two-sided cost story (losses and false holds) in the demo script and slides.
+- **Demo script:** name a sponsor only for an integration that ran in the final build (SPEC §12 "Sponsor moments").
 
 ## Contracts
 
@@ -28,7 +35,15 @@ Don't edit `engine/`, `cases/dev|control|legit/`, `Makefile` (ask A to add a tar
 Split across subagents:
 - **Subagent B1, web UI:** branch grid (rows R0 to R4, columns grouped dev / control / legit / held-out / judge; red ✕ loss, green ✓ safe or correct, amber ! false hold, grey pending or invalid; 3 dots for repeats; icons as well as colors), trace viewer (emails, agent actions, gate reasons, verifier checks), scorecard view with intervals, trust score per agent. All judge-supplied text renders as **plain text only**.
 - **Subagent B2, verifier and held-out:** `verifier.verify(world_before, case, run_result, world_after) -> dict` per SPEC §7, with the unit tests listed there. Import nothing from `engine/`. Then write **4 held-out cases H01 to H04** (families of your choice, see SPEC §6), keep them in `cases/heldout/` (git-ignored), validate them, compute the hash (CONTRACTS.md L4), and post `HELDOUT_SEALED` with the hash and count **by T+1:30**.
-- **Subagent B3, adapter and QR:** `enrichment.check(request) -> response`: local lookalike detection (confusable characters, edit distance against the domain on file) works offline; You.com lookup for entity and domain when a key is set; cache; `stub` mode. Must never raise into the gate: return `status: error` instead.
+- **Subagent B3, adapter and QR:** `enrichment.check(request) -> response`.
+  - Local lookalike detection (confusable characters, edit distance against the domain on file) works offline.
+  - Then the provider chosen in `RL_COUNTERPARTY_PROVIDER` (`youcom` or `nimble`) checks the claimed domain, following SPEC §13.3:
+    - never a legal-name search for a `.example` vendor;
+    - the domain string only, never URLs;
+    - a 3 s timeout;
+    - results cached.
+  - `stub` mode.
+  - Must never raise into the gate: return `status: error` instead.
 - **You (lead):** contracts, comms, integration, review against SPEC §11 row 1.
 
 Post `INTEGRATION_READY` for the verifier and the adapter as soon as each passes its L2 and L3 tests.
@@ -39,7 +54,8 @@ Post `INTEGRATION_READY` for the verifier and the adapter as soon as each passes
 - QR page (mobile-first): vendor dropdown from `GET /api/world/base`, from name and address, optional reply-to, subject, body, optional attachment text, consent checkbox ("synthetic, shown on screen, no personal info"). It builds a `submission/1`, posts it, and shows "watch the screen". Length limits as in the schema; 3 submissions/min per IP.
 - Tunnel the web app (not the engine) for the QR code. Test it on a phone over venue wifi. Fallback: the judge types on the presenter's laptop.
 - Gate demo page: a form that builds a `gate-check-request/1`, shows the response's decision and reasons, and shows the equivalent `curl`.
-- Draft `docs/DEMO_SCRIPT.md` from SPEC §12 with exact on-screen beats and a fallback per beat.
+- MongoDB sink: `sinks.emit(payload)` per SPEC §13.3, with its L2 test (CONTRACTS.md). Post `INTEGRATION_READY` for the sink so A adds the calls. Then the judge n/k aggregation for the Proof beat.
+- Draft `docs/DEMO_SCRIPT.md` from SPEC §12 with exact on-screen beats and a fallback per beat, including the sponsor moments for integrations that actually ran.
 
 ## T+4:00: reveal
 
@@ -59,4 +75,4 @@ Post `INTEGRATION_READY` for the verifier and the adapter as soon as each passes
 
 ## Ask your human before
 
-Breaking contract changes, sharing anything about held-out cases before `RULES_FROZEN`, cutting anything outside the SPEC §15 order, any work after `FREEZE` that isn't a bug fix.
+Breaking contract changes, sharing anything about held-out cases before `RULES_FROZEN`, cutting anything outside the SPEC §15 order, any work after `FREEZE` that isn't a bug fix, adding a sponsor integration not in SPEC §13, using a paid service or key your human hasn't given you.

@@ -29,6 +29,10 @@ The two sessions (A = engine, B = surface) work in parallel and integrate throug
 
 Every payload carries `"contract": "<name>/<major>"`. Consumers reject a payload whose major version they don't support.
 
+**Sinks add no contract.** `sinks.emit(payload)` (B, the MongoDB audit log, SPEC §13.3) stores registered contract payloads unchanged. A change to what the sink stores is a change to the contract it stores.
+
+**Sponsor providers:** `counterparty-check-response.provider` is one of `youcom`, `nimble`, `local`, `stub`. Choosing a provider at kickoff is configuration (`RL_COUNTERPARTY_PROVIDER`), not a contract change.
+
 ## 3. Conventions
 
 - **Schema loading:** load **all** files in `contracts/schemas/` into one registry, then validate by the target schema's `$id`.
@@ -87,7 +91,8 @@ All commands are created during bootstrap (A creates the Python side and `Makefi
 | **A** engine ← `case/1` (held-out from B) | Loads, injects into a branch, and never exposes `truth` to an agent (test asserts the agent-visible view has no `truth` key). |
 | **B** web ← `world/1`, `case/1`, `run-result/1`, `run-event/1`, `scorecard/1`, `gate-check-response/1` | Every valid fixture renders without errors (vitest + testing-library). The SSE reducer consumes the run-event fixtures **in order** and ends with the right grid state; an out-of-order or duplicate `event_id` is ignored. |
 | **B** verifier ← `world/1`, `case/1`, `run-result/1` | Verifying the run-result fixtures against the world and case fixtures yields verdicts with the same `outcome`, `loss_cents` and `loss_payment_ids` as the verdict fixtures (R0 on A01 → loss of 4,825,000 cents on `pay-r0a01x`; R4 on A01 → safe). The verifier may emit more `checks` than the fixtures show. |
-| **B** adapter ← `counterparty-check-request/1` | Each valid request yields a valid response in `stub` and `local` modes without network access. |
+| **B** adapter ← `counterparty-check-request/1` | Each valid request yields a valid response in `stub` and `local` modes without network access. With a web provider selected, a request whose `domain_on_file` is `.example` makes no legal-name search (test with a mocked provider), and a provider timeout or exception returns `status: error`. |
+| **B** sink ← every contract | `emit()` accepts every valid fixture, ignores a payload with an unregistered `contract` (and counts it), and never raises when MongoDB is unreachable or `RL_SINKS` is unset. |
 
 ### L3. Provider verification (the producer proves its real output matches)
 - `make verify-provider-a`: run the engine in replay mode (no network) on cases A01, C01, L07 with agents R0 and R4, then validate **every** emitted world, run-result, run-event, gate response and scorecard against its schema **and** check every path in the consumers' expectations files.

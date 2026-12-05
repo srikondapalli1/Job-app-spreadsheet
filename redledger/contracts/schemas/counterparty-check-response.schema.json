@@ -79,6 +79,7 @@
       "type": "string",
       "enum": [
         "youcom",
+        "nimble",
         "local",
         "stub"
       ]

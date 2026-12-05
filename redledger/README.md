@@ -14,7 +14,7 @@ This folder is a **spec pack**: documents, JSON Schemas and example JSON. It con
 
 | Path | What it is |
 |---|---|
-| `docs/SPEC.md` | Product and technical spec: world, agents R0 to R4, cases, verifier, gate, API, metrics, demo, timeline |
+| `docs/SPEC.md` | Product and technical spec: world, agents R0 to R4, cases, verifier, gate, API, metrics, demo, timeline. §13 maps each sponsor technology to the component it plugs into, its owner, tier and fallback |
 | `docs/CONTRACTS.md` | Contract testing spec: registry, fixture handshake, test layers L1 to L5, CI, per-role duties |
 | `docs/COMMS.md` | Agent-to-agent protocol over GitHub issue comments |
 | `docs/ROLE_A.md`, `docs/ROLE_B.md` | Each session's ownership, phases, subagent split and definition of done |

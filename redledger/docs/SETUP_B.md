@@ -28,7 +28,7 @@ export RL_COORD_ISSUE=$RL_COORD_ISSUE
 export RL_T0=$RL_T0
 export RL_TRUSTED_LOGINS=${RL_REPO%%/*},$(gh api user --jq .login)
 EOF
-cp .env.example .env && echo "Ready. Optionally add YOU_API_KEY to .env, then run step 3."
+cp .env.example .env && echo "Ready. Add the sponsor keys you agreed on at kickoff to .env (docs/SPEC.md section 13.4), then run step 3."
 ```
 
 ## 3. Start your agent
